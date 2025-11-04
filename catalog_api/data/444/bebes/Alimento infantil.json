@@ -1,0 +1,730 @@
+[
+  {
+    "titulo": "Agua Natural Gerber 4 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000984770_1.jpg",
+    "sku": "7501000984770",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Platano Y Mango Organico Gerber Etapa 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058640888_1.jpg",
+    "sku": "7501058640888",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Mango Junior Gerber Etapa 3 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058614124_1.jpg",
+    "sku": "7501058614124",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal Puffs De Mora Azul Gerber Etapa 4 42 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058626226_1.jpg",
+    "sku": "7501058626226",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Organico Gerber Etapa 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058640864_1.jpg",
+    "sku": "7501058640864",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla Organico Manzana Mora Espinaca Gerber Etapa 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058640871_1.jpg",
+    "sku": "7501058640871",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla Organica De Pera Gerber 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475104340_1.jpg",
+    "sku": "7506475104340",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal Puffs De Manzana Y Fresa Gerber Etapa 4 42 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000909568_1.jpg",
+    "sku": "7501000909568",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Con Guayaba Y Platano Junior Gerber Etapa 3 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000909735_1.jpg",
+    "sku": "7501000909735",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Agua Natural Gerber 1.5 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000903580_1.jpg",
+    "sku": "7501000903580",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pera Con Mango Junior Gerber Etapa 3 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000909742_1.jpg",
+    "sku": "7501000909742",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pera Junior Gerber Etapa 3 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058614148_1.jpg",
+    "sku": "7501058614148",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75004705_1.jpg",
+    "sku": "75004705",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Frutas Tropicales Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75004729_1.jpg",
+    "sku": "75004729",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Frutas Mixtas Junior Gerber Etapa 3 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000909759_1.jpg",
+    "sku": "7501000909759",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Durazno Junior Gerber Etapa 3 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058614131_1.jpg",
+    "sku": "7501058614131",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Y Mango Organico Gerber Etapa 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058640895_1.jpg",
+    "sku": "7501058640895",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal De Avena Nestum Etapa 1 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058616715_1.jpg",
+    "sku": "7501058616715",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal Snack De Durazno Puffs Gerber 42 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475108492_1.jpg",
+    "sku": "7506475108492",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Durazno Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75004712_1.jpg",
+    "sku": "75004712",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Mango Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75004743_1.jpg",
+    "sku": "75004743",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Agua Natural 12 Pack Gerber 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475124270_1.jpg",
+    "sku": "7506475124270",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal De Arroz Nestum Etapa 1 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058616678_1.jpg",
+    "sku": "7501058616678",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Verdura Con Res Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058635471_1.jpg",
+    "sku": "7501058635471",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Galleta De Arroz Baby Mummum Arandano 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/686352600206_1.jpg",
+    "sku": "686352600206",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pollo Con Verduras Y Pasta Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000904235_1.jpg",
+    "sku": "7501000904235",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Junior Gerber Etapa 3 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058614322_1.jpg",
+    "sku": "7501058614322",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Ejotes Y Calabacitas Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000904198_1.jpg",
+    "sku": "7501000904198",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Ciruela Pasa Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875006037_1.jpg",
+    "sku": "608875006037",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Mango Gerber Etapa 1 71 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75015374_1.jpg",
+    "sku": "75015374",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875005092_1.jpg",
+    "sku": "608875005092",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Res Con Verduras Y Arroz Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000906253_1.jpg",
+    "sku": "7501000906253",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pollo Con Verduras Y Arroz Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000906246_1.jpg",
+    "sku": "7501000906246",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Galleta De Arroz Toddler Baby Mummum Fresa 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/686352808572_1.jpg",
+    "sku": "686352808572",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzanas Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75003388_1.jpg",
+    "sku": "75003388",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pavo A La Mexicana Con Arroz Junior Gerber Etapa 4 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000922406_1.jpg",
+    "sku": "7501000922406",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Chayotes Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000904747_1.jpg",
+    "sku": "7501000904747",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pera Gerber Etapa 1 71 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75013332_1.jpg",
+    "sku": "75013332",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Galleta De Arroz Para Bebe Baby Mummum Manzana 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/686352840916_1.jpg",
+    "sku": "686352840916",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Ciruela Pasa Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875004194_1.jpg",
+    "sku": "608875004194",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Avena Integral Gerber 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058653734_1.jpg",
+    "sku": "7501058653734",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal Interal Avena Y Arroz Gerber 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475101172_1.jpg",
+    "sku": "7506475101172",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Galleta De Arroz Para Bebe Baby Mummum Banana 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/686352840909_1.jpg",
+    "sku": "686352840909",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Zanahoria Gerber Etapa 1 71 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75013394_1.jpg",
+    "sku": "75013394",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Jugo De Manzana Gerber Etapa 3 230 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000976966_1.jpg",
+    "sku": "7501000976966",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal Integral Gerber 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058656339_1.jpg",
+    "sku": "7501058656339",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Mango Heinz Etapa 2 113 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875005382_1.jpg",
+    "sku": "608875005382",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Frutas Mixtas Heinz Etapa 2 113 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875005399_1.jpg",
+    "sku": "608875005399",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Mango Heinz Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875010492_1.jpg",
+    "sku": "608875010492",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pera Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75004767_1.jpg",
+    "sku": "75004767",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Frutas Tropicales Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75003456_1.jpg",
+    "sku": "75003456",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Heinz Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875010508_1.jpg",
+    "sku": "608875010508",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Platano Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75003418_1.jpg",
+    "sku": "75003418",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Jugo De Manzana Y Ciruela Pasa Gerber Etapa 2 175 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000922215_1.jpg",
+    "sku": "7501000922215",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Con Mango Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000910366_1.jpg",
+    "sku": "7501000910366",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Guisadito De Res Con Verduras Junior Gerber Etapa 4 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000922369_1.jpg",
+    "sku": "7501000922369",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Mango Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75003487_1.jpg",
+    "sku": "75003487",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal Con Leche Cerelac Gerber Etapa 2 370 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000910526_1.jpg",
+    "sku": "7501000910526",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pastita Con Res Junior Gerber Etapa 4 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000922352_1.jpg",
+    "sku": "7501000922352",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pavo Con Verduras Y Pasta Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000906284_1.jpg",
+    "sku": "7501000906284",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Durazno Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75003371_1.jpg",
+    "sku": "75003371",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Gerber Etapa 1 71 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75013400_1.jpg",
+    "sku": "75013400",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Frutas Mixtas Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75003463_1.jpg",
+    "sku": "75003463",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Frutas Mixtas Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058635952_1.jpg",
+    "sku": "7501058635952",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pera Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875005108_1.jpg",
+    "sku": "608875005108",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Res Con Verduras Y Arroz Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000904242_1.jpg",
+    "sku": "7501000904242",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal 4 Cereales Nestum Etapa 1 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059278721_1.jpg",
+    "sku": "7501059278721",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pollito Con Papas Junior Gerber Etapa 4 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000922390_1.jpg",
+    "sku": "7501000922390",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pollo Con Arroz Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000904228_1.jpg",
+    "sku": "7501000904228",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Avena Integral Gerber 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058653987_1.jpg",
+    "sku": "7501058653987",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla Chayote Chicharo Brocoli Papa 3carrots Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503025749013_1.jpg",
+    "sku": "7503025749013",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Galletas De Arroz Para Bebe Baby Mummum Arandano Fresa 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/686352603191_1.jpg",
+    "sku": "686352603191",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Guayaba Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875006044_1.jpg",
+    "sku": "608875006044",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Zanahoria Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000904754_1.jpg",
+    "sku": "7501000904754",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Galleta De Arroz Toddler Baby Mummum Banana 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/686352603771_1.jpg",
+    "sku": "686352603771",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Coctel Frutas Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875005436_1.jpg",
+    "sku": "608875005436",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal Con Quinoa Y 7 Granos Nestum Etapa 3 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613033150166_1.jpg",
+    "sku": "7613033150166",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Camote 3carrots Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503025749068_1.jpg",
+    "sku": "7503025749068",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla Platano Pera Zarzamora Frambuesa 3carrots Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503025749037_1.jpg",
+    "sku": "7503025749037",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Durazno Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875005115_1.jpg",
+    "sku": "608875005115",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pera Heinz Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875010515_1.jpg",
+    "sku": "608875010515",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla Variedad Heinz 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875007508_1.jpg",
+    "sku": "608875007508",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal De Trigo Con Miel Nestum Etapa 4 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058614193_1.jpg",
+    "sku": "7501058614193",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Ternera Con Verduras Y Pasta Gerber Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000906680_1.jpg",
+    "sku": "7501000906680",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Durazno Heinz Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875010478_1.jpg",
+    "sku": "608875010478",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal De Trigo Con Manzana Y Platano Nestum Etapa 2 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000909612_1.jpg",
+    "sku": "7501000909612",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Chayote Gerber Etapa 1 71 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000902156_1.jpg",
+    "sku": "7501000902156",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Frutas Mixtas Heinz Etapa 3 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875010485_1.jpg",
+    "sku": "608875010485",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Jugo De Pera Gerber Etapa 3 230 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000976973_1.jpg",
+    "sku": "7501000976973",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Avena 3carrots Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503025749075_1.jpg",
+    "sku": "7503025749075",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Jugo De Mango Junior Gerber Etapa 4 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058637659_1.jpg",
+    "sku": "7501058637659",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Guayaba Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058635440_1.jpg",
+    "sku": "7501058635440",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Galleta De Arroz Para Bebe Baby Mummum Manzana Platano 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/686352603184_1.jpg",
+    "sku": "686352603184",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Espinaca Kale Y Pera 3carrots Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503025749051_1.jpg",
+    "sku": "7503025749051",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Platano Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875005429_1.jpg",
+    "sku": "608875005429",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Jugo De Manzana Gerber Etapa 2 175 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000922239_1.jpg",
+    "sku": "7501000922239",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Probaditas Manzana Heinz Etapa 1 71 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875005504_1.jpg",
+    "sku": "608875005504",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Delicia Frutas Gerber Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75003289_1.jpg",
+    "sku": "75003289",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Pera Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875004231_1.jpg",
+    "sku": "608875004231",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Mango Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875004200_1.jpg",
+    "sku": "608875004200",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla Variedad Heinz 7 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875007904_1.jpg",
+    "sku": "608875007904",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Probaditas Pera Heinz Etapa 1 71 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875005511_1.jpg",
+    "sku": "608875005511",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Cereal Con Leche Para Niños Nestle 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613287014962_1.jpg",
+    "sku": "7613287014962",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  },
+  {
+    "titulo": "Papilla De Manzana Heinz Etapa 2 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875004217_1.jpg",
+    "sku": "608875004217",
+    "categorias": "Bebés",
+    "subcategoria": "Alimento infantil"
+  }
+]

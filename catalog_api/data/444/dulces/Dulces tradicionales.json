@@ -1,0 +1,814 @@
+[
+  {
+    "titulo": "Merengues Sabor Avellana Dont Worry Light 68 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040897_1.jpg",
+    "sku": "7502259040897",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Cookies & Cream Dont Worry Light 51 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040415_1.jpg",
+    "sku": "7502259040415",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Mini Obleas Amaranto Turin Chocke-Obleas 126 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503035412013_1.jpg",
+    "sku": "7503035412013",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Menta Con Chocolate Dont Worry Light 63 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040798_1.jpg",
+    "sku": "7502259040798",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Dulces Surtidos Las Sevillanas 260 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944007423_1.jpg",
+    "sku": "739944007423",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Avellana Con Chocolate Dont Worry Light 63 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040811_1.jpg",
+    "sku": "7502259040811",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Cookies & Cream Dont Worry Light 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040194_1.jpg",
+    "sku": "7502259040194",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Light De Capuchino Daylish 67 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016107051_1.jpg",
+    "sku": "7503016107051",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Oblea Sabor Elderberry Amarea 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463279669_1.jpg",
+    "sku": "7500463279669",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Fresa Dont Worry Light 44 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040903_1.jpg",
+    "sku": "7502259040903",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Figuritas De Mazapan El Almendro 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223873541_1.jpg",
+    "sku": "8410223873541",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Chocolate Daylish Light 89 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016107235_1.jpg",
+    "sku": "7503016107235",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Cacahuate Blando Castillo De Jijona 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015284_1.jpg",
+    "sku": "8411994015284",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Jijona Castillo De Jijona 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015154_1.jpg",
+    "sku": "8411994015154",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Mazapan De Cacahuate Con Chocolate De La Rosa 352 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/724869007825_1.jpg",
+    "sku": "724869007825",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Menta Con Chocolate Dont Worry Light 68 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040880_1.jpg",
+    "sku": "7502259040880",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Buñuelo Bites Nuestra Canasta 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/750208000301_1.jpg",
+    "sku": "750208000301",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Coco Dont Worry Light 46 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040200_1.jpg",
+    "sku": "7502259040200",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Bunuelos Con Arandanos Nuestra Canasta 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/750208000233_1.jpg",
+    "sku": "750208000233",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Chocolate Con Almendras El Almendro Sin Azucar 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223902487_1.jpg",
+    "sku": "8410223902487",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Vainilla Daylish Light 67 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016107228_1.jpg",
+    "sku": "7503016107228",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Buñuelo Bites Nuestra Canasta 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/750208001896_1.jpg",
+    "sku": "750208001896",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Muégano Con Arándanos En Barra Muéganos El Águila Real 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007051134_1.jpg",
+    "sku": "7503007051134",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Crema De Almendras Sin Azucar Castillo De Jijona 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015376_1.jpg",
+    "sku": "8411994015376",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Brownie Castillo De Jijona 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015260_1.jpg",
+    "sku": "8411994015260",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Duro El Almendro 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223902531_1.jpg",
+    "sku": "8410223902531",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Muégano Con Linaza En Barra Muéganos El Águila Real 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007051073_1.jpg",
+    "sku": "7503007051073",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Coco Castillo De Jijona 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015246_1.jpg",
+    "sku": "8411994015246",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Yema Tostada Castillo De Jijona 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015192_1.jpg",
+    "sku": "8411994015192",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Blando El Almendro 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223902586_1.jpg",
+    "sku": "8410223902586",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Imperial Sin Azucar Castillo De Jijona 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015383_1.jpg",
+    "sku": "8411994015383",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Yema Tostada Sin Azucar Castillo De Jijona 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015390_1.jpg",
+    "sku": "8411994015390",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Coco Daylish Light 78 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016107303_1.jpg",
+    "sku": "7503016107303",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Obleas Volcan Cacao Come Verde 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503031033427_1.jpg",
+    "sku": "7503031033427",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Chocolate Con Almendras Castillo De Jijona Sin Azucar Añadido 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015406_1.jpg",
+    "sku": "8411994015406",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Yema Tostada De La Viuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223700847_1.jpg",
+    "sku": "8410223700847",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Blando De La Viuda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223710297_1.jpg",
+    "sku": "8410223710297",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Alicante Castillo De Jijona 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411994015161_1.jpg",
+    "sku": "8411994015161",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Almendras Rellenas El Almendro 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223902821_1.jpg",
+    "sku": "8410223902821",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Churro Bites Canela Nuestra Canasta 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/750208001902_1.jpg",
+    "sku": "750208001902",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Blando El Almendro Sin Azucar 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223902012_1.jpg",
+    "sku": "8410223902012",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Chocolate Con Almendras El Almendro 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223904481_1.jpg",
+    "sku": "8410223904481",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Barritas De Chocolate Daylish 76 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007696557_1.jpg",
+    "sku": "7503007696557",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Barritas De Vainilla Daylish 76 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007696564_1.jpg",
+    "sku": "7503007696564",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Dulce De Leche Con Nuez Sabor Baileys Dro'Ops Glorias 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503029278106_1.jpg",
+    "sku": "7503029278106",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Cajeta Daylish Light 67 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016107037_1.jpg",
+    "sku": "7503016107037",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Trufas De Cafe De La Viuda 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223606484_1.jpg",
+    "sku": "8410223606484",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Blando El Almendro 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223905396_1.jpg",
+    "sku": "8410223905396",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Figuritas De Mazapan De La Viuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223610023_1.jpg",
+    "sku": "8410223610023",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Yema Tostada El Almendro 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223801391_1.jpg",
+    "sku": "8410223801391",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Duro De La Viuda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223710280_1.jpg",
+    "sku": "8410223710280",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Chocococo Daylish Light 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016107365_1.jpg",
+    "sku": "7503016107365",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Chocolate Crocante El Almendro 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223904498_1.jpg",
+    "sku": "8410223904498",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Duro El Almendro 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223872971_1.jpg",
+    "sku": "8410223872971",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Duro El Almendro Sin Azucar 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223902067_1.jpg",
+    "sku": "8410223902067",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Nata Nuez 250gr De La Viuda 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223909080_1.jpg",
+    "sku": "8410223909080",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengues Sabor Coco Daylish Light 62 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016107099_1.jpg",
+    "sku": "7503016107099",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Frutas De La Viuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223801377_1.jpg",
+    "sku": "8410223801377",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Chocolate Crocante El Almendro 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223872995_1.jpg",
+    "sku": "8410223872995",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Duro Con Naranja El Almendro 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223905594_1.jpg",
+    "sku": "8410223905594",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Praline Mousse Chocolate De La Viuda 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223701851_1.jpg",
+    "sku": "8410223701851",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Tres Chocolates De La Viuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223703145_1.jpg",
+    "sku": "8410223703145",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Chocolate Negro De La Viuda Bombones 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223608099_1.jpg",
+    "sku": "8410223608099",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Panettone De Frutas De La Viuda 750 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223704456_1.jpg",
+    "sku": "8410223704456",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Blando Con Chocolate El Almendro 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223875071_1.jpg",
+    "sku": "8410223875071",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Con Galleta Caramelizada Delaviuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223706078_1.jpg",
+    "sku": "8410223706078",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Crocante Con Chocolate De La Viuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223902340_1.jpg",
+    "sku": "8410223902340",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Almendra Con Chocolate Blanco El Almendro Thin 144 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223875224_1.jpg",
+    "sku": "8410223875224",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Yema Tostada El Almendro Sin Azucar 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223902135_1.jpg",
+    "sku": "8410223902135",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turrones Sin Azucar El Almendro 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223909820_1.jpg",
+    "sku": "8410223909820",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turrones Surtidos El Almendro 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223873435_1.jpg",
+    "sku": "8410223873435",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Cafe Cappuccino Instantaneo Vainilla Puro Gusto 56 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502261230224_1.jpg",
+    "sku": "7502261230224",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Merengue Nuez Con Chocolate Bote Daylish 99 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016107327_1.jpg",
+    "sku": "7503016107327",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Surtido Turrones De La Viuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223702704_1.jpg",
+    "sku": "8410223702704",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Torta Imperial El Almendro Sin Azucar 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223872704_1.jpg",
+    "sku": "8410223872704",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Torta Imperial Suprema El Almendro 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223872681_1.jpg",
+    "sku": "8410223872681",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Trufas De Cacao Con Naranja De La Viuda 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223608105_1.jpg",
+    "sku": "8410223608105",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Trufas De Chocolate Blando De La Viuda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223602523_1.jpg",
+    "sku": "8410223602523",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Al Punto De Sal El Almendro 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223905389_1.jpg",
+    "sku": "8410223905389",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Cremoso De Avellana 200g Delaviuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223704357_1.jpg",
+    "sku": "8410223704357",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Almendra Con Caramelo Y Sal El Almendro Thin 144 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223875248_1.jpg",
+    "sku": "8410223875248",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Almendra Con Chocolatecoco El Almendro Thin 144 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223875231_1.jpg",
+    "sku": "8410223875231",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Cafe Capuccino Instantaneo Moka Puro Gusto 56 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502261230231_1.jpg",
+    "sku": "7502261230231",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Chocolate Con Avellana De La Viuda Bombones 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223601786_1.jpg",
+    "sku": "8410223601786",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Cocada Con Cajeta Daylish 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016107341_1.jpg",
+    "sku": "7503016107341",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Palitos De Turron Tradicional El Almendro 136 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223905907_1.jpg",
+    "sku": "8410223905907",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Panettone Brownie De La Viuda 750 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223704487_1.jpg",
+    "sku": "8410223704487",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Surtido Turrones De La Viuda 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223704012_1.jpg",
+    "sku": "8410223704012",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Torta Imperial Con Guirlache El Almendro 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223904238_1.jpg",
+    "sku": "8410223904238",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Torta Turron De Alicante Pablo Garrigos Ibañez Delicatessen 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8414713002008_1.jpg",
+    "sku": "8414713002008",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Trufas Al Cacao De La Viuda 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223601779_1.jpg",
+    "sku": "8410223601779",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Trufas De Chocolate Con Leche De La Viuda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223602738_1.jpg",
+    "sku": "8410223602738",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Blando 150gr De La Viuda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223550145_1.jpg",
+    "sku": "8410223550145",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Crema De Almendras Extra San Andrés 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413725003973_1.jpg",
+    "sku": "8413725003973",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Chocolate Fondant Almendras Pablo Garrigos Ibañez Delicatessen 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8414713000110_1.jpg",
+    "sku": "8414713000110",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Duro Almendra Suprema San Andrés 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413725001160_1.jpg",
+    "sku": "8413725001160",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Finiiisimo Duro 160g El Almendro 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223877280_1.jpg",
+    "sku": "8410223877280",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Seleccion El Almendro 370 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223909776_1.jpg",
+    "sku": "8410223909776",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Varios Chocolates El Almendro 3 Pack 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223904467_1.jpg",
+    "sku": "8410223904467",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Variedad De Turrones De La Viuda 3 Pack 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223873176_1.jpg",
+    "sku": "8410223873176",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Chocolate Negro Y Dulce De Leche De La Viuda Bombones 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223601793_1.jpg",
+    "sku": "8410223601793",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Mazapan De Leche Con Almendra Laposse 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/717557060127_1.jpg",
+    "sku": "717557060127",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Mazapan De Leche Con Nuez Laposse 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/717557060226_1.jpg",
+    "sku": "717557060226",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Palitos De Turron Caramelo Y Chocolate El Almendro 126 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223905921_1.jpg",
+    "sku": "8410223905921",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Panettone De Chocolate De La Viuda 750 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223704463_1.jpg",
+    "sku": "8410223704463",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Sticks De Turron El Almendro 145 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223909042_1.jpg",
+    "sku": "8410223909042",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Torta Imperial De La Viuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223720012_1.jpg",
+    "sku": "8410223720012",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Torta Imperial Monerris 150 Grs Monerris 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223550886_1.jpg",
+    "sku": "8410223550886",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron 1880 Jijona 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725711116122_1.jpg",
+    "sku": "725711116122",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Blando Almendra Suprema San Andrés 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413725001191_1.jpg",
+    "sku": "8413725001191",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Coco 250gr De La Viuda 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223909073_1.jpg",
+    "sku": "8410223909073",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Almendra Avellana Y Pistache Pablo Garrigos Ibañez Delicatessen 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8414713001445_1.jpg",
+    "sku": "8414713001445",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Jijona Pablo Garrigos Ibañez Delicatessen 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8414713000042_1.jpg",
+    "sku": "8414713000042",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron De Yema Tostada Pablo Garrigos Ibañez Delicatessen 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8414713000066_1.jpg",
+    "sku": "8414713000066",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Duro De Almendras Extra San Andrés 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413725003966_1.jpg",
+    "sku": "8413725003966",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  },
+  {
+    "titulo": "Turron Finiiisimo Crocanti 180 Gr El Almendro 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223877273_1.jpg",
+    "sku": "8410223877273",
+    "categorias": "Dulces",
+    "subcategoria": "Dulces tradicionales"
+  }
+]

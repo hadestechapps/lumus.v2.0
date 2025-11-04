@@ -1,0 +1,765 @@
+[
+  {
+    "titulo": "Pistaches Sin Cascara Wonderful 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14113701402_1.jpg",
+    "sku": "14113701402",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nueces De La India Kirkland Signature 1.13 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619142453_1.jpg",
+    "sku": "96619142453",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez De La India Premier 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020702068_1.jpg",
+    "sku": "7503020702068",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semilla De Calabaza Tostada Cashitas 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/760573090388_1.jpg",
+    "sku": "760573090388",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nueces Surtidas Kirkland Signature 1.13 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619885725_1.jpg",
+    "sku": "96619885725",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendras Selectas Natures Heart 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252480171_1.jpg",
+    "sku": "7502252480171",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Sin Cascara Kirkland Signature 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619107698_1.jpg",
+    "sku": "96619107698",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nueces Mixtas Sin Sal Kirkland Signature 1.13 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619885718_1.jpg",
+    "sku": "96619885718",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Tostados Sal Wonderful 227 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14113910477_1.jpg",
+    "sku": "14113910477",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez De La India Horneada Cashitas 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/760573090371_1.jpg",
+    "sku": "760573090371",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendra Natural Golden Hills 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409030035_1.jpg",
+    "sku": "7506409030035",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Sin Cascara Poca Sal Wonderful 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14113700092_1.jpg",
+    "sku": "14113700092",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendra Natural Fileteada Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234861653_1.jpg",
+    "sku": "7502234861653",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semilla De Calabaza Tostada Belara 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234862940_1.jpg",
+    "sku": "7502234862940",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semilla De Girasol Garapiñada La Finca 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7508006199252_1.jpg",
+    "sku": "7508006199252",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Con Cascara Sin Sal Wonderful 227 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14113911962_1.jpg",
+    "sku": "14113911962",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Frutas Coleccion Nature'S Heart Terrafertil 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252480607_1.jpg",
+    "sku": "7502252480607",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez De La India Nature'S Heart Terrafertil 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252481079_1.jpg",
+    "sku": "7502252481079",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez Garapiñada Monk Life 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011325658_1.jpg",
+    "sku": "7503011325658",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semillas Girasol Natural Tostado Sin Sal Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003877318_1.jpg",
+    "sku": "7503003877318",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semilla De Calabaza Tostada Sin Sal Belara 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234862957_1.jpg",
+    "sku": "7502234862957",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Ajonjoli Acaramelado Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003877509_1.jpg",
+    "sku": "7503003877509",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla De Semillas Cacahuates Arandanos Natures Heart Nutty Berry Mix 196 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252488580_1.jpg",
+    "sku": "7502252488580",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nueces Mixtas Pasas Y Arandanos Cashitas 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/760573080082_1.jpg",
+    "sku": "760573080082",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Nature'S Heart Terrafertil 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252480287_1.jpg",
+    "sku": "7502252480287",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez De La India Sal Cashitas 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/760573090364_1.jpg",
+    "sku": "760573090364",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Maíz Enchilado Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234860847_1.jpg",
+    "sku": "7502234860847",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez De La India Nature'S Heart Terrafertil 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252481000_1.jpg",
+    "sku": "7502252481000",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Chile Wonderful 198 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14113913263_1.jpg",
+    "sku": "14113913263",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Chia Natural Belara 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234862155_1.jpg",
+    "sku": "7502234862155",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Premier 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020702082_1.jpg",
+    "sku": "7503020702082",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semilla De Calabaza Blanca Tostada Belara 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234862933_1.jpg",
+    "sku": "7502234862933",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez Pecana Natures Heart 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252481024_1.jpg",
+    "sku": "7502252481024",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Nature'S Heart Terrafertil 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252481901_1.jpg",
+    "sku": "7502252481901",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez De La India Sin Sal Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234860793_1.jpg",
+    "sku": "7502234860793",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Sin Cascara Sal Y Vinagre Wonderful 155 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14113700368_1.jpg",
+    "sku": "14113700368",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Sin Cascara Chile Wonderful 155 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14113910859_1.jpg",
+    "sku": "14113910859",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez Acaramelada Belara 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234863008_1.jpg",
+    "sku": "7502234863008",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Sin Cascara Jalapeño Limon Wonderful 155 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14113701730_1.jpg",
+    "sku": "14113701730",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistacho Americano Natures Heart 200 G Natures Heart 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252488238_1.jpg",
+    "sku": "7502252488238",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Enjambres Nueces India Con Almendra Kirkland Signature 907 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619440498_1.jpg",
+    "sku": "96619440498",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Nature'S Heart Terrafertil 600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252481406_1.jpg",
+    "sku": "7502252481406",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez De La India Tostada Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003877448_1.jpg",
+    "sku": "7503003877448",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Sal Y Pimienta Wonderful 198 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14113913256_1.jpg",
+    "sku": "14113913256",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semillas De Girasol Fritas Baturrica 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8420335660205_1.jpg",
+    "sku": "8420335660205",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nueces Mixtas Y Semillas Cashitas 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/760573090418_1.jpg",
+    "sku": "760573090418",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendra Tostada Premier 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020702044_1.jpg",
+    "sku": "7503020702044",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Premier Tostado C Sal Mar 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503029320218_1.jpg",
+    "sku": "7503029320218",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Nature'S Heart Terrafertil 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7709690590688_1.jpg",
+    "sku": "7709690590688",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Nature'S Heart Terrafertil 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252480263_1.jpg",
+    "sku": "7502252480263",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nueces Mixtas Semillas Y Uva Pasa Cashitas 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/760573079062_1.jpg",
+    "sku": "760573079062",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Maíz Enchilado Sin Azucar Nature'S Heart Terrafertil 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252484902_1.jpg",
+    "sku": "7502252484902",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nueces De La India Caramelo Mantequilla Kirkland Signature 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619047697_1.jpg",
+    "sku": "96619047697",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendras Con Sal De Mar Blue Diamond 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41570059821_1.jpg",
+    "sku": "41570059821",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Chicharo Frito Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003877301_1.jpg",
+    "sku": "7503003877301",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez Western Premier 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020702075_1.jpg",
+    "sku": "7503020702075",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendras Tostadas Con Miel Blue Diamond 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41570072561_1.jpg",
+    "sku": "41570072561",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla De Cacahuate Haba Y Maíz Picosito Natures Heart 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252488160_1.jpg",
+    "sku": "7502252488160",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Nature'S Heart Terrafertil 178 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252480317_1.jpg",
+    "sku": "7502252480317",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Nature'S Heart Terrafertil 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252482038_1.jpg",
+    "sku": "7502252482038",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semilla De Calabaza Acaramelada Belara 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234867488_1.jpg",
+    "sku": "7502234867488",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Botana Energetico Mix Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234862001_1.jpg",
+    "sku": "7502234862001",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Hora Feliz Nature'S Heart Terrafertil 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252480294_1.jpg",
+    "sku": "7502252480294",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendra Ahumada Belara 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234867471_1.jpg",
+    "sku": "7502234867471",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistache Tostado Baturrica 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8420335661189_1.jpg",
+    "sku": "8420335661189",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendra Tostada Belara 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234863688_1.jpg",
+    "sku": "7502234863688",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Amaranto En Obleas Con Chocolate Belara 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003877479_1.jpg",
+    "sku": "7503003877479",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Frutas Nature'S Heart Terrafertil 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252484957_1.jpg",
+    "sku": "7502252484957",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Nature'S Heart Terrafertil 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252484964_1.jpg",
+    "sku": "7502252484964",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez Natural Pelada T-Care 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8420335778122_1.jpg",
+    "sku": "8420335778122",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendra Natural Premier 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020702037_1.jpg",
+    "sku": "7503020702037",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Tostados Eagle 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410148511641_1.jpg",
+    "sku": "8410148511641",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semillas Girasol Enchilado Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003877325_1.jpg",
+    "sku": "7503003877325",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendras Sabor Ahuamado Blue Diamond 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41570030837_1.jpg",
+    "sku": "41570030837",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez De La India Con Chipotle The Nut House 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020657955_1.jpg",
+    "sku": "7503020657955",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Frutas Nature'S Heart Terrafertil 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252484971_1.jpg",
+    "sku": "7502252484971",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Frutas Nature'S Heart Terrafertil 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252485077_1.jpg",
+    "sku": "7502252485077",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Maíz Tostado Bbq Lata Salysol 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8423371007898_1.jpg",
+    "sku": "8423371007898",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mexcla De Semillas Arandanos Y Nueces Natur Source 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020427831_1.jpg",
+    "sku": "7503020427831",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Nature'S Heart Terrafertil 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252485060_1.jpg",
+    "sku": "7502252485060",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendra Tostada Sin Sal Belara 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234863718_1.jpg",
+    "sku": "7502234863718",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendra Cocoa Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003877103_1.jpg",
+    "sku": "7503003877103",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Garbanzo Crujientes Chipotle Banzitos 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7401176100649_1.jpg",
+    "sku": "7401176100649",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nuez De La India Acaramelada Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003877806_1.jpg",
+    "sku": "7503003877806",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendras Bold Con Habanero Sabor Bbq Blue Diamond 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41570050392_1.jpg",
+    "sku": "41570050392",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Frutas Cacao Nature'S Heart Terrafertil 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252484995_1.jpg",
+    "sku": "7502252484995",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Socialite Nature'S Heart Terrafertil 178 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252480300_1.jpg",
+    "sku": "7502252480300",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendras Tostadas Salysol 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8423371007867_1.jpg",
+    "sku": "8423371007867",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Botana De Nueces Con Ajonjoli Y Chia Yomms Deli Nuts 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326919572_1.jpg",
+    "sku": "7500326919572",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Botana Mix Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234860830_1.jpg",
+    "sku": "7502234860830",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Nueces Frutas Nature'S Heart Terrafertil 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252485121_1.jpg",
+    "sku": "7502252485121",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendras Sabor Chile Y Limon Blue Diamond 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41570147542_1.jpg",
+    "sku": "41570147542",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Botana Mix De Lujo Tostada Sin Sal Belara 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234866399_1.jpg",
+    "sku": "7502234866399",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla De Semillas Cocktail Lata Salysol 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8423371000080_1.jpg",
+    "sku": "8423371000080",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla De Semillas Cocktail Lata Salysol 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8423371002541_1.jpg",
+    "sku": "8423371002541",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla De Semillas Naturales T-Care 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8420335778054_1.jpg",
+    "sku": "8420335778054",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Cacahuates Y Nueces Con Miel Y Sa Eagle 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410148511665_1.jpg",
+    "sku": "8410148511665",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla De Nueces Pecanas Sahale 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/893869000065_1.jpg",
+    "sku": "893869000065",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Nueces Con Piña Y Nopal Enchilados Yomms Deli Nuts 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326919510_1.jpg",
+    "sku": "7500326919510",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Salysol 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8423371005009_1.jpg",
+    "sku": "8423371005009",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendra Tostada Con Piel Baturrica 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8420335661295_1.jpg",
+    "sku": "8420335661295",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendras Salysol 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8423371004958_1.jpg",
+    "sku": "8423371004958",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla De Semillas Baturrica 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8420335661196_1.jpg",
+    "sku": "8420335661196",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Pistaches Lata Salysol 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8423371007843_1.jpg",
+    "sku": "8423371007843",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Semillas Agridulce Mix Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234860076_1.jpg",
+    "sku": "7502234860076",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Almendras Habanero Bbq Blue Diamond 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41570053317_1.jpg",
+    "sku": "41570053317",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla De Nueces Semillas Arandanos Y Fideos Natur Source 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020427855_1.jpg",
+    "sku": "7503020427855",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Mezcla Semillas Agridulces Sin Sal Belara 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502234862711_1.jpg",
+    "sku": "7502234862711",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  },
+  {
+    "titulo": "Botana De Nueces Con Coco Yomms Deli Nuts 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326919541_1.jpg",
+    "sku": "7500326919541",
+    "categorias": "Botanas",
+    "subcategoria": "Semillas"
+  }
+]

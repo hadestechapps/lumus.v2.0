@@ -1,0 +1,4328 @@
+[
+  {
+    "titulo": "Barras De Granola Crunchy Miel Nature Valley 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/16000211414_1.jpg",
+    "sku": "16000211414",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Granola Proteína Y Chocolate Nature Valley 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015772281_1.jpg",
+    "sku": "7503015772281",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Granola Con Chocolate Nature Valley Sweet And Salty 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015772120_1.jpg",
+    "sku": "7503015772120",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras Cacahuate Con Proteina Y Caramelo Nature Valley 201 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/16000412699_1.jpg",
+    "sku": "16000412699",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Oreo Nabisco Clasica 252 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210575395_1.jpg",
+    "sku": "7622210575395",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Cuernitos Tia Rosa 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030475484_1.jpg",
+    "sku": "7501030475484",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Marias Gamesa 850 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000625062_1.jpg",
+    "sku": "7501000625062",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Marias Gamesa 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000658923_1.jpg",
+    "sku": "7501000658923",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Marias Gamesa 510 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000655380_1.jpg",
+    "sku": "7501000655380",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Cuernitos Rebanado Tia Rosa 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503031028799_1.jpg",
+    "sku": "7503031028799",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladitas Gamesa 504 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478018192_1.jpg",
+    "sku": "7500478018192",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Ritz Fresh Stack 308 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210827951_1.jpg",
+    "sku": "7622210827951",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Principe Chocolate Marinela 315 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034672104_1.jpg",
+    "sku": "7503034672104",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Mantecadas Bimbo 8 Pza 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000106325_1.jpg",
+    "sku": "7501000106325",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladitas Gamesa 240 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478018215_1.jpg",
+    "sku": "7500478018215",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chokis Gamesa 399 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478008957_1.jpg",
+    "sku": "7500478008957",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Canelitas Marinela 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810003114_1.jpg",
+    "sku": "7500810003114",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chokis Clasicas Gamesa 228 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478014552_1.jpg",
+    "sku": "7500478014552",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Mini Oreo Nabisco 226 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000015923_1.jpg",
+    "sku": "44000015923",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Ritz 356 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210833938_1.jpg",
+    "sku": "7622210833938",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Doradas Marbu Nabisco 696 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300347956_1.jpg",
+    "sku": "7622300347956",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Ritz 534 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210833686_1.jpg",
+    "sku": "7622210833686",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Doradas Marias Gamesa 456 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478037216_1.jpg",
+    "sku": "7500478037216",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Mamut Gamesa 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000612406_1.jpg",
+    "sku": "7501000612406",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno De Fresa Barritas Marinela 268 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810000977_1.jpg",
+    "sku": "7500810000977",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Mini Gansito Marinela 192 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503029445140_1.jpg",
+    "sku": "7503029445140",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Con Cobertura Chocolate Blanco Oreo Nabisco White Fudge 305.6 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622201753733_1.jpg",
+    "sku": "7622201753733",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Integral Habaneras Gamesa 468 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000662616_1.jpg",
+    "sku": "7501000662616",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Negrito Nito Bimbo 4 Pza 248 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000106301_1.jpg",
+    "sku": "7501000106301",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Donas Bimbo 158 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030474227_1.jpg",
+    "sku": "7501030474227",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Arroz Y Quinoa Sanissimo 112 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810024683_1.jpg",
+    "sku": "7500810024683",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Polvorones Marinela 296 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810003251_1.jpg",
+    "sku": "7500810003251",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Doradas Marias Gamesa 171 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478037247_1.jpg",
+    "sku": "7500478037247",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chispas De Chocolate Chips Ahoy Nabisco 257.6 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210576224_1.jpg",
+    "sku": "7622210576224",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Doraditas Tia Rosa 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000142804_1.jpg",
+    "sku": "7501000142804",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Oreo Nabisco 114 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210833662_1.jpg",
+    "sku": "7622210833662",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tipo Sándwich Relleno Pay Limón Marias Gamesa Postrecitos 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478044894_1.jpg",
+    "sku": "7500478044894",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panque De Nuez Bimbo 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810015810_1.jpg",
+    "sku": "7500810015810",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Avena Chocolate Quaker 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478004690_1.jpg",
+    "sku": "7500478004690",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Arroz Integral Sanissimo 112 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810024669_1.jpg",
+    "sku": "7500810024669",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Saladitas Gamesa 140 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478042128_1.jpg",
+    "sku": "7500478042128",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Sabor Vainilla Oreo Nabisco 252 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210575333_1.jpg",
+    "sku": "7622210575333",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno De Piña Barritas Marinela 268 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810000960_1.jpg",
+    "sku": "7500810000960",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Donita Espolvorea Bimbo 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030418399_1.jpg",
+    "sku": "7501030418399",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Mini Pinguinos Marinela 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503029445126_1.jpg",
+    "sku": "7503029445126",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Marias La Moderna 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38629000729_1.jpg",
+    "sku": "38629000729",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Bombitos Gamesa 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478005833_1.jpg",
+    "sku": "7500478005833",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Bigotes Chocolate Tia Rosa 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810030974_1.jpg",
+    "sku": "7500810030974",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Arroz Inflado Rice Krispies Treats Kelloggs 132 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008006450_1.jpg",
+    "sku": "7501008006450",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Surtidas Pekepakes Gamesa 374 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478045051_1.jpg",
+    "sku": "7500478045051",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Ritz 89 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210833709_1.jpg",
+    "sku": "7622210833709",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Bimbolunch Bimbo 6 Pack 354 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000146741_1.jpg",
+    "sku": "7501000146741",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Crackets Gamesa 348 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478018741_1.jpg",
+    "sku": "7500478018741",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chispas De Chocolate Triki Trakes Marinela 255 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034672159_1.jpg",
+    "sku": "7503034672159",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Habaneras Gamesa Clasica 424 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000662609_1.jpg",
+    "sku": "7501000662609",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Rellena De Crema De Avellana Nutella B-Ready 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500227848_1.jpg",
+    "sku": "8000500227848",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Roles De Canela Bimbo 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000309726_1.jpg",
+    "sku": "7501000309726",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Integral Habaneras Gamesa 117 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000662654_1.jpg",
+    "sku": "7501000662654",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Arroz Con Chocolate Sanissimo 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810028612_1.jpg",
+    "sku": "7500810028612",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Relleno De Chocolate Bimbo Crossantines 96 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503031361209_1.jpg",
+    "sku": "7503031361209",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panque Marmoleado Bimbo 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810015797_1.jpg",
+    "sku": "7500810015797",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Doradas Marbu Nabisco 174 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300347963_1.jpg",
+    "sku": "7622300347963",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Granola Con Cacahuate Nature Valley Sweet And Salty 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015772144_1.jpg",
+    "sku": "7503015772144",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Bimbunuelos Bimbo 99 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030472698_1.jpg",
+    "sku": "7501030472698",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panecillos De Salvado Con Miel Y Avena Taifelds 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035411401_1.jpg",
+    "sku": "7501035411401",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panque Con Pasas Bimbo 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810015803_1.jpg",
+    "sku": "7500810015803",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Amaranto Taifelds 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249130232_1.jpg",
+    "sku": "7502249130232",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Mini Choco Roles Marinela 224 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503029445133_1.jpg",
+    "sku": "7503029445133",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Varios Sabores Cremax Gamesa Waffer 322 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000655151_1.jpg",
+    "sku": "7501000655151",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Granola Con Frutas Y Almendras Golden Hills 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409019511_1.jpg",
+    "sku": "7506409019511",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Chocolate Stila Quaker 138 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501761864816_1.jpg",
+    "sku": "7501761864816",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Canelitas Marinela 224 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030418542_1.jpg",
+    "sku": "7501030418542",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Madalenas Bimbo 93 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030477488_1.jpg",
+    "sku": "7501030477488",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Fresa Stila Quaker 150 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501761863291_1.jpg",
+    "sku": "7501761863291",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Crackets Gamesa 208 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478027606_1.jpg",
+    "sku": "7500478027606",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Canelitas Marinela Bites Canelitas Bites 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032606668_1.jpg",
+    "sku": "7503032606668",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno De Fresa Barritas Marinela Mini 222 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030457190_1.jpg",
+    "sku": "7501030457190",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Principe Avellanas Marinela 315 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034672067_1.jpg",
+    "sku": "7503034672067",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Flor De Naranjo Gamesa 600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000650552_1.jpg",
+    "sku": "7501000650552",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Vainilla Cremax Gamesa Waffer 322 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000654840_1.jpg",
+    "sku": "7501000654840",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Polvorones Marinela 310 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030418559_1.jpg",
+    "sku": "7501030418559",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Avena Manzana Y Canela Quaker 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478004720_1.jpg",
+    "sku": "7500478004720",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Y Sabores A Fruta Froot Loops Kelloggs 108 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008051030_1.jpg",
+    "sku": "7501008051030",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocolate Cremax Gamesa Waffer 322 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000654727_1.jpg",
+    "sku": "7501000654727",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Mini Muffins Chispas Chocolate Bimbo Little Bites 234 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810032190_1.jpg",
+    "sku": "7500810032190",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Avena Integral Chispas Chocola Quaker Linea 0% 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478025039_1.jpg",
+    "sku": "7500478025039",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Clasica Breton Dare 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/55653670247_1.jpg",
+    "sku": "55653670247",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Macma Waffer 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002036_1.jpg",
+    "sku": "850697002036",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Con Chocolate All-Bran Kelloggs 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008075067_1.jpg",
+    "sku": "7501008075067",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Combinado Emperador Gamesa 382 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478013784_1.jpg",
+    "sku": "7500478013784",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Merengue Arcoiris Gamesa 448 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000617432_1.jpg",
+    "sku": "7501000617432",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Arroz Y Maíz Sanissimo 112 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810024676_1.jpg",
+    "sku": "7500810024676",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Moras Stila Quaker 150 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501761847970_1.jpg",
+    "sku": "7501761847970",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Con Queso Nabisco Ritz 180 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622201390051_1.jpg",
+    "sku": "7622201390051",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno De Moras Barritas Marinela 268 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810000984_1.jpg",
+    "sku": "7500810000984",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Con Relleno Sabor Chocolate Oreo Nabisco 252 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210575302_1.jpg",
+    "sku": "7622210575302",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Avena Frutos Rojos Quaker 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478004713_1.jpg",
+    "sku": "7500478004713",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Malvavisco Sponch Marinela 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810003244_1.jpg",
+    "sku": "7500810003244",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Mamut Gamesa 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047703_1.jpg",
+    "sku": "7500478047703",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno De Cajeta Florentinas Gamesa 332 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000673209_1.jpg",
+    "sku": "7501000673209",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Pastisetas Suandy 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000133208_1.jpg",
+    "sku": "7501000133208",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chokis Clasicas Gamesa 266 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047666_1.jpg",
+    "sku": "7500478047666",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Animalitos Gamesa 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000649419_1.jpg",
+    "sku": "7501000649419",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Habaneras Gamesa Trigo Entero 270 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000601981_1.jpg",
+    "sku": "7501000601981",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Merengue Arcoiris Gamesa 185 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000625253_1.jpg",
+    "sku": "7501000625253",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Con Malvaviscos Lucky Charms General Mills 192 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/16000467576_1.jpg",
+    "sku": "16000467576",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tipo Sándwich Relleno Pay Mango Marias Gamesa Postrecitos 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478044900_1.jpg",
+    "sku": "7500478044900",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Barras De Coco Gamesa 468 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000673155_1.jpg",
+    "sku": "7501000673155",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chipichocs Gaveti Sin Azucar 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024543087_1.jpg",
+    "sku": "7503024543087",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Granola Frutería Nature Valley 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015772106_1.jpg",
+    "sku": "7503015772106",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno De Piña Barritas Marinela Mini 222 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030457183_1.jpg",
+    "sku": "7501030457183",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Avena Vainilla Quaker 0% Azucar 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478006168_1.jpg",
+    "sku": "7500478006168",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Roles De Canela Glaseados Bimbo 205 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503030374002_1.jpg",
+    "sku": "7503030374002",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Manzana Stila Quaker 150 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501761847987_1.jpg",
+    "sku": "7501761847987",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Trigo Avena Y Nuez Multigrano Bimbo 204 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030424369_1.jpg",
+    "sku": "7501030424369",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Colchones Sabor Naranja Bimbo 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000112203_1.jpg",
+    "sku": "7501000112203",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Mantecadas Vainilla Tia Rosa 157.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030456322_1.jpg",
+    "sku": "7501030456322",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Chocolate Semiamargo Special K Kelloggs 126 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008041413_1.jpg",
+    "sku": "7501008041413",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Abanico Macma 245 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002456_1.jpg",
+    "sku": "850697002456",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Buñuelos Con Canela Bimbuñuelos Bimbo 99 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810033173_1.jpg",
+    "sku": "7500810033173",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Cajeta Oreo Nabisco 252 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210533142_1.jpg",
+    "sku": "7622210533142",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Chocolate M&M Chocolate Rice Krispies Kelloggs 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008010242_1.jpg",
+    "sku": "7501008010242",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Abanico Mini Macma 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002685_1.jpg",
+    "sku": "850697002685",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Marías Relleno Chocoavellana Marias Gamesa Chocotella 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478039562_1.jpg",
+    "sku": "7500478039562",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Vainilla Emperador Gamesa 382 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478013777_1.jpg",
+    "sku": "7500478013777",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chispas De Chocolate Triki Trakes Marinela 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030418528_1.jpg",
+    "sku": "7501030418528",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Brownie Cosmic Little Debbie 372 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/24300041068_1.jpg",
+    "sku": "24300041068",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Mantechox Hersheys Bimbo 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810038789_1.jpg",
+    "sku": "7500810038789",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Cacao Delice Kinder 195 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500272640_1.jpg",
+    "sku": "8000500272640",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Arroz Chocolate Con Arandano Alquimia Sin Gluten 132 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503023769785_1.jpg",
+    "sku": "7503023769785",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sin Gluten Con Chispas Taifelds 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249131666_1.jpg",
+    "sku": "7502249131666",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Amaranto Con Arandano Taifelds 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249131109_1.jpg",
+    "sku": "7502249131109",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Animalitos Cuetara 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008701539_1.jpg",
+    "sku": "7501008701539",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Semitas De Piloncillo Tia Rosa 184 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030425243_1.jpg",
+    "sku": "7501030425243",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Avena Integral Choco Natural Balance Quaker 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501761864205_1.jpg",
+    "sku": "7501761864205",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Barquillos Macma 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002463_1.jpg",
+    "sku": "850697002463",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Crackets Gamesa 135 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478005512_1.jpg",
+    "sku": "7500478005512",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chokis Mix Gamesa 277.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478037537_1.jpg",
+    "sku": "7500478037537",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocolate Relleno Pay De Limón Oreo Nabisco 252 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210575364_1.jpg",
+    "sku": "7622210575364",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Minimarias 180gr Gamesa 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478015634_1.jpg",
+    "sku": "7500478015634",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Presidente Macma 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002500_1.jpg",
+    "sku": "850697002500",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Maple Dare 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/55653111351_1.jpg",
+    "sku": "55653111351",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Sabor Vainilla Frambues Special K Kelloggs 126 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008041574_1.jpg",
+    "sku": "7501008041574",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Rollos De Fruta Con Mango Bear 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5060139431033_1.jpg",
+    "sku": "5060139431033",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Principe Limon Marinela 315 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034672128_1.jpg",
+    "sku": "7503034672128",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Con Chispas De Choco Fiber One 151 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/16000426412_1.jpg",
+    "sku": "16000426412",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Rellenas De Fresa Bran Frut Bimbo 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000137237_1.jpg",
+    "sku": "7501000137237",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Sabor Capuchino 0% Granvita Sin Azúcar 132 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331531616_1.jpg",
+    "sku": "94331531616",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Pinguinos Marinela 2 Pza 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000153800_1.jpg",
+    "sku": "7501000153800",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Vainilla Mega Rice Krispies Treats Kelloggs 136 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008051078_1.jpg",
+    "sku": "7501008051078",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Arroz Chocolate Con Nuez Alquimia Sin Gluten 132 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503023769792_1.jpg",
+    "sku": "7503023769792",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panecillos De Avena Taifelds 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035421356_1.jpg",
+    "sku": "7501035421356",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Quinoa Bites Sabor Chocolate Dont Worry 74 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040248_1.jpg",
+    "sku": "7502259040248",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Panque Casero Tia Rosa 235 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503029151638_1.jpg",
+    "sku": "7503029151638",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Rollos De Fruta Con Frambuesa Bear 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5060139430647_1.jpg",
+    "sku": "5060139430647",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barra De Frutos Y Nueces Sabor Mora Azul Nakd 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5060088706534_1.jpg",
+    "sku": "5060088706534",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Orejitas Gabi 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030423379_1.jpg",
+    "sku": "7501030423379",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Ajonjoli Breton Dare 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/55653602088_1.jpg",
+    "sku": "55653602088",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barra De Frutos Y Nueces Sabor Cacao Nakd Protein 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5060088700112_1.jpg",
+    "sku": "5060088700112",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Real Macma 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002722_1.jpg",
+    "sku": "850697002722",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Rellenas De Fresa Quaker 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501761810202_1.jpg",
+    "sku": "7501761810202",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Marias Cuetara 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008702017_1.jpg",
+    "sku": "7501008702017",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tipo Sándwich Relleno Chocolate Emperador Gamesa Paketines 303 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478044610_1.jpg",
+    "sku": "7500478044610",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Vainilla Y Almendra 0% Granvita Sin Azúcar 132 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331310334_1.jpg",
+    "sku": "94331310334",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Gofrenata Macma 320 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002470_1.jpg",
+    "sku": "850697002470",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Rollos De Fruta Con Fresa Bear 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5060139430364_1.jpg",
+    "sku": "5060139430364",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Arroz Chocolate Mega Choco Krispis Kelloggs 136 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008051047_1.jpg",
+    "sku": "7501008051047",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Nuez Polvorones Gamesa 432 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000674077_1.jpg",
+    "sku": "7501000674077",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Rico Gamesa 424.8 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478040568_1.jpg",
+    "sku": "7500478040568",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Cocoa Marinela Huesitos 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810039755_1.jpg",
+    "sku": "7500810039755",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Chocolate Marias Gamesa 144 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478036486_1.jpg",
+    "sku": "7500478036486",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Con Pasas All-Bran Kelloggs 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008052655_1.jpg",
+    "sku": "7501008052655",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Besos De Nuez Gabi 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030476979_1.jpg",
+    "sku": "7501030476979",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Escoces Macma 330 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002517_1.jpg",
+    "sku": "850697002517",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Rellenas Fresa All-Bran Kelloggs 222 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008074749_1.jpg",
+    "sku": "7501008074749",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Mantecadas Nuez Bimbo 184 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030475514_1.jpg",
+    "sku": "7501030475514",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocolate Blanco Principe Marinela 315 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034672081_1.jpg",
+    "sku": "7503034672081",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Avena Sabor Chocolate Gaveti Sin Azucar 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462863210_1.jpg",
+    "sku": "7500462863210",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Marias Cuetara 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008702451_1.jpg",
+    "sku": "7501008702451",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Barras De Coco Gamesa 634 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000652273_1.jpg",
+    "sku": "7501000652273",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chispas De Chocolate Chokis Gamesa Paketon 180.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478013944_1.jpg",
+    "sku": "7500478013944",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Vainilla Maravillas Gamesa 464 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000673186_1.jpg",
+    "sku": "7501000673186",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Rollos De Fruta Con Manzana Bear 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5060139430913_1.jpg",
+    "sku": "5060139430913",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Granola Soft And Chewy 1.54 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619254125_1.jpg",
+    "sku": "96619254125",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Avena Con Nuez Taifelds 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249130584_1.jpg",
+    "sku": "7502249130584",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chispas De Chocolate Chips Ahoy Nabisco 128.8 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210576200_1.jpg",
+    "sku": "7622210576200",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Choco Roles Marinela 2 Pza 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75002275_1.jpg",
+    "sku": "75002275",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Tarta De Cereal Rellena Fresa Pop Tarts Kelloggs 384 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38000222719_1.jpg",
+    "sku": "38000222719",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Crisp Rellenas De Fresa Special K Kelloggs 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008048139_1.jpg",
+    "sku": "7501008048139",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras Suaves Sabor Canela Y Café Fiber One 151 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/16000457010_1.jpg",
+    "sku": "16000457010",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Coco Hawaianas Gamesa 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000673179_1.jpg",
+    "sku": "7501000673179",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Blueberry Y Chía Gaveti Sin Azucar 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024543339_1.jpg",
+    "sku": "7503024543339",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Cacao Delice 3 Pack Kinder 117 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500378212_1.jpg",
+    "sku": "8000500378212",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Con Malvavisco Y Chocolate Chocolatines Gamesa 252 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047291_1.jpg",
+    "sku": "7500478047291",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panecillos Miel Con Salvado Europeo 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089700063_1.jpg",
+    "sku": "7501089700063",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chia Sabor Naranja Gaveti Sin Azucar 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462863227_1.jpg",
+    "sku": "7500462863227",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Fresa Cremax Gamesa Waffer 322 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000654857_1.jpg",
+    "sku": "7501000654857",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Chocolate Y Almendras Special K Kelloggs Nut Bar 165 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38000148033_1.jpg",
+    "sku": "38000148033",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barra De Frutos Y Nueces Sabor Chocolate Nakd 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5060088701980_1.jpg",
+    "sku": "5060088701980",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Cacao Delice Kinder 39 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500267035_1.jpg",
+    "sku": "8000500267035",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barra De Frutos Y Nueces Sabor Caramelo Nakd Protein 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5060088700136_1.jpg",
+    "sku": "5060088700136",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Proteina Y Chocolate Special K Kelloggs 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008025635_1.jpg",
+    "sku": "7501008025635",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Abanico Macma Crispy Waffer 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002005_1.jpg",
+    "sku": "850697002005",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Arroz Sabor Chocolate Choco Krispis Kelloggs 114 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008055113_1.jpg",
+    "sku": "7501008055113",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sapori Cantuccini 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002590055417_1.jpg",
+    "sku": "8002590055417",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Nuez Emperador Gamesa 382 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478014033_1.jpg",
+    "sku": "7500478014033",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Crisp Rellenas De Mora Special K Kelloggs 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008048122_1.jpg",
+    "sku": "7501008048122",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Y Sabores A Fruta Mega Froot Loops Kelloggs 136 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008051061_1.jpg",
+    "sku": "7501008051061",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tipo Wafer Relleno Chocolate Cremax Gamesa Paketón 213 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000612130_1.jpg",
+    "sku": "7501000612130",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Cacahuate Chocolate Extra Kelloggs 130 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008035702_1.jpg",
+    "sku": "7501008035702",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Rutos Rojos Stila Quaker 138 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478010554_1.jpg",
+    "sku": "7500478010554",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Animalitos Cuetara 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008701102_1.jpg",
+    "sku": "7501008701102",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Combinado Lili 365 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/724974000995_1.jpg",
+    "sku": "724974000995",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Chocolate Y Cacahuate Golden Hills 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409019610_1.jpg",
+    "sku": "7506409019610",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Arroz Endulzado Mega Zucaritas Kelloggs 136 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008051054_1.jpg",
+    "sku": "7501008051054",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Rellenas De Piña Bran Frut Bimbo 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000137763_1.jpg",
+    "sku": "7501000137763",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Mantecadas Chocolate Tia Rosa 142.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030456124_1.jpg",
+    "sku": "7501030456124",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Maíz Endulzado Zucaritas Kelloggs 126 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008051023_1.jpg",
+    "sku": "7501008051023",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Tarta De Cereal Rellena Cookes And Cream Pop Tarts Kelloggs 384 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38000222450_1.jpg",
+    "sku": "38000222450",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Con Miel De Abeja Golden Hills 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409019603_1.jpg",
+    "sku": "7506409019603",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Cosecha Roja Sabor Fres Special K Kelloggs 126 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008041406_1.jpg",
+    "sku": "7501008041406",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chokis Gamesa Multipack 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478015924_1.jpg",
+    "sku": "7500478015924",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas De Crema De Avellana Nutella 304 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500310427_1.jpg",
+    "sku": "8000500310427",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barra Suave De Cacahuate Con Caramelo Fiber One 165 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/16000411494_1.jpg",
+    "sku": "16000411494",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Gansito Marinela 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030486367_1.jpg",
+    "sku": "7501030486367",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Rellenas De Fresa Nutrigrain Kelloggs 222 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008005033_1.jpg",
+    "sku": "7501008005033",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Bolitas De Nuez Marian 207 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899001087_1.jpg",
+    "sku": "20899001087",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Avena Con Arandanos Granvita 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331050124_1.jpg",
+    "sku": "94331050124",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Nata Macma Waffer 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002159_1.jpg",
+    "sku": "850697002159",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno De Vainilla Giro Gamesa 228 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000639632_1.jpg",
+    "sku": "7501000639632",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Granola Chocolate And Fruit Nature Valley 104 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015772243_1.jpg",
+    "sku": "7503015772243",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Tarta De Cereal Rellena Chocolate Pop Tarts Kelloggs 384 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38000222658_1.jpg",
+    "sku": "38000222658",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas De Chocolate Trazzos Marian 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899001063_1.jpg",
+    "sku": "20899001063",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Soletas Matilde Vicenzi 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350000462_1.jpg",
+    "sku": "8000350000462",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Rico Gamesa 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478041213_1.jpg",
+    "sku": "7500478041213",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Oreo Crunchies Oreo 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622201425050_1.jpg",
+    "sku": "7622201425050",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chispas De Chocolate Chips Ahoy Nabisco 351 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000032258_1.jpg",
+    "sku": "44000032258",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Mexicanas Cuetara 405 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008703489_1.jpg",
+    "sku": "7501008703489",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Avena Sabor Arandano Gaveti Sin Azucar 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462863203_1.jpg",
+    "sku": "7500462863203",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barra De Frutos Y Nueces Sabor Cacahuate Nakd 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5060088705230_1.jpg",
+    "sku": "5060088705230",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Crema Y Cebolla Ritz Nabisco 229 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000051051_1.jpg",
+    "sku": "44000051051",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Harina De Almendras Y Nuez Taifelds Keto 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249132397_1.jpg",
+    "sku": "7502249132397",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tartaletas Relleno De Fresa Marian 208 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899001070_1.jpg",
+    "sku": "20899001070",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Tarta De Cereal Rellena Cereza Pop Tarts Kelloggs 384 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38000222757_1.jpg",
+    "sku": "38000222757",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Arandano Y Almendras Special K Kelloggs Nut Bar 165 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38000148002_1.jpg",
+    "sku": "38000148002",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocolate Macma Waffer 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002791_1.jpg",
+    "sku": "850697002791",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pretzels Cubiertos De Chocolate Con Lech Flipz 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/872181000069_1.jpg",
+    "sku": "872181000069",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Amaranto Con Chocoalte Taifelds 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249132335_1.jpg",
+    "sku": "7502249132335",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Salada Ritz Nabisco Baja En Sodio 388 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000031190_1.jpg",
+    "sku": "44000031190",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Nuez Emperador Gamesa 273 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478039272_1.jpg",
+    "sku": "7500478039272",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Vainilla Maravillas Gamesa 600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000641499_1.jpg",
+    "sku": "7501000641499",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Harina De Almendra Taifelds Keto 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249132243_1.jpg",
+    "sku": "7502249132243",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocoavellana Caprice 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/84673020336_1.jpg",
+    "sku": "84673020336",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito De Chocolate Hersheys Marinela 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810039045_1.jpg",
+    "sku": "7500810039045",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Sabor Chocolate Pinguinos Marinela Hershey'S 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810041857_1.jpg",
+    "sku": "7500810041857",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Besos De Nuez Gabi 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810016282_1.jpg",
+    "sku": "7500810016282",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocolate Zaks Marian 192 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899752057_1.jpg",
+    "sku": "20899752057",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Rellenas Manzana Canela All-Bran Kelloggs 222 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008000045_1.jpg",
+    "sku": "7501008000045",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panecillos Miel Con Amaranto Europeo 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089700292_1.jpg",
+    "sku": "7501089700292",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Avena Sabor Amaranto Arándano Granvita 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14563004016_1.jpg",
+    "sku": "14563004016",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Mexicana Cuetara 135 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008703441_1.jpg",
+    "sku": "7501008703441",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rollo Macma Crispy Waffer 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002012_1.jpg",
+    "sku": "850697002012",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tipo Sándwich Relleno Chocolate Emperador Gamesa Paketón 222 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478043767_1.jpg",
+    "sku": "7500478043767",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Gansito Marinela Individual 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000153107_1.jpg",
+    "sku": "7501000153107",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sponch Marinela 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503030374842_1.jpg",
+    "sku": "7503030374842",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Para Helado Conos De Puebla Cono Chico 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015839007_1.jpg",
+    "sku": "7503015839007",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Ciruela Fiber Taifelds 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249130706_1.jpg",
+    "sku": "7502249130706",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Para Helado Conos De Puebla Cono Grande 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015839014_1.jpg",
+    "sku": "7503015839014",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Salada Pimienta Aceite De Oliva Breton Dare 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/55653670155_1.jpg",
+    "sku": "55653670155",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras Rellenas De Manzana Nutrigrain Kelloggs 222 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008005019_1.jpg",
+    "sku": "7501008005019",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Integral Con Chocolate Taifelds Veganas 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249131819_1.jpg",
+    "sku": "7502249131819",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Marbu Artiach Sin Azucar Añadida 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048964622_1.jpg",
+    "sku": "8436048964622",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtidas Marian Majestic 1000 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899001605_1.jpg",
+    "sku": "20899001605",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panecillos Miel Con Avena Europeo 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089700070_1.jpg",
+    "sku": "7501089700070",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Quinoa Bites Sabor Frutos Rojos Dont Worry 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040408_1.jpg",
+    "sku": "7502259040408",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Bizcochitos Gamesa 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478005857_1.jpg",
+    "sku": "7500478005857",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tipo Wafer Relleno Fresa Cremax Gamesa Paketón 213 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000612147_1.jpg",
+    "sku": "7501000612147",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pretzels Cuiertos De Chocolate Amargo Flipz 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/872181004067_1.jpg",
+    "sku": "872181004067",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Mantequilla Pastisetas Suandy Flow Pack 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810031278_1.jpg",
+    "sku": "7500810031278",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Queso Cheddar Ritz Nabisco 229 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000051068_1.jpg",
+    "sku": "44000051068",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Avena Con Nuez Granvita 135 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331001171_1.jpg",
+    "sku": "94331001171",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Crujientes Dare 173 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/55653600282_1.jpg",
+    "sku": "55653600282",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Tradicional Marian 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899087722_1.jpg",
+    "sku": "20899087722",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Roscas Con Canela Lili 234 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/724974000971_1.jpg",
+    "sku": "724974000971",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tartaletas Relleno De Fresa Marian 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899001797_1.jpg",
+    "sku": "20899001797",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Avena Chocochips La Oliva 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020977169_1.jpg",
+    "sku": "7503020977169",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Bocado De Dama Macma 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002494_1.jpg",
+    "sku": "850697002494",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Cuetara 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008754030_1.jpg",
+    "sku": "7501008754030",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras Rellenas De Mora Azul Nutrigrain Kelloggs 222 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008005569_1.jpg",
+    "sku": "7501008005569",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Hojaldradas Cuetara 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008713044_1.jpg",
+    "sku": "7501008713044",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas 9 Granos Y Semillas Super Cookies Taifelds Super Food 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249131833_1.jpg",
+    "sku": "7502249131833",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Higo 40 Pzas Natures Bakery 2.27 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/47495625042_1.jpg",
+    "sku": "47495625042",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Surtido De Galletas Con Chocolate Macma 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697003453_1.jpg",
+    "sku": "850697003453",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Brownie Taifelds Light 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249130393_1.jpg",
+    "sku": "7502249130393",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Brownie Chokis Gamesa 192 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000645954_1.jpg",
+    "sku": "7501000645954",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chispas De Chocolate Gapsa 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000288629_1.jpg",
+    "sku": "7503000288629",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Mere Poulard Sables 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860051053_1.jpg",
+    "sku": "3472860051053",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Finas Surtido Surtido Rico Gabi 375 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14437001868_1.jpg",
+    "sku": "14437001868",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereales Zero Azucares - Nacional 126 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601066602426_1.jpg",
+    "sku": "5601066602426",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tartaletas Relleno De Piña Marian 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899001803_1.jpg",
+    "sku": "20899001803",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Con Fresa Golden Hills 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409019627_1.jpg",
+    "sku": "7506409019627",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereales Y Linha Chocolate - Nacional 138 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601066602013_1.jpg",
+    "sku": "5601066602013",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Avena Con Granola Granvita 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331050322_1.jpg",
+    "sku": "94331050322",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Mezcla De Frutos Secos Golden Hills 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409019634_1.jpg",
+    "sku": "7506409019634",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Arroz Con Chocolate Y Frutos Rice Now 108 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034949374_1.jpg",
+    "sku": "7503034949374",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Integral Misura 385 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002590042745_1.jpg",
+    "sku": "8002590042745",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Doncellas Macma 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697003095_1.jpg",
+    "sku": "850697003095",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Platano Fiber Taifelds 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249130737_1.jpg",
+    "sku": "7502249130737",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas De Chocolate Chokis Gamesa 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000634224_1.jpg",
+    "sku": "7501000634224",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Varios Sabores Super Cookies Taifelds Super Food 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249131239_1.jpg",
+    "sku": "7502249131239",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Quinoa Bites Sabor Nuez Dont Worry 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502259040378_1.jpg",
+    "sku": "7502259040378",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barra De Granola Cubierta De Chocolate Nature Valley Sweet And Salty 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015772076_1.jpg",
+    "sku": "7503015772076",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Avena Sabor Yogurt De Fresa Granvita 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331310235_1.jpg",
+    "sku": "94331310235",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Florentina Chocotella Gamesa 83 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478037445_1.jpg",
+    "sku": "7500478037445",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tipo Sándwich Relleno Limón Emperador Gamesa Piruetas Paketón 211 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478015108_1.jpg",
+    "sku": "7500478015108",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Avena Con Cereales Y Semillas Granvita 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331310259_1.jpg",
+    "sku": "94331310259",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Caramelo Y Almendras Special K Kelloggs Nut Bar 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008016848_1.jpg",
+    "sku": "7501008016848",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Taifelds Light 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249131086_1.jpg",
+    "sku": "7502249131086",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Chocoavellana Wafer Rolls Caprice 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/84673570022_1.jpg",
+    "sku": "84673570022",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panecillos Miel Con Linaza Europeo 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089700667_1.jpg",
+    "sku": "7501089700667",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Capuchino Macma 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002784_1.jpg",
+    "sku": "850697002784",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Nuez Marianitas La Moderna 185 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38629001702_1.jpg",
+    "sku": "38629001702",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Tarta De Cereal Rellena Mora Azul Kelloggs 384 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38000222559_1.jpg",
+    "sku": "38000222559",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chocolate Obscuro Digestive Mc Vities 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000396014877_1.jpg",
+    "sku": "5000396014877",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Orejas De Mantequilla Hecho A Mano 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/665938020034_1.jpg",
+    "sku": "665938020034",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Granola Caramelo Y Chocolate Golden Hills 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409019504_1.jpg",
+    "sku": "7506409019504",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocolate Loacker Quadratini 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380005963_1.jpg",
+    "sku": "8000380005963",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Avena Con Chocolate Granvita 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331050216_1.jpg",
+    "sku": "94331050216",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Arroz Integral Espiga Blanca 120 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412945669419_1.jpg",
+    "sku": "8412945669419",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Palets Mantequilla Mere Poulard Palet 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860054016_1.jpg",
+    "sku": "3472860054016",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Orejitas Con Chocolate Marian 192 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899001094_1.jpg",
+    "sku": "20899001094",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletones Amaranto Y Naranja Europeo 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089700544_1.jpg",
+    "sku": "7501089700544",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Nueces Con Chocolate Kirkland Signature 960 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619188130_1.jpg",
+    "sku": "96619188130",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Tipo Sandwich Chocolate Emperador Gamesa 323 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047567_1.jpg",
+    "sku": "7500478047567",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Chocoavellana Wafer Rolls Caprice 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/84673023467_1.jpg",
+    "sku": "84673023467",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Con Relleno Sabor Chocolate Bimbo Crossantines 32 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503030374019_1.jpg",
+    "sku": "7503030374019",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereales Y Linha Frutos Rojos - Nacional 138 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601066602006_1.jpg",
+    "sku": "5601066602006",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Horneada Sabor Fresa Goldfish 173 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14100128052_1.jpg",
+    "sku": "14100128052",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Mantequilla Pastisetas Suandy Sin Azúcar Añadida 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810032275_1.jpg",
+    "sku": "7500810032275",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Chiquilin Artinata Artiach 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048964059_1.jpg",
+    "sku": "8436048964059",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Dulce La Moderna Navidad 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38629004161_1.jpg",
+    "sku": "38629004161",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletones Manzana Y Avena Europeo 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089700520_1.jpg",
+    "sku": "7501089700520",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cacahuate Avena Y Chocolate Golden Hills 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409019528_1.jpg",
+    "sku": "7506409019528",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Figuras Macma Crispy Waffer 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002029_1.jpg",
+    "sku": "850697002029",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Multigrano Misura 350 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002590042769_1.jpg",
+    "sku": "8002590042769",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Quinoa Super Cookies Taifelds Super Food 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249131246_1.jpg",
+    "sku": "7502249131246",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tartaletas Relleno De Fresa Macma 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697003309_1.jpg",
+    "sku": "850697003309",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tartaletas Relleno De Zarzamora Marian 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899001810_1.jpg",
+    "sku": "20899001810",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Bocadin Bimbo 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810026311_1.jpg",
+    "sku": "7500810026311",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Chocotorro Marinela 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000103065_1.jpg",
+    "sku": "7501000103065",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Bizcochos Sancho Panza 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410930002012_1.jpg",
+    "sku": "8410930002012",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Manzana Fiber Taifelds 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249130652_1.jpg",
+    "sku": "7502249130652",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas De Granos Enteros Y Semillas Dare 225 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/55653600442_1.jpg",
+    "sku": "55653600442",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Fino Cuetara 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008753415_1.jpg",
+    "sku": "7501008753415",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Napolitano Loacker Classic 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380007219_1.jpg",
+    "sku": "8000380007219",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Marian Navidad 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899003227_1.jpg",
+    "sku": "20899003227",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Calaverita Pinguinos Marinela 2 Pza 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810043424_1.jpg",
+    "sku": "7500810043424",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Zebra Little Debbie 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/24300041464_1.jpg",
+    "sku": "24300041464",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barra Cacahuate Con Proteina Y Chocolate Protein Nature Valley 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015772014_1.jpg",
+    "sku": "7503015772014",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Integral Surtidas Taifelds Sin Azucar 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035412002_1.jpg",
+    "sku": "7501035412002",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Para Helado Conos De Puebla Vaso 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015839021_1.jpg",
+    "sku": "7503015839021",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocolate Con Relleno Cremos Oreo Nabisco Mega Stuff 499 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000058692_1.jpg",
+    "sku": "44000058692",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Arandano Fiber Taifelds 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249130256_1.jpg",
+    "sku": "7502249130256",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Avena Con Arandanos Granvita 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331050117_1.jpg",
+    "sku": "94331050117",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Suspiros De Nuez 345 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899087746_1.jpg",
+    "sku": "20899087746",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Integral Con Arandano Taifelds Veganas 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249131826_1.jpg",
+    "sku": "7502249131826",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Barras De Coco Gamesa 365 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000601189_1.jpg",
+    "sku": "7501000601189",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chokis Chocotella Gamesa 192 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478024575_1.jpg",
+    "sku": "7500478024575",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Kellogg'S Choco Krispis 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008062074_1.jpg",
+    "sku": "7501008062074",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Cereal Rellenas Manzana Canela Fruit & Grain Bimbo 222 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030420132_1.jpg",
+    "sku": "7501030420132",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Walkers Tradicionales 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/39047001442_1.jpg",
+    "sku": "39047001442",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sandwich Sabor Limón Piruetas Emperador Gamesa 307 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047628_1.jpg",
+    "sku": "7500478047628",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Soletas Matilde Vicenzi 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350000585_1.jpg",
+    "sku": "8000350000585",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Vainilla Loacker Classic 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380007240_1.jpg",
+    "sku": "8000380007240",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barritas Con Semillas Y Almendras 52308 1 I Feel Food 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810033371_1.jpg",
+    "sku": "7500810033371",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Integral Sabor Nuez Taifelds Sin Azucar 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035412033_1.jpg",
+    "sku": "7501035412033",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Combinado De Roscas Lili 420 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/724974000131_1.jpg",
+    "sku": "724974000131",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Digestivas Fibra Fit Gaveti 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024543070_1.jpg",
+    "sku": "7503024543070",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Avena Arándano Y Coco La Oliva 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503014208002_1.jpg",
+    "sku": "7503014208002",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Avena Arándano Coco La Oliva 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020977183_1.jpg",
+    "sku": "7503020977183",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Thins Con Relleno Sabor Menta Oreo 371 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000054908_1.jpg",
+    "sku": "44000054908",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barritas De Quinoa 52307 1 Foodie Seeds 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810033364_1.jpg",
+    "sku": "7500810033364",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Para Helado Con Chocolate Conos De Puebla Cono Chico 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015839045_1.jpg",
+    "sku": "7503015839045",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chispas De Chocolate Lili 252 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/724974000834_1.jpg",
+    "sku": "724974000834",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Lacasitos Lacasitos 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740922371_1.jpg",
+    "sku": "8410740922371",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Chocolate Amargo Wafer Rolls Caprice 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/84673570466_1.jpg",
+    "sku": "84673570466",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Dalmata Bimbo 55 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000103034_1.jpg",
+    "sku": "7501000103034",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Abanicos Macma 490 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002692_1.jpg",
+    "sku": "850697002692",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Napolitano Loacker Quadratini 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380005918_1.jpg",
+    "sku": "8000380005918",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Naranja Marianitas La Moderna 185 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/38629002075_1.jpg",
+    "sku": "38629002075",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Macma Arbol De La Vida 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697003040_1.jpg",
+    "sku": "850697003040",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Crema Y Cacao Loacker Classic 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380007264_1.jpg",
+    "sku": "8000380007264",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Fresa Macma Waffer 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002777_1.jpg",
+    "sku": "850697002777",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtidas Macma Cuenta Conmigo 600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031111190_1.jpg",
+    "sku": "7501031111190",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Coco Elgorriaga 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255919873_1.jpg",
+    "sku": "8410255919873",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sandwich Sabor Vainilla Emperador Gamesa 291 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047604_1.jpg",
+    "sku": "7500478047604",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtidas Premium Hecho A Mano 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/665938020027_1.jpg",
+    "sku": "665938020027",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sándwich Chocolate Vainilla Emperador Gamesa Paketón 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478015085_1.jpg",
+    "sku": "7500478015085",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Coco Sancho Panza 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410930000551_1.jpg",
+    "sku": "8410930000551",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Malvavisco Y Coco Chavalin Cuetara 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008766194_1.jpg",
+    "sku": "7501008766194",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno Chocoavellana Emperador Gamesa Senzo Chocotella 93 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478035069_1.jpg",
+    "sku": "7500478035069",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Frutos Rojos Fibrextra Misura 260 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002590071455_1.jpg",
+    "sku": "8002590071455",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas De Crema De Maní Oreo Nabisco 482 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000060398_1.jpg",
+    "sku": "44000060398",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tartas Sabor A Chocolate Gabi 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810031797_1.jpg",
+    "sku": "7500810031797",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletones Salvado Y Nuez Europeo 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089700551_1.jpg",
+    "sku": "7501089700551",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Swiss Roll Little Debbie 355 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/24300041303_1.jpg",
+    "sku": "24300041303",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Granola Trail Mix Nature Valley 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015772052_1.jpg",
+    "sku": "7503015772052",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Avena Chocochips La Oliva 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503014208019_1.jpg",
+    "sku": "7503014208019",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Ajonjoli Soda Carrs 125 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000396032994_1.jpg",
+    "sku": "5000396032994",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Vainilla Loacker Quadratini 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380005949_1.jpg",
+    "sku": "8000380005949",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Arruabarrena Mini Canutillo Manzana 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760003549_1.jpg",
+    "sku": "8413760003549",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Atoms Blueberry La Oliva 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020977299_1.jpg",
+    "sku": "7503020977299",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Barras Con Coco Lili 264 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/724974000827_1.jpg",
+    "sku": "724974000827",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Con Limon Mere Poulard Palet 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860404491_1.jpg",
+    "sku": "3472860404491",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Vainilla Wafer Rolls Caprice 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/84673560917_1.jpg",
+    "sku": "84673560917",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Mantequilla Gamesa Delicias 153 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478038886_1.jpg",
+    "sku": "7500478038886",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtidas Macma Castilla 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031111039_1.jpg",
+    "sku": "7501031111039",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras Multigrano Con Linaza Amaranto Marián Nutret 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899087548_1.jpg",
+    "sku": "20899087548",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barrita De Chocolate Amaranto Cacahuate Gimini Sin Azúcar Añadida 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020483639_1.jpg",
+    "sku": "7503020483639",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Tipo Pretzel Sabor Yogurt Candy Town 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271752815_1.jpg",
+    "sku": "7502271752815",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Artinata Artiach Sin Azucar 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048960464_1.jpg",
+    "sku": "8436048960464",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Mini Con Chispas De Chocolate Nacional Sin Azúcar Añadido 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601066400916_1.jpg",
+    "sku": "5601066400916",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Naranja Fiber Taifelds 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249130713_1.jpg",
+    "sku": "7502249130713",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Mantequilla Surtido Danés Gabi Edición Especial 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500810036570_1.jpg",
+    "sku": "7500810036570",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Chocolate Macma Golondrinas 315 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697003033_1.jpg",
+    "sku": "850697003033",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletones Ajonjolí Y Piña Europeo 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089700537_1.jpg",
+    "sku": "7501089700537",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barrita De Chocolate Amaranto Y Almendra Gimini Sin Azúcar Añadida 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020483622_1.jpg",
+    "sku": "7503020483622",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Royal Danesas Mantequilla 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/78985677005_1.jpg",
+    "sku": "78985677005",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Bombon Zebra Largo Dulce Sol 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410087165592_1.jpg",
+    "sku": "8410087165592",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Mere Poulard Sables 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860002451_1.jpg",
+    "sku": "3472860002451",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Estilo Wafer Sabor Vainilla Cavacas Das Caldas Avó Elvira 165 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993547969_1.jpg",
+    "sku": "5604993547969",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Pasta De Mantequilla De Oveja Sancho Panza 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410930000605_1.jpg",
+    "sku": "8410930000605",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Chocolate Elgorriaga 180 Elgorriaga 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255009055_1.jpg",
+    "sku": "8410255009055",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sandwich Vainilla Y Chocolate Emperador Gamesa 291 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047581_1.jpg",
+    "sku": "7500478047581",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barrita De Chocolate Amaranto Arándano Gimini Sin Azúcar Añadida 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020483646_1.jpg",
+    "sku": "7503020483646",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Con Chocolate Artiach 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048965513_1.jpg",
+    "sku": "8436048965513",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barra Rellena De Chocolate Y Avellana Extra Postres Kelloggs 165 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008051177_1.jpg",
+    "sku": "7501008051177",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Estilo Alfajor Mini Con Miel Nacional 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601286402301_1.jpg",
+    "sku": "5601286402301",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Almendra Cavacas Das Caldas Avó Elvira 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993547679_1.jpg",
+    "sku": "5604993547679",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Walkers Fingers 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/39047001152_1.jpg",
+    "sku": "39047001152",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Golden Thins Nabisco Paquete 371 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000060152_1.jpg",
+    "sku": "44000060152",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras Hojaldradas Relleno Sabor Piña Marián Nutret 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899080228_1.jpg",
+    "sku": "20899080228",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Para Helado Con Chocolate Conos De Puebla Cono Grande 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015839052_1.jpg",
+    "sku": "7503015839052",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Azucaradas Butterfly Gullón 165 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410376032574_1.jpg",
+    "sku": "8410376032574",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Choco Avellana Mantequilla Hecho A Mano 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/665938020058_1.jpg",
+    "sku": "665938020058",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocotella Senzo Emperador 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478035274_1.jpg",
+    "sku": "7500478035274",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Brownie 8 Unidades Codan 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410368044639_1.jpg",
+    "sku": "8410368044639",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Fruta Manzana Fresa Thats It 5 Pack 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502291800640_1.jpg",
+    "sku": "7502291800640",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Avena Plátano Nuez La Oliva 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020977312_1.jpg",
+    "sku": "7503020977312",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Coco Avena Mantequilla Hecho A Mano 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/665938020065_1.jpg",
+    "sku": "665938020065",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Chocolate Amargo Wafer Rolls Caprice 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/84673570565_1.jpg",
+    "sku": "84673570565",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Manina Arruabarrena 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760006410_1.jpg",
+    "sku": "8413760006410",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Mantequilla Chispas De Chocol Mere Poulard Sables 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860405597_1.jpg",
+    "sku": "3472860405597",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Variedad De Polvorones Gabi Surtido Rico 700 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501030473404_1.jpg",
+    "sku": "7501030473404",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Madalenas Sabor Limón Cavacas Das Caldas Avó Elvira 310 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993546764_1.jpg",
+    "sku": "5604993546764",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Chocolate Privolat Misura 290 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002590043414_1.jpg",
+    "sku": "8002590043414",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Sandwich Malvavisco Con Fresa Gamesa Fruts 104 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501000663705_1.jpg",
+    "sku": "7501000663705",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Abanico Con Chocolate Macma Cisnes 315 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697003026_1.jpg",
+    "sku": "850697003026",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Avena Y Chispas De Chocolate Cachafaz 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7798128000691_1.jpg",
+    "sku": "7798128000691",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Con Caramelo Mere Poulard Sables 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860405566_1.jpg",
+    "sku": "3472860405566",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dolce Senza Misura 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002590043353_1.jpg",
+    "sku": "8002590043353",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Panecillos De Salvado Con Arándanos Taifelds 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249131789_1.jpg",
+    "sku": "7502249131789",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Rol De Hojaldre Con Canela Hecho A Mano 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/665938020119_1.jpg",
+    "sku": "665938020119",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras Multigrano De Nuez Y Semillas Marián Nutret 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899087500_1.jpg",
+    "sku": "20899087500",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Con Malvavisco Y Chocolate Gamesa Flipy 2 Pack 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478022335_1.jpg",
+    "sku": "7500478022335",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Avena Nuez La Oliva 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503014208026_1.jpg",
+    "sku": "7503014208026",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Arandano Avena Mantequilla Hecho A Mano 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/665938020041_1.jpg",
+    "sku": "665938020041",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Crema De Pistache Matilde Vicenzi 135 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350007959_1.jpg",
+    "sku": "8000350007959",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Naranja Fibrextra Misura 260 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002590071462_1.jpg",
+    "sku": "8002590071462",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Con Chocolate Amargo Artiach 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048965650_1.jpg",
+    "sku": "8436048965650",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Con Chocolate Blanco Artiach 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048965520_1.jpg",
+    "sku": "8436048965520",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas De Limon Elgorriaga 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255009253_1.jpg",
+    "sku": "8410255009253",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Oreo Elgorriaga 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255919835_1.jpg",
+    "sku": "8410255919835",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Madalenas Sabor Chocolate Cavacas Das Caldas Avó Elvira 310 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993546757_1.jpg",
+    "sku": "5604993546757",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Sabor Choco Avellana Extra Kelloggs 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008056493_1.jpg",
+    "sku": "7501008056493",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Star Brownie 8 Unidades Codan 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410368044660_1.jpg",
+    "sku": "8410368044660",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Boer Fresanata Asinez 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411192052258_1.jpg",
+    "sku": "8411192052258",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno Sabor Chocolate Elgorriaga Elgovita Sin Azúcar Añadido 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255914403_1.jpg",
+    "sku": "8410255914403",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Danesas Royal Dansk 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77330332590_1.jpg",
+    "sku": "77330332590",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Chiquilin Artinata Artiach 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048453409_1.jpg",
+    "sku": "8436048453409",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Figuras Macma 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697002487_1.jpg",
+    "sku": "850697002487",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Gocce Di Ciocolatte Misura 290 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002590043391_1.jpg",
+    "sku": "8002590043391",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Java Chip Nabisco Oreo 482 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000068424_1.jpg",
+    "sku": "44000068424",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtidas Macma Selecciones 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697003323_1.jpg",
+    "sku": "850697003323",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sándwich Vainilla Chocoavellana Emperador Gamesa Chocotella 91 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478034734_1.jpg",
+    "sku": "7500478034734",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tartaletas Arruabarrena 216 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760003013_1.jpg",
+    "sku": "8413760003013",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras Hojaldradas Relleno Sabor Fresa Marián Nutret 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899087517_1.jpg",
+    "sku": "20899087517",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras Hojaldradas Relleno Zarzamora Marián Nutret 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899087562_1.jpg",
+    "sku": "20899087562",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Ambrosias Avellana Cubiertas Choc Tirma 86 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085424509_1.jpg",
+    "sku": "8410085424509",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Boer Choconata Asinez 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411192052104_1.jpg",
+    "sku": "8411192052104",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Avena Con Granola Granvita 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/94331050315_1.jpg",
+    "sku": "94331050315",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Cubiertas Chocolate Artiach 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048964172_1.jpg",
+    "sku": "8436048964172",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Palmera Mantequilla Arruabarrena 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760008506_1.jpg",
+    "sku": "8413760008506",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Madalenas Sabor Naranja Cavacas Das Caldas 310 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993546719_1.jpg",
+    "sku": "5604993546719",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Boer Chocolate Asinez 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411192852247_1.jpg",
+    "sku": "8411192852247",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Mantequilla Les Petit Beurre 145 Mere Poulard 145 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860408246_1.jpg",
+    "sku": "3472860408246",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Sándwich Relleno Sabor Chocolate Gullón Duo 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410376027150_1.jpg",
+    "sku": "8410376027150",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Pauperio Fidalguinos 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601141020787_1.jpg",
+    "sku": "5601141020787",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Avena Cavacas Das Caldas 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993546672_1.jpg",
+    "sku": "5604993546672",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Avena Y Uva Pasas Cachafaz 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7798128000677_1.jpg",
+    "sku": "7798128000677",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Cereal Chiquilin Artiach Sin Azucar 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048440461_1.jpg",
+    "sku": "8436048440461",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Danesas Royal Dansk 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77330566193_1.jpg",
+    "sku": "77330566193",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Guaits Nata Dulce Sol 135 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410087165240_1.jpg",
+    "sku": "8410087165240",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Oreo Double Stuff Oreo 157 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210137258_1.jpg",
+    "sku": "7622210137258",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Palmera Avellana Arruabarrena 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760013210_1.jpg",
+    "sku": "8413760013210",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Madalenas Sabor Vainilla Cavacas Das Caldas Avó Elvira 310 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993546726_1.jpg",
+    "sku": "5604993546726",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelitos Canelos 8 Unidades Codan 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410368044653_1.jpg",
+    "sku": "8410368044653",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Atoms Manzana Canela La Oliva 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020977077_1.jpg",
+    "sku": "7503020977077",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Cocoa Loacker Quadratini 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380180783_1.jpg",
+    "sku": "8000380180783",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Con Limon Mere Poulard Palet 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860404507_1.jpg",
+    "sku": "3472860404507",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Leche Y Cacao Loacker Classic 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380180721_1.jpg",
+    "sku": "8000380180721",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Red Velvet Chewy Ahoy 272 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/44000046378_1.jpg",
+    "sku": "44000046378",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Canela Danesas Marian 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/20899003241_1.jpg",
+    "sku": "20899003241",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tejas Trias 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411724321500_1.jpg",
+    "sku": "8411724321500",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Gralletas De Mantequilla Mere Poulard Sables 93.6 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860404798_1.jpg",
+    "sku": "3472860404798",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Arruabarrena Mini Canutillo 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760002689_1.jpg",
+    "sku": "8413760002689",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pretzel Con Caramelo Y Chocolate Snappers Clusters 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/813085600047_1.jpg",
+    "sku": "813085600047",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Cookies & Creme Cakes Big Pack Little Debbie 794 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/24300043123_1.jpg",
+    "sku": "24300043123",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Para Helado Con Chocolate Conos De Puebla Canasta 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015839069_1.jpg",
+    "sku": "7503015839069",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Rellena Y Cubierta De Chocolate Skippy Crunch Roll 276 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37600360876_1.jpg",
+    "sku": "37600360876",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Atoms Cacao Plátano Almendra La Oliva 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020977206_1.jpg",
+    "sku": "7503020977206",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chipotle Y Árandanos Hecho A Mano 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/665938040025_1.jpg",
+    "sku": "665938040025",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chocolate Original Keebler 326 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/27800065701_1.jpg",
+    "sku": "27800065701",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Crema De Limon Loacker 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380005932_1.jpg",
+    "sku": "8000380005932",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Caramelo Salado Artiach 118 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048965575_1.jpg",
+    "sku": "8436048965575",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Original Surtido Rico Gamesa Navidad 424 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047697_1.jpg",
+    "sku": "7500478047697",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Leche Loacker Classic 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000380007271_1.jpg",
+    "sku": "8000380007271",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Oblea Rellenas Crema Avellana Matilde Vicenzi 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350007638_1.jpg",
+    "sku": "8000350007638",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas De Fresa Elgorriaga 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255009376_1.jpg",
+    "sku": "8410255009376",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtido Macma 80 Aniversario 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850697004191_1.jpg",
+    "sku": "850697004191",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Rollos De Coco Crujientes Ava Organics 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/825625600066_1.jpg",
+    "sku": "825625600066",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Ambrosias Chocolate Con Leche Tirma 86 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085424400_1.jpg",
+    "sku": "8410085424400",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Barquillo Relleno Chocoavellana Gullón Wafer 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410376013849_1.jpg",
+    "sku": "8410376013849",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Boer Coco Asinez 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411192052029_1.jpg",
+    "sku": "8411192052029",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Sándwich Relleno Sabor Chocolate Gullón Mega Duo 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410376017113_1.jpg",
+    "sku": "8410376017113",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Atoms Plátano Nuez La Oliva 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020977121_1.jpg",
+    "sku": "7503020977121",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chispas De Chocolate Sancho Panza 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410930000414_1.jpg",
+    "sku": "8410930000414",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Crema De Avellanas Matilde Vicenzi 135 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350007928_1.jpg",
+    "sku": "8000350007928",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Cuadradito Chocolate Dulce Sol 152 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410087014074_1.jpg",
+    "sku": "8410087014074",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Chocolate Con Chispas Nacional 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601066401012_1.jpg",
+    "sku": "5601066401012",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Estilo Wafer Relleno De Manzana Cavacas Das Caldas Avó Elvira 165 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993546306_1.jpg",
+    "sku": "5604993546306",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Palmera Arruabarrena 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760010103_1.jpg",
+    "sku": "8413760010103",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas Con Chocolate Elgorriaga 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255919996_1.jpg",
+    "sku": "8410255919996",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Arruabarrena Milrayas Fresa 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760002658_1.jpg",
+    "sku": "8413760002658",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Froot Loops 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008062081_1.jpg",
+    "sku": "7501008062081",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Cantuccini Matilde Vicenzi 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350003821_1.jpg",
+    "sku": "8000350003821",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Con Almendra Y Mantequilla Lili Minuets 144 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/724974000346_1.jpg",
+    "sku": "724974000346",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Cono Rellena De Chocolate Negro Conüs 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437020124300_1.jpg",
+    "sku": "8437020124300",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Tradicional Con Chispas Nacional 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601066401029_1.jpg",
+    "sku": "5601066401029",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Cavacas Das Caldas Raivas 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993546665_1.jpg",
+    "sku": "5604993546665",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Chocolate Minis Leibniz 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4017100206009_1.jpg",
+    "sku": "4017100206009",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Jalapeño Y Mantequilla Hecho A Mano 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/665938040018_1.jpg",
+    "sku": "665938040018",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Crema De Chocolate Matilde Vicenzi 135 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350007911_1.jpg",
+    "sku": "8000350007911",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Granola Con Avena Y Nueces Cachafaz 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7798128000707_1.jpg",
+    "sku": "7798128000707",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Danesas Chessmen Pepperidge Farm 206 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14100079521_1.jpg",
+    "sku": "14100079521",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Estilo Wafer Crema De Ave Cavacas Das Caldas 205 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993548096_1.jpg",
+    "sku": "5604993548096",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Speculoos Artiach 118 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048965636_1.jpg",
+    "sku": "8436048965636",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Estilo Barquillo Sabor Natural Trias 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411724080254_1.jpg",
+    "sku": "8411724080254",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Lacos Chocolate Cavacas Das Caldas 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993547563_1.jpg",
+    "sku": "5604993547563",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Minicanutillo Albaricoque Arruabarrena 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760003525_1.jpg",
+    "sku": "8413760003525",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Tipo Sándwich Relleno Mora Azul Giro Gamesa 114 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478044665_1.jpg",
+    "sku": "7500478044665",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Arruabarrena Mil Rayas Manzana 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760003006_1.jpg",
+    "sku": "8413760003006",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Sabor Doble Chocolate Extra Kelloggs 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008056486_1.jpg",
+    "sku": "7501008056486",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Sabor Vainilla Extra Kelloggs 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008056479_1.jpg",
+    "sku": "7501008056479",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pretzel Caramelo Chocolate Obscuro Y Sal Snappers Clusters 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/813085007150_1.jpg",
+    "sku": "813085007150",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Surtido De Galletas Dulces Trias 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411724250251_1.jpg",
+    "sku": "8411724250251",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Cono Rellena De Chocolate Blanco Conüs 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437020124324_1.jpg",
+    "sku": "8437020124324",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Sabor Chocolate Gamesa Delicias 153 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478039449_1.jpg",
+    "sku": "7500478039449",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Browns Nata Dulce Sol 135 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410087165233_1.jpg",
+    "sku": "8410087165233",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Relleno Sabor Limón Elgorriaga 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255920015_1.jpg",
+    "sku": "8410255920015",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Con Trozos De Chocolate Nantucket Pepperidge Farm 206 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14100077138_1.jpg",
+    "sku": "14100077138",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Harina Integral Y Algarroba Cachafaz 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7798128000684_1.jpg",
+    "sku": "7798128000684",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Mantequilla Con Manzana Mere Poulard 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3472860405740_1.jpg",
+    "sku": "3472860405740",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Original Surtido Rico Gamesa Navidad 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047680_1.jpg",
+    "sku": "7500478047680",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Mil Hojas Matilde Vicenzi 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350008093_1.jpg",
+    "sku": "8000350008093",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas De Chocolate Milano Pepperidge Farm 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14100074120_1.jpg",
+    "sku": "14100074120",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas De Chocolate Milano Pepperidge Farm 195 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14100099970_1.jpg",
+    "sku": "14100099970",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Saladas Integrales Con Semillas Espiga Blanca 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412945669839_1.jpg",
+    "sku": "8412945669839",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Soletas Matilde Vicenzi Sin Gluten 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350071929_1.jpg",
+    "sku": "8000350071929",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Surtido De Galletas Dulces Trias 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411724020502_1.jpg",
+    "sku": "8411724020502",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Mantequilla Y Manzana Luarquesa 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8414226325007_1.jpg",
+    "sku": "8414226325007",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Wafer Sabor Coco Skippy 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37600360890_1.jpg",
+    "sku": "37600360890",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Arruchoc Arruabarrena 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760014187_1.jpg",
+    "sku": "8413760014187",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Chocolate Y Menta Milano Pepperidge Farm 198 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14100079477_1.jpg",
+    "sku": "14100079477",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Doble Chocolate Milano Pepperidge Farm 213 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14100074724_1.jpg",
+    "sku": "14100074724",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Frutos Rojos Y Chocolate Artiach 118 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436048965629_1.jpg",
+    "sku": "8436048965629",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Lengua De Gato Cavacas Das Caldas 254 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993547297_1.jpg",
+    "sku": "5604993547297",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Minivoglie Surtidas Matilde Vicenzi 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350008376_1.jpg",
+    "sku": "8000350008376",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Relleno Sabor Chocolate Elgorriaga Choco Break 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255919804_1.jpg",
+    "sku": "8410255919804",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Surtidas Matilde Vicenzi Minivoglie 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350004613_1.jpg",
+    "sku": "8000350004613",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Arruabarrena Mil Rayas Frutos Del Bosque 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760005116_1.jpg",
+    "sku": "8413760005116",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Blondie 8 Unidades Codan 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410368044646_1.jpg",
+    "sku": "8410368044646",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Barquillo Relleno Sabor Coco Gullón 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410376015553_1.jpg",
+    "sku": "8410376015553",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Cono Rellena Chocolate Con Leche Conüs 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437020124317_1.jpg",
+    "sku": "8437020124317",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Cubiertos De Chocolate Fudge Sticks Keebler 241 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/27800065800_1.jpg",
+    "sku": "27800065800",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Chocolatoso Surtido Rico Gamesa Navidad 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500478047673_1.jpg",
+    "sku": "7500478047673",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Estilo Lengua De Gato Premium Cavacas Das Caldas Avó Elvira 265 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993546689_1.jpg",
+    "sku": "5604993546689",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Hojaldre Crema De Leche Matilde Vicenzi 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350008208_1.jpg",
+    "sku": "8000350008208",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Limao Pauperio 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601141020602_1.jpg",
+    "sku": "5601141020602",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Vol Au Vent Arruabarrena 144 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760003686_1.jpg",
+    "sku": "8413760003686",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Wafer Relleno Sabor Avellana Balconi 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8001585010417_1.jpg",
+    "sku": "8001585010417",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pan Dulce Arruabarrena Pasta De Te 330 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760011612_1.jpg",
+    "sku": "8413760011612",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Frutos Secos Y Jarabe De Arroz To You Caramelo Con Sal Y Chocolate 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503025834498_1.jpg",
+    "sku": "7503025834498",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Barras De Frutos Secos Y Jarabe De Arroz To You Sabores Surtidos 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503025834528_1.jpg",
+    "sku": "7503025834528",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Brownie Con Caramelo Chocolate Y Sal Snappers Clusters 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/813085602881_1.jpg",
+    "sku": "813085602881",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta De Mantequilla Danesa Royal Dansk Lata 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77330530057_1.jpg",
+    "sku": "77330530057",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galleta Mini Suspiros Luarquesa 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8414226330025_1.jpg",
+    "sku": "8414226330025",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Coco Y Chocolate Trias 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411724331257_1.jpg",
+    "sku": "8411724331257",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas De Chocolate Double Fudge Keebler 326 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/27800065725_1.jpg",
+    "sku": "27800065725",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Dulces Fidalguinhos Pauperio 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601141020176_1.jpg",
+    "sku": "5601141020176",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Hojaldre Crema De Chocolate Matilde Vicenzi 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000350008215_1.jpg",
+    "sku": "8000350008215",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Lacos Miel Cavacas Das Caldas 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993546337_1.jpg",
+    "sku": "5604993546337",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Lacos Zebra Cavacas Das Caldas 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5604993547570_1.jpg",
+    "sku": "5604993547570",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Lazos De Hojaldre Arruabarrena 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413760008629_1.jpg",
+    "sku": "8413760008629",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Rellenas De Vainilla Elgorriaga 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410255919422_1.jpg",
+    "sku": "8410255919422",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Sabor Naranja Con Chocolate Milano Pepperidge Farm 198 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/14100074359_1.jpg",
+    "sku": "14100074359",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Galletas Wafer Con Relleno Sabor Cacao Balconi 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8001585010400_1.jpg",
+    "sku": "8001585010400",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  },
+  {
+    "titulo": "Pastelito Kellog'S Zucaritas 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008062067_1.jpg",
+    "sku": "7501008062067",
+    "categorias": "Despensa",
+    "subcategoria": "Pan dulce, galletas y barras"
+  }
+]

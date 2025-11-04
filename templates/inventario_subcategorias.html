@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Subcategorías en {{ categoria }}</h2>
+<a class="btn btn-secondary mb-3" href="{{ url_for('inventario_categorias') }}">← Categorías</a>
+<div class="row">
+  {% for sub in subcategorias %}
+  <div class="col-md-3 mb-4">
+    <div class="card h-100 shadow-sm">
+      {% if sub.imagen %}<img src="{{ sub.imagen }}" class="card-img-top" alt="img">{% endif %}
+      <div class="card-body">
+        <h5 class="card-title">{{ sub.nombre }}</h5>
+        <p class="card-text">Productos: {{ sub.total }}</p>
+        <a class="btn btn-primary" href="{{ url_for('inventario_por_subcategoria', categoria=sub.categoria, subcategoria=sub.nombre) }}">Ver productos</a>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

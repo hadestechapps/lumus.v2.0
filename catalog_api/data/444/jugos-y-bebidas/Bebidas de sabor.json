@@ -1,0 +1,919 @@
+[
+  {
+    "titulo": "Bebida Con Jugo Arandano Unico Fresco Jumex 960 ml ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013106893_1.jpg",
+    "sku": "7501013106893",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Durazno Diet Snapple 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76183000816_1.jpg",
+    "sku": "76183000816",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Arandano Light Ocean Spray 1 lt ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/31200610331_1.jpg",
+    "sku": "31200610331",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Piña Jumex 960 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013109689_1.jpg",
+    "sku": "7501013109689",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Mango Boing 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400807_1.jpg",
+    "sku": "7501039400807",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Naranja Jumex 960 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105469_1.jpg",
+    "sku": "7501013105469",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Arandano Ocean Spray 1 lt ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/31200454560_1.jpg",
+    "sku": "31200454560",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Mango Jumex 960 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013102789_1.jpg",
+    "sku": "7501013102789",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Frambuesa Diet Snapple 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76183000915_1.jpg",
+    "sku": "76183000915",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Mango Jumex 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75078911_1.jpg",
+    "sku": "75078911",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Jumex 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013103120_1.jpg",
+    "sku": "7501013103120",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Durazno Jumex 960 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013104066_1.jpg",
+    "sku": "7501013104066",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Jumex 960 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013104073_1.jpg",
+    "sku": "7501013104073",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Guayaba Boing 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400814_1.jpg",
+    "sku": "7501039400814",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana 0% Jumex 960 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105780_1.jpg",
+    "sku": "7501013105780",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Mango Fortificada Boing 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/19836710021_1.jpg",
+    "sku": "19836710021",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Durazno 0% Jumex 960 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105766_1.jpg",
+    "sku": "7501013105766",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Verde Citricos Light Lipton 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031302383_1.jpg",
+    "sku": "7501031302383",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Sabor Te Verde Arizona 460 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/613008765255_1.jpg",
+    "sku": "613008765255",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Durazno Jumex 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013103144_1.jpg",
+    "sku": "7501013103144",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Manzana Boing 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400838_1.jpg",
+    "sku": "7501039400838",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Uva Jumex 960 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105506_1.jpg",
+    "sku": "7501013105506",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Naranja Jumex 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013109733_1.jpg",
+    "sku": "7501013109733",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Manzana Fortificada Boing 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/19836710083_1.jpg",
+    "sku": "19836710083",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Uva Jumex 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013103151_1.jpg",
+    "sku": "7501013103151",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Piña Jumex 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013109757_1.jpg",
+    "sku": "7501013109757",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Uva Boing 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400821_1.jpg",
+    "sku": "7501039400821",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Guayaba Fortificada Boing 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/19836710038_1.jpg",
+    "sku": "19836710038",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Mango Jumex 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013102802_1.jpg",
+    "sku": "7501013102802",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Uva Arandano Ocean Spray 1 lt ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/31200454577_1.jpg",
+    "sku": "31200454577",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Granada Unico Fresco Jumex 960 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013106909_1.jpg",
+    "sku": "7501013106909",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Uva Jumex 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013104103_1.jpg",
+    "sku": "7501013104103",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Fresa Boing 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400845_1.jpg",
+    "sku": "7501039400845",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Mango Boing 6 Pack 340 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400593_1.jpg",
+    "sku": "7501039400593",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Durazno Jumex 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013104097_1.jpg",
+    "sku": "7501013104097",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Jumex 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013104080_1.jpg",
+    "sku": "7501013104080",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Uva Arandano Light Ocean Spray 1 lt ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/31200459169_1.jpg",
+    "sku": "31200459169",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Limon Snapple 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76183000854_1.jpg",
+    "sku": "76183000854",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Guayaba Boing 6 Pack 340 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400586_1.jpg",
+    "sku": "7501039400586",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Citricos Frut Del Valle 3 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055330812_1.jpg",
+    "sku": "7501055330812",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Uva Arandano Granada Ocean Spray 1 lt ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/31200610355_1.jpg",
+    "sku": "31200610355",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Limon Nature S Factory 485 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264281131_1.jpg",
+    "sku": "7502264281131",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Verde Limon Fuze Tea 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055358892_1.jpg",
+    "sku": "7501055358892",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Durazno Nature S Factory 485 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264282756_1.jpg",
+    "sku": "7502264282756",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Naranja Con Pulpa Florida 7 Del Valle 946 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055383177_1.jpg",
+    "sku": "7501055383177",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Naranja Boing 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400876_1.jpg",
+    "sku": "7501039400876",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Durazno Snapple 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76183000830_1.jpg",
+    "sku": "76183000830",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Uva Boing 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400937_1.jpg",
+    "sku": "7501039400937",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Verde Mango Manzana Fuze Tea 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055350650_1.jpg",
+    "sku": "7501055350650",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Blanco Arandano Nature S Factory 485 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264281148_1.jpg",
+    "sku": "7502264281148",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Verde Citrus Nature S Factory 485 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264281179_1.jpg",
+    "sku": "7502264281179",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Limon Lipton 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031302352_1.jpg",
+    "sku": "7501031302352",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Piña Del Valle 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055381456_1.jpg",
+    "sku": "7501055381456",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Oolong Jamaica Nature S Factory 485 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264286242_1.jpg",
+    "sku": "7502264286242",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Florida 7 Del Valle 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055333813_1.jpg",
+    "sku": "7501055333813",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Verde Citricos Lipton 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031302376_1.jpg",
+    "sku": "7501031302376",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Mango Boing 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400913_1.jpg",
+    "sku": "7501039400913",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Clarificado Jumex 413 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105520_1.jpg",
+    "sku": "7501013105520",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Arandano Fresa Ocean Spray 1 lt ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/31200023049_1.jpg",
+    "sku": "31200023049",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Manzana Boing 6 Pack 340 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400579_1.jpg",
+    "sku": "7501039400579",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Manzana Boing 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400951_1.jpg",
+    "sku": "7501039400951",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Piña Florida 7 Del Valle 946 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055383139_1.jpg",
+    "sku": "7501055383139",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con 12% Pulpa De Guayaba Vidrio Boing 354 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400081_1.jpg",
+    "sku": "7501039400081",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Durazno Lipton 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031304868_1.jpg",
+    "sku": "7501031304868",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Piña Del Valle 946 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055382224_1.jpg",
+    "sku": "7501055382224",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Fresa Boing 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400906_1.jpg",
+    "sku": "7501039400906",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Guayaba Boing 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400920_1.jpg",
+    "sku": "7501039400920",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Durazno Jumex 475 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013104714_1.jpg",
+    "sku": "7501013104714",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Durazno Boing 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400869_1.jpg",
+    "sku": "7501039400869",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Piña Boing 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400852_1.jpg",
+    "sku": "7501039400852",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Carbonatada Toronja Hierbabuena Xoda 355 ml ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013106732_1.jpg",
+    "sku": "7501013106732",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Arandano Y Manzana Súper Día Ocean Spray 1 lt ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/31200019257_1.jpg",
+    "sku": "31200019257",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Del Valle 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055345083_1.jpg",
+    "sku": "7501055345083",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Rojo Petalos De Rosa Nature S Factory 485 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264281155_1.jpg",
+    "sku": "7502264281155",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Verde Fresa Aloe Fuze Tea 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055379415_1.jpg",
+    "sku": "7501055379415",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con 11% De Jugo De Uva Vidrio Boing 354 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400098_1.jpg",
+    "sku": "7501039400098",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Carbonatada Manzana Hierbabuena Xoda 355 ml ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013106749_1.jpg",
+    "sku": "7501013106749",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Naranja Zanahoria Splash V8 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011350700_1.jpg",
+    "sku": "7501011350700",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Mango Jumex 413 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105551_1.jpg",
+    "sku": "7501013105551",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Rojo Sangria Nature S Factory 485 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264282732_1.jpg",
+    "sku": "7502264282732",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Uva Arandano Unico Fresco Jumex 475 ml ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013104462_1.jpg",
+    "sku": "7501013104462",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Durazno Jumex 413 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105537_1.jpg",
+    "sku": "7501013105537",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Arandano Unico Fresco Jumex 475 ml ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013104455_1.jpg",
+    "sku": "7501013104455",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Citricos Frut Del Valle 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055330683_1.jpg",
+    "sku": "7501055330683",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Durazno Florida 7 Del Valle 946 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055383146_1.jpg",
+    "sku": "7501055383146",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Florida 7 Del Valle 946 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055383184_1.jpg",
+    "sku": "7501055383184",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Frut Del Valle 2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055337507_1.jpg",
+    "sku": "7501055337507",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Mango Del Valle 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055345069_1.jpg",
+    "sku": "7501055345069",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con 10% De Pulpa De Fresa Boing 354 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501039400074_1.jpg",
+    "sku": "7501039400074",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Jumex 413 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105568_1.jpg",
+    "sku": "7501013105568",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Verde Lipton 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501022014899_1.jpg",
+    "sku": "7501022014899",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Uva Jumex 413 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105575_1.jpg",
+    "sku": "7501013105575",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Durazno Florida 7 Del Valle 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055370597_1.jpg",
+    "sku": "7501055370597",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Frut Del Valle 3 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055337514_1.jpg",
+    "sku": "7501055337514",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Citricos Fresh Jumex 2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031307258_1.jpg",
+    "sku": "7501031307258",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Jumex 475 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013104707_1.jpg",
+    "sku": "7501013104707",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Guayaba Frut Del Valle 2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055342730_1.jpg",
+    "sku": "7501055342730",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Naranja Gajitos Naranja Pulpy Del Valle 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055333936_1.jpg",
+    "sku": "7501055333936",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Lipton 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501022014905_1.jpg",
+    "sku": "7501022014905",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Pulpa Mango Florida 7 Del Valle 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055343638_1.jpg",
+    "sku": "7501055343638",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Moras Splash V8 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011350687_1.jpg",
+    "sku": "7501011350687",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Sabor Limon Y Te Verde Bonafont 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/758104008551_1.jpg",
+    "sku": "758104008551",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Sabor Almendra Califia Matcha Latte 1.4 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/813636023080_1.jpg",
+    "sku": "813636023080",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Conga Fresh Jumex 2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031307289_1.jpg",
+    "sku": "7501031307289",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Uva Florida 7 Del Valle 946 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055383160_1.jpg",
+    "sku": "7501055383160",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Sabor Te Verde Bajo En Azucar Arizona 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/613008734541_1.jpg",
+    "sku": "613008734541",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Fresa Kiwi Splash V8 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011350694_1.jpg",
+    "sku": "7501011350694",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Carbonatada Naranja Hierbabuena Xoda 355 ml ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013106725_1.jpg",
+    "sku": "7501013106725",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Guayaba Frut Del Valle 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055342716_1.jpg",
+    "sku": "7501055342716",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Citricos Fresh Jumex 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031307210_1.jpg",
+    "sku": "7501031307210",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Citricos Cifrut 3030 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503030524056_1.jpg",
+    "sku": "7503030524056",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Frut Del Valle 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055337477_1.jpg",
+    "sku": "7501055337477",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo De Naranja Juver 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410707008797_1.jpg",
+    "sku": "8410707008797",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Conga Fresh Jumex 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501031307241_1.jpg",
+    "sku": "7501031307241",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Durazno Trocitos Mango Pulpy Del Valle 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055361861_1.jpg",
+    "sku": "7501055361861",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con 20% Jugo De Pina Refresh Juver 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410707008780_1.jpg",
+    "sku": "8410707008780",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Manzana Ami Jumex 591 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105858_1.jpg",
+    "sku": "7501013105858",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Guayaba Tetrapack Bida 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013191066_1.jpg",
+    "sku": "7501013191066",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Mango Trocitos Mango Pulpy Del Valle 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055333950_1.jpg",
+    "sku": "7501055333950",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Uva Cifrut 3.03 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503033076118_1.jpg",
+    "sku": "7503033076118",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Mandarina Ami Jumex 591 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105865_1.jpg",
+    "sku": "7501013105865",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Naranja Ami Jumex 591 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013105841_1.jpg",
+    "sku": "7501013105841",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Té Listo Para Beber Verde Limón Yuzu Lifti 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032031125_1.jpg",
+    "sku": "7503032031125",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Agua Mineral Frambuesa Limón Macaw 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032031682_1.jpg",
+    "sku": "7503032031682",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Agua Mineral Frutos Rojos Macaw 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032031644_1.jpg",
+    "sku": "7503032031644",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Agua Mineral Mango Maracuyá Macaw 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032031651_1.jpg",
+    "sku": "7503032031651",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Agua Mineral Naranja Mango Macaw 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032031675_1.jpg",
+    "sku": "7503032031675",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con 20% Jugo De Melocoton Refresh Juver 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410707008803_1.jpg",
+    "sku": "8410707008803",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Con Jugo Manzana Cifrut 3.03 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503037623646_1.jpg",
+    "sku": "7503037623646",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Bebida Sabor Uva Con Jugo De Manzana Blist 335 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501013107227_1.jpg",
+    "sku": "7501013107227",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  },
+  {
+    "titulo": "Té Listo Para Beber Verde Mango Lifti 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032031132_1.jpg",
+    "sku": "7503032031132",
+    "categorias": "Jugos y Bebidas",
+    "subcategoria": "Bebidas de sabor"
+  }
+]

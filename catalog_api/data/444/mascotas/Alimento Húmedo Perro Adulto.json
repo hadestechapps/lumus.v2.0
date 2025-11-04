@@ -1,0 +1,527 @@
+[
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Res 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249279_1.jpg",
+    "sku": "706460249279",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Cesar Filete Mignon 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460250060_1.jpg",
+    "sku": "706460250060",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pancita Saludable Pedigree Salmon Y Arroz Integral 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174516147_1.jpg",
+    "sku": "7506174516147",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Cesar Pollo En Su Jugo 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174516239_1.jpg",
+    "sku": "7506174516239",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Pollo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249231_1.jpg",
+    "sku": "706460249231",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree High Protein Cerdo Y Res 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174515096_1.jpg",
+    "sku": "7506174515096",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Cesar Res Y Vegetales 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174507084_1.jpg",
+    "sku": "7506174507084",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Raza Chica Pedigree Res Y Vegetales 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249439_1.jpg",
+    "sku": "706460249439",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Raza Chica Pedigree Pollo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249286_1.jpg",
+    "sku": "706460249286",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Beneful Purina Cordero Y Arroz 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072212733_1.jpg",
+    "sku": "7501072212733",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pancita Saludable Pedigree Pollo Y Camote 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174516161_1.jpg",
+    "sku": "7506174516161",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Beneful Purina Carne Y Arroz 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072212726_1.jpg",
+    "sku": "7501072212726",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Cesar Filete Mignon 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/23100017792_1.jpg",
+    "sku": "23100017792",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree High Protein Pollo Y Cerdo 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174515102_1.jpg",
+    "sku": "7506174515102",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Beneful Purina Pavo Y Arroz 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072212757_1.jpg",
+    "sku": "7501072212757",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Cesar Cordero 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/23100014043_1.jpg",
+    "sku": "23100014043",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pancita Saludable Pedigree Pavo Y Zanahoria 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174516154_1.jpg",
+    "sku": "7506174516154",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Raza Chica Pedigree Res 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249484_1.jpg",
+    "sku": "706460249484",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Cordero 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072210272_1.jpg",
+    "sku": "7501072210272",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Cesar Res 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/23100014012_1.jpg",
+    "sku": "23100014012",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Pedigree Cordero Pouch 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174510732_1.jpg",
+    "sku": "7506174510732",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Res Y Vegetales 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249248_1.jpg",
+    "sku": "706460249248",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Raza Chica Pedigree Cordero 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174506995_1.jpg",
+    "sku": "7506174506995",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Full Life Salmon Con Espinaca Y Zanahoria 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281125234_1.jpg",
+    "sku": "7502281125234",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Full Life Higado Y Pollo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281125265_1.jpg",
+    "sku": "7502281125265",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Carne 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072210265_1.jpg",
+    "sku": "7501072210265",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Pollo Y Carne 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072210296_1.jpg",
+    "sku": "7501072210296",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Raza Chica Pedigree Pollo Y Vegetales 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249446_1.jpg",
+    "sku": "706460249446",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Pate Res 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174507879_1.jpg",
+    "sku": "7506174507879",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Pollo Y Vegetales 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249477_1.jpg",
+    "sku": "706460249477",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Cachorro Beneful Purina Carne Y Arroz Salvaje 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072212719_1.jpg",
+    "sku": "7501072212719",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Raza Chica Pedigree Pate Res 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174507855_1.jpg",
+    "sku": "7506174507855",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro One Purina Pollo 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072214942_1.jpg",
+    "sku": "7501072214942",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Pate Pollo 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174507886_1.jpg",
+    "sku": "7506174507886",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree High Protein Res Y Pollo 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174515089_1.jpg",
+    "sku": "7506174515089",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Full Life Pollo Con Piñay Arandano 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281125258_1.jpg",
+    "sku": "7502281125258",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Raza Chica Pedigree Pate Pollo 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174507862_1.jpg",
+    "sku": "7506174507862",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Cachorro Pedigree Pollo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249361_1.jpg",
+    "sku": "706460249361",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Molida Res 625 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460235937_1.jpg",
+    "sku": "706460235937",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Full Life Pavo Con Chicharo Y Citricos 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281125241_1.jpg",
+    "sku": "7502281125241",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Cachorro Pedigree Res 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460249316_1.jpg",
+    "sku": "706460249316",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro One Purina Salmon 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072214935_1.jpg",
+    "sku": "7501072214935",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Pollo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072210289_1.jpg",
+    "sku": "7501072210289",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro One Purina Pollo Y Cordero 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072214928_1.jpg",
+    "sku": "7501072214928",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Raza Chica Dog Chow Cordero 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072213792_1.jpg",
+    "sku": "7501072213792",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Res 625 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460235821_1.jpg",
+    "sku": "706460235821",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Raza Chica Dog Chow Purina Carne 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072210234_1.jpg",
+    "sku": "7501072210234",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Molida Pollo 625 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460236224_1.jpg",
+    "sku": "706460236224",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Pollo 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072220912_1.jpg",
+    "sku": "7501072220912",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Carne 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072220899_1.jpg",
+    "sku": "7501072220899",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Ganador Premium Pollo Y Salmon 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281124831_1.jpg",
+    "sku": "7502281124831",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Pedigree Res 375 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460236125_1.jpg",
+    "sku": "706460236125",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Ganador Premium Pollo Y Cerdo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281124800_1.jpg",
+    "sku": "7502281124800",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Ganador Recetas Pollo A La Cacerola 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281120994_1.jpg",
+    "sku": "7502281120994",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Ganador Premium Pollo Y Pato 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281124817_1.jpg",
+    "sku": "7502281124817",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Cachorro Dog Chow Purina Pollo Y Arroz 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072210258_1.jpg",
+    "sku": "7501072210258",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Cordero 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072220905_1.jpg",
+    "sku": "7501072220905",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Mini Dog Chow Purina Cordero 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072221285_1.jpg",
+    "sku": "7501072221285",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Ganador Recetas Lomo De Cerdo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281121007_1.jpg",
+    "sku": "7502281121007",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Triple Proteina 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072220950_1.jpg",
+    "sku": "7501072220950",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Respet Carne 100 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502273490340_1.jpg",
+    "sku": "7502273490340",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Multiproteina 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072220967_1.jpg",
+    "sku": "7501072220967",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Ganador Premium Pollo Y Pavo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281124824_1.jpg",
+    "sku": "7502281124824",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Alta Proteina 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072220929_1.jpg",
+    "sku": "7501072220929",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Ganador Recetas Estofado De Pato 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281121014_1.jpg",
+    "sku": "7502281121014",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Respet Salmon 100 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502273490333_1.jpg",
+    "sku": "7502273490333",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Respet Pollo 100 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502273490326_1.jpg",
+    "sku": "7502273490326",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Dog Chow Purina Triple Proteina 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072220943_1.jpg",
+    "sku": "7501072220943",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Perro Adulto Republic Of Pets Respet Carne Y Vegetales 410 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502273490296_1.jpg",
+    "sku": "7502273490296",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Mini Dog Chow Purina Carne 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072220936_1.jpg",
+    "sku": "7501072220936",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Ganador Recetas Delicias De Pavo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502281120987_1.jpg",
+    "sku": "7502281120987",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Mini Dog Chow Purina Pollo 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072221278_1.jpg",
+    "sku": "7501072221278",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Grandpet Pavo Pollo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501856500896_1.jpg",
+    "sku": "7501856500896",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Grandpet Ternera Cordero 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501856500919_1.jpg",
+    "sku": "7501856500919",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  },
+  {
+    "titulo": "Alimento Humedo Para Perro Adulto Grandpet Pavo Pollo 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501856505198_1.jpg",
+    "sku": "7501856505198",
+    "categorias": "Mascotas",
+    "subcategoria": "Alimento Húmedo Perro Adulto"
+  }
+]

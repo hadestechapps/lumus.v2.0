@@ -1,0 +1,30 @@
+[
+  {
+    "titulo": "Queso Panela Organico Bove 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501639303270_1.jpg",
+    "sku": "7501639303270",
+    "categorias": "Quesos",
+    "subcategoria": "Orgánicos"
+  },
+  {
+    "titulo": "Chorizo De Soya Chata 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023510116_1.jpg",
+    "sku": "7501023510116",
+    "categorias": "Quesos",
+    "subcategoria": "Orgánicos"
+  },
+  {
+    "titulo": "Queso Tipo Mozzarella Vegano Heartbest 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462131234_1.jpg",
+    "sku": "7500462131234",
+    "categorias": "Quesos",
+    "subcategoria": "Orgánicos"
+  },
+  {
+    "titulo": "Chorizo Vegetariano Sabori Parma 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518492477_1.jpg",
+    "sku": "7501518492477",
+    "categorias": "Quesos",
+    "subcategoria": "Orgánicos"
+  }
+]

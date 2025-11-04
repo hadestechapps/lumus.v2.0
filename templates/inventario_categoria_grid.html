@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block title %}{{ categoria }}{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h3>{{ categoria }}</h3>
+  <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('inventario_categorias') }}">← Categorías</a>
+</div>
+
+<div class="row g-3">
+  {% for p in productos %}
+  <div class="col-6 col-md-4 col-lg-3">
+    <a class="text-decoration-none" href="{{ url_for('producto_detalle', product_id=p.id) }}">
+      <div class="card h-100">
+        {% set img = p.image_url or (url_for('uploaded_file', filename=p.image_file) if (p.image_file and not p.image_file|string.startswith('http')) else p.image_file) %}
+        {% if img %}
+          <img src="{{ img }}" class="card-img-top" style="object-fit:cover;height:160px">
+        {% else %}
+          <div class="d-flex align-items-center justify-content-center bg-light" style="height:160px">Sin imagen</div>
+        {% endif %}
+        <div class="card-body">
+          <div class="fw-bold text-truncate" title="{{ p.nombre }}">{{ p.nombre }}</div>
+          <div class="text-muted small">SKU: {{ p.sku }}</div>
+          <div class="badge text-bg-secondary">Stock: {{ stock_map[p.id] }}</div>
+        </div>
+      </div>
+    </a>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,954 @@
+[
+  {
+    "titulo": "Refrigerador Top Freezer 11 Pies Lg Gt35bp 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806096454848_1.jpg",
+    "sku": "8806096454848",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador Top Freezer 20 Pies Silver Lg Lt57bpsx 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806098688555_1.jpg",
+    "sku": "8806098688555",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Automatica 20kg Agitador 2 En 1 Whirlpool 8mwtw2054wrm 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501545593772_1.jpg",
+    "sku": "7501545593772",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Dos Tinas Koblenz Ldm-15b 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053030010_1.jpg",
+    "sku": "99053030010",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 10 Pies Mabe Rma250pvmrm0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638370912_1.jpg",
+    "sku": "757638370912",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 9ft Top Freezer Gt29b Lg Gt29bppk 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806091058034_1.jpg",
+    "sku": "8806091058034",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Secadora De Gas 22kg Whirlpool 7mwgd22tlrw 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/883049704760_1.jpg",
+    "sku": "883049704760",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Centro Lavado 24 Kg Mabe Blanco Mabe Mcl2440psbb0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638381895_1.jpg",
+    "sku": "757638381895",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa Con Capelo Carrara Koblenz Ek-1131 Ca-Iiric 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053035725_1.jpg",
+    "sku": "99053035725",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Frigobar 2.0 Ft Gris Midea Mdrd86fgm50 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6940461937658_1.jpg",
+    "sku": "6940461937658",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas 2.2 Pies Inverter Acero Panasonic Nn-St965srph 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501487612746_1.jpg",
+    "sku": "7501487612746",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas Grill 1.4 Ft,Espejo, Ge Mge14xejg 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271279442_1.jpg",
+    "sku": "7502271279442",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 19kg Carga Superior Inverter Lg Wt19mv6.Abmelat 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8808992909972_1.jpg",
+    "sku": "8808992909972",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 19kg Carga Superior Inverter Lg Wt19wv6.Abwelat 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8808992936534_1.jpg",
+    "sku": "8808992936534",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 22kg Lg Wt22wt6hk 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806091589736_1.jpg",
+    "sku": "8806091589736",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Automatica Carga Superior 17kg Blanco Mabe Lma77113cbab0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638969635_1.jpg",
+    "sku": "757638969635",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Automatica Frankfurt Koblenz Lwm-19iir 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053012245_1.jpg",
+    "sku": "99053012245",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Carga Frontal 22kg Inverter Lg Wm22wv26sr.Wdp4w 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806091786197_1.jpg",
+    "sku": "8806091786197",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Xpert Eco 21kg Whirlpool Ww21btahme 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7708228051424_1.jpg",
+    "sku": "7708228051424",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavasecadora 12/7 Kg Lg Wd12vvc4s6s 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806098476725_1.jpg",
+    "sku": "8806098476725",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 11 Pies Silver Congelador Bajo Midea Mdrb424fgm46w 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6954903817446_1.jpg",
+    "sku": "6954903817446",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 22 Ft French Door Lg Gm22bip 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806091706560_1.jpg",
+    "sku": "8806091706560",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 400 L Matte Inoxidable Mabe Rms400ivmrm0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638371209_1.jpg",
+    "sku": "757638371209",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Sarten Electrico Taurus Odiseo 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8414234999290_1.jpg",
+    "sku": "8414234999290",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana 30\",Negra, Koblenz Cmk-76n 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053055044_1.jpg",
+    "sku": "99053055044",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana 76 Cm Koblenz Cmk-76iv 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053055204_1.jpg",
+    "sku": "99053055204",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana De Pared 76 Cm Inoxidable Mabe Cmpu761nx0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638399913_1.jpg",
+    "sku": "757638399913",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa Al Piso A Gas 30\" Negro Acros Afr2110b 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501545588945_1.jpg",
+    "sku": "7501545588945",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa Gas 76 Cm Silver Mabe Em7622baps2 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638403566_1.jpg",
+    "sku": "757638403566",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas Midea Blanco 0.7 Ft Midea Mmdr07s2bw 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6944271661321_1.jpg",
+    "sku": "6944271661321",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas 0.7 Pies Cúbicos Lg Ms2032gas 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806098562770_1.jpg",
+    "sku": "8806098562770",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas 1.1 Pies Cubicos, Negro Acabado Espejo Midea Mmdk14s2mb 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6944271673300_1.jpg",
+    "sku": "6944271673300",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas 1.1 Pies Negro Panasonic Nn-Su55qsrph 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501487685603_1.jpg",
+    "sku": "7501487685603",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas 1.3 Pies Espejo Panasonic Nn-Sb656bruh 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501487632041_1.jpg",
+    "sku": "7501487632041",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas 1.5 Ft Inverter,Negro, Lg Ms1536gis 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806087936070_1.jpg",
+    "sku": "8806087936070",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 16kg Titanium Control Hibrido Midea Ma512w16/T 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6945878348844_1.jpg",
+    "sku": "6945878348844",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 18 Kg,Blanca, Whirlpool 8mwtw1813mjm 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501545633959_1.jpg",
+    "sku": "7501545633959",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 19 Kg,Tapa Cristal,Blanca, Mabe Lma79113vbab0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638972444_1.jpg",
+    "sku": "757638972444",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Redonda 20 Kg Koblenz Sasha Lrk 2000 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053013969_1.jpg",
+    "sku": "99053013969",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavasecadora 16/8kg Lg Wd16wg2s6 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806098405176_1.jpg",
+    "sku": "8806098405176",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Microondas 1.4 Negro Midea Mmdt14s2mb 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6944271682456_1.jpg",
+    "sku": "6944271682456",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Mini Refrigerador Eléctrico Rca Rc-Fb2 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500383163086_1.jpg",
+    "sku": "7500383163086",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Máquina Fabrica Hielo Chefman Rj56-D-1 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/810087842796_1.jpg",
+    "sku": "810087842796",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Gas 2 Quemadores,Vino/Negro, Super Flama 2q-V 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016433044_1.jpg",
+    "sku": "7503016433044",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Gas 5 Quemadores,Acero, Super Flama 5q-Ta 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022922396_1.jpg",
+    "sku": "7503022922396",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla Empotrable 24\" 4 Quemadores,Cristal Templado, Supra 4q-Ec 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020426827_1.jpg",
+    "sku": "7503020426827",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refriferador Single Door 7.0 Pies Cúbicos Midea Mrd190ccdlsw 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6954903813714_1.jpg",
+    "sku": "6954903813714",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 11 Pies Mabe Rma300fymrm0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638370998_1.jpg",
+    "sku": "757638370998",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 11\" Xpert Energy Whirlpool Wt1133m 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501545592065_1.jpg",
+    "sku": "7501545592065",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 14 Ft Acero Inoxidable Mabe Rme360fdmrx0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638374378_1.jpg",
+    "sku": "757638374378",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 15 Pies Negro Inverter Midea Mdrt580mtm28wd 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6954903818337_1.jpg",
+    "sku": "6954903818337",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 29 Ft French Door Lg Gm29bp 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806091859419_1.jpg",
+    "sku": "8806091859419",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador Lg Top Freezer 11.Ft Lg Gt32wpk 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806098438761_1.jpg",
+    "sku": "8806098438761",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador Top Freezer 14 Pies Platinum Silver Lg Vt40wp 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806091362216_1.jpg",
+    "sku": "8806091362216",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana De Pared Con Cristal Curvo Supra Cc-60 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022922020_1.jpg",
+    "sku": "7503022922020",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana 20\",Acero, Supra Cb-50 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022922006_1.jpg",
+    "sku": "7503022922006",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana 30\",Acero, Koblenz Cmk-76i 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053055051_1.jpg",
+    "sku": "99053055051",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana 30\",Acero, Supra Cb-80 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022922013_1.jpg",
+    "sku": "7503022922013",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana 36\" Curva Cristal Supra Cc90 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022922037_1.jpg",
+    "sku": "7503022922037",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana 76 Cm Koblenz Cmk-76nv 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053055174_1.jpg",
+    "sku": "99053055174",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana 76 Cm Mabe Cmpuv761ssx0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638399999_1.jpg",
+    "sku": "757638399999",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana De Pared Acero Inoxidable Avera Cea80 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500836001255_1.jpg",
+    "sku": "7500836001255",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana De Pared Acero Inoxidable Avera Cea80n 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500836003723_1.jpg",
+    "sku": "7500836003723",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana Extactora Pared Touch Control Remoto Supra Cc-87-Skyfall 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032155548_1.jpg",
+    "sku": "7503032155548",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Campana Extractora A Pared Acero Avera Cea60 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027061151_1.jpg",
+    "sku": "7503027061151",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Cava Enfriadora De Vinos Avera Ev18 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027061045_1.jpg",
+    "sku": "7503027061045",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Combo Parrilla De Gas Empotrable Y Campana Teka Duetto-Deluxe 75 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8434778029055_1.jpg",
+    "sku": "8434778029055",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Combo Parrilla Y Campana Supra Nova Dibase 2 cja",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503028599882_1.jpg",
+    "sku": "7503028599882",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Combo Parrilla Y Campana 76 Cm Mabe Pm76cmp76sx0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638405164_1.jpg",
+    "sku": "757638405164",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Congelador 5.0 Ft Blanco Midea Mdrc205fzm01 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6940461937016_1.jpg",
+    "sku": "6940461937016",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Despachador De Agua Fria Y Caliente Hypermark Purewater Lite 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502263480375_1.jpg",
+    "sku": "7502263480375",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Despachador De Agua Fria Y Caliente Hypermark Cleanwater 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502263480399_1.jpg",
+    "sku": "7502263480399",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Enfriador Bottom Load,Blanco, Hypermark Easywater 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502263480313_1.jpg",
+    "sku": "7502263480313",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Enfriador De Piso,Blanco, Mabe Emm2pb 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271279558_1.jpg",
+    "sku": "7502271279558",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa 30\" Titanio Con Capelo Y Temporizador Acros Afr7149g 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501545589065_1.jpg",
+    "sku": "7501545589065",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa 30\",Con Capelo Y Parrillas De Fundicion,Negro Mate, Koblenz Roma Ek-501fnm 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053035312_1.jpg",
+    "sku": "99053035312",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa 30\",Con Capelo,Acero, Koblenz Niza Ek-501f 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053036975_1.jpg",
+    "sku": "99053036975",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa 30\",Espejo Silver, Whirlpool Wfr3200d 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501545628054_1.jpg",
+    "sku": "7501545628054",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa 5.8\",Con Capelo,Acero Inoxidable, Lg Lrgl5841s 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806091534040_1.jpg",
+    "sku": "8806091534040",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa Con Capelo Mesina Koblenz Ek-1131 Mb-Ichic 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053035688_1.jpg",
+    "sku": "99053035688",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa De Piso 20\" Mabe Em5030bais1 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638404334_1.jpg",
+    "sku": "757638404334",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa Gas 76 Cm Negro Mabe Em7654bfis3 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638406192_1.jpg",
+    "sku": "757638406192",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Estufa Gas 76 Cm Silver Mabe Wem7643cfis0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638406246_1.jpg",
+    "sku": "757638406246",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Frigobar 4 Ft,Silver, Mabe Rmf0411pymx0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271279701_1.jpg",
+    "sku": "7502271279701",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno A Gas Empotrable Supra Weller 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503038501073_1.jpg",
+    "sku": "7503038501073",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas Koblenz Mwkm-11iha 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053031260_1.jpg",
+    "sku": "99053031260",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas Koblenz Mwkm-11irb 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053031284_1.jpg",
+    "sku": "99053031284",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas 1.05 Pies Cúbicos Lg Ms3032jas 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806098557318_1.jpg",
+    "sku": "8806098557318",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas 1.1 Ft,Silver/Espejo, Whirlpool Wm1811d 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501545633294_1.jpg",
+    "sku": "7501545633294",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Horno De Microondas 1.1 Pies Cubicos Chefman Rj55-Ss-11-Mx 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/810087845148_1.jpg",
+    "sku": "810087845148",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 16 Kg,Blanca, Mabe Lma76112cbab0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638973038_1.jpg",
+    "sku": "757638973038",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 18kg Blanca Control Hibrido Midea Ma512w18/W 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6945878348837_1.jpg",
+    "sku": "6945878348837",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 2 Tinas Mabe Lmdx6124hbab0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638389891_1.jpg",
+    "sku": "757638389891",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 2 Tinas 22 Kg Midea Mt100w220/W-Mx 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6945878339163_1.jpg",
+    "sku": "6945878339163",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora 20 Kg,Tapa Cristal,Blanca, Mabe Lma70214vbab0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638972468_1.jpg",
+    "sku": "757638972468",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Automática 18kg Mabe Lma78113cbab0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638372657_1.jpg",
+    "sku": "757638372657",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Automática 18kg 2 Perillas Mabe Lma78112cbab0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638360265_1.jpg",
+    "sku": "757638360265",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Compacta 6 Kg,Blanca, Koblenz Lck-60 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053030805_1.jpg",
+    "sku": "99053030805",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Lavadora Doble Tina Lg Wp18mar 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806091334862_1.jpg",
+    "sku": "8806091334862",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Microondas 0.7p Gris Midea Mmdt07s2mg 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6944271682470_1.jpg",
+    "sku": "6944271682470",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Microondas 1.4 Whirlpool Wm1514d 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501545618208_1.jpg",
+    "sku": "7501545618208",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Microondas De Espejo .7 Ft Chefman Rj55-Mr-7-Mx 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/810170923333_1.jpg",
+    "sku": "810170923333",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Microondas De Espejo 1.1 Ft Chefman Rj55-Mr-11-Mx 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/810170923340_1.jpg",
+    "sku": "810170923340",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Microondas Inoxidable Mabe Hmm09pjnx 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638373388_1.jpg",
+    "sku": "757638373388",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Microondas 0.7 Cuft Silver Mabe Jes70se 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638605151_1.jpg",
+    "sku": "757638605151",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Mini Refrigerador Con Espejo Rca Rc-4e 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500383120867_1.jpg",
+    "sku": "7500383120867",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Máquina De Hielo Rca Rc-Mh1 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500383121093_1.jpg",
+    "sku": "7500383121093",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Máquina Para Hacer Hielo Chico O Grande Avera Mh01 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500836002757_1.jpg",
+    "sku": "7500836002757",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla 4 Quemadores Supra Exquisit 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503028599837_1.jpg",
+    "sku": "7503028599837",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla 5 Quemadores Supra Onix 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503028599806_1.jpg",
+    "sku": "7503028599806",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Acero Inoxidable 2 Quemadore Avera Ai2 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500836001682_1.jpg",
+    "sku": "7500836001682",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Acero Inoxidable 5 Quemadore Avera Vt5 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027061373_1.jpg",
+    "sku": "7503027061373",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Empotrar De 2 Quemadores Supra Domino Steel 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503028599851_1.jpg",
+    "sku": "7503028599851",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Empotrar De 2 Quemadores Supra Domino Glass 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503028599868_1.jpg",
+    "sku": "7503028599868",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Empotrar De 6 Quemadores Supra Diamond Glass 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032155500_1.jpg",
+    "sku": "7503032155500",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Empotre 76 Cm Acero Inoxidable Teon Io Mabe Io75ti0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638390248_1.jpg",
+    "sku": "757638390248",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Gas 4 Quemadores,Acero/Negro, Super Flama 4q-Can 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016433839_1.jpg",
+    "sku": "7503016433839",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Inducción Rc-12a3 Rca Rca Rc-12a3 6 cja",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500383085210_1.jpg",
+    "sku": "7500383085210",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Inducción Rc-12a4 Rca Rca Rc-12a4 4 cja",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500383105154_1.jpg",
+    "sku": "7500383105154",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Inducción Vidrio Templado Avera Piv1 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027061403_1.jpg",
+    "sku": "7503027061403",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Inducción Vidrio Templado Avera Piv2 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027061410_1.jpg",
+    "sku": "7503027061410",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla De Sobre Poner De 5 Quemadores Supra 5q-Titan Black 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032155593_1.jpg",
+    "sku": "7503032155593",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla Empotrable 36\" 5 Quemadores,Acero, Supra 5q-Ea 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020426834_1.jpg",
+    "sku": "7503020426834",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla Induccion 1 Quemador Super Flama 1q-In 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020426872_1.jpg",
+    "sku": "7503020426872",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla Induccion 36\" 5 Quemadores Supra 5q-In 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020426902_1.jpg",
+    "sku": "7503020426902",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla Vidrio Templado 2 Quemadores Avera Vt2 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500836001699_1.jpg",
+    "sku": "7500836001699",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrilla Vidrio Templado 5 Quemadores / Avera Vt4 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027061397_1.jpg",
+    "sku": "7503027061397",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Parrillla De Mesa 20\",Blanca, Iem Psi51bb0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638712491_1.jpg",
+    "sku": "757638712491",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 10 Pies Negro Con Despachador Inverter Midea Mdrt385mtm28wd 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6954903818221_1.jpg",
+    "sku": "6954903818221",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador 15 Pies Steel Inverter Midea Mdrt580mtm46d 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6954903820347_1.jpg",
+    "sku": "6954903820347",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador Family Hub French Door 31 P Samsung Rf32cg5911b1em 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8806095057774_1.jpg",
+    "sku": "8806095057774",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Refrigerador Tmnf 300 L Mabe Inx Mabe Rmb300izmrx0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638378260_1.jpg",
+    "sku": "757638378260",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Secador Centrifugo 5 Kg Koblenz Sck55 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99053018360_1.jpg",
+    "sku": "99053018360",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Secadora 19 Kg,Blanco, Mabe Smg26n5mnbab0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638971195_1.jpg",
+    "sku": "757638971195",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Secadora 20 Kg,Blanca, Whirlpool 7mwgd1930jm 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/883049528410_1.jpg",
+    "sku": "883049528410",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  },
+  {
+    "titulo": "Secadora 24 Kg,Slate, Mabe Smg17r8msdab0 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757638970778_1.jpg",
+    "sku": "757638970778",
+    "categorias": "Hogar y Entretenimiento",
+    "subcategoria": "Línea blanca"
+  }
+]

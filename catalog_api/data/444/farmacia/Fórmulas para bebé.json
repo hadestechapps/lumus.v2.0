@@ -1,0 +1,534 @@
+[
+  {
+    "titulo": "Formula Infantil Enfamil Confort 1 Mead Johnson 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205810046_1.jpg",
+    "sku": "7506205810046",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Confort 1 Mead Johnson 1.1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205816970_1.jpg",
+    "sku": "7506205816970",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E2 6-12m Supreme Pro 800g Nestle Nan 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613287067135_1.jpg",
+    "sku": "7613287067135",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E3 12-24m Supreme Pro 1.2k Nestle Nan 1.2 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475102087_1.jpg",
+    "sku": "7506475102087",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfagrow Premium 3 Mead Johnson 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205809248_1.jpg",
+    "sku": "7506205809248",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E1 0-6m Supreme Pro 1.2k Nan Nestle 1.2 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475102599_1.jpg",
+    "sku": "7506475102599",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfagrow Premium 3 Mead Johnson 1.35 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205811456_1.jpg",
+    "sku": "7506205811456",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Esp E2 6-12m Confort 900g Nan Nestle 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058655493_1.jpg",
+    "sku": "7501058655493",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Nutramigen 357g Mead Johnson 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205804847_1.jpg",
+    "sku": "7506205804847",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Ar 0-12 Meses Similac Con Hierro 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963438_1.jpg",
+    "sku": "7501033963438",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Premium 1 1500g Mead Johnson 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205813283_1.jpg",
+    "sku": "7506205813283",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E3 12-36m Opt Baj Lact 800g Nan Nestle 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058627933_1.jpg",
+    "sku": "7501058627933",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Confort 1 Mead Johnson 375 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205810039_1.jpg",
+    "sku": "7506205810039",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Con Hierro Total Comfort Similac 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963490_1.jpg",
+    "sku": "7501033963490",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfagrow Confort 2 Mead Johnson 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205813733_1.jpg",
+    "sku": "7506205813733",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Etapa 3 Similac 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963155_1.jpg",
+    "sku": "7501033963155",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Con Hierro Total Comfort Similac 2 Pack 1600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963575_1.jpg",
+    "sku": "7501033963575",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea De Continuacion 1-3 Años Hipp Organica 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4062300335608_1.jpg",
+    "sku": "4062300335608",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E3 12-24m Optimal Pro 1.5k Nan Nestle 1.5 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058639714_1.jpg",
+    "sku": "7501058639714",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfagrow Premium 3 Mead Johnson 375 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205809217_1.jpg",
+    "sku": "7506205809217",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E1 0-6m Optimal Pro 400g Nan Nestle 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058623188_1.jpg",
+    "sku": "7501058623188",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Esp E1 0-12m Ar 800g Nan Nestle 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613033036941_1.jpg",
+    "sku": "7613033036941",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfagrow Premium 4 Mead Johnson 1100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205809484_1.jpg",
+    "sku": "7506205809484",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea De 0 A 12 Meses Combiotic Hipp Organica 600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4062300474895_1.jpg",
+    "sku": "4062300474895",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Premium 1 Mead Johnson 375 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205809026_1.jpg",
+    "sku": "7506205809026",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E1 0-6m Optimal Pro 1.2k Nan Nestle 1.2 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058623256_1.jpg",
+    "sku": "7501058623256",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E4 24m Optimal Pro 1.2k Nan Nestle .200kg 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058634832_1.jpg",
+    "sku": "7501058634832",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Esp E1 0-6m Confort 900g Nan Nestle 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058655776_1.jpg",
+    "sku": "7501058655776",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E2 6-12m Optimal Pro 800g Nan Nestle 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058623300_1.jpg",
+    "sku": "7501058623300",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Esp E1 0-12m Prebio 400g Nan Nestle 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059278578_1.jpg",
+    "sku": "7501059278578",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Continuac Vainilla E3 1-3a 800g Pisa Frisolac Gold 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200727655_1.jpg",
+    "sku": "8716200727655",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Premium 1 Mead Johnson 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205809316_1.jpg",
+    "sku": "7506205809316",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Sin Lactosa Mead Johnson 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503013040337_1.jpg",
+    "sku": "7503013040337",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea 0-12 Meses Ar Hipp Especializada 600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4062300406247_1.jpg",
+    "sku": "4062300406247",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E1 0-6m Optimal Pro 800g Nan Nestle 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058623317_1.jpg",
+    "sku": "7501058623317",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E2 6-12m Optimal Pro 400g Nan Nestle 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058623195_1.jpg",
+    "sku": "7501058623195",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Esp E1 0-12m Sin Lactosa Nan Nestle 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613035601932_1.jpg",
+    "sku": "7613035601932",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Etapa 3 Similac 1.8 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963193_1.jpg",
+    "sku": "7501033963193",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E3 12-24m Supreme Pro 800g Nan Nestle 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475102094_1.jpg",
+    "sku": "7506475102094",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Etapa 2 Similac 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963131_1.jpg",
+    "sku": "7501033963131",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Cont E1 0-6m Supreme Pro 800g Nan Nestle 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613287067111_1.jpg",
+    "sku": "7613287067111",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Premium 1 Mead Johnson 1100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205809033_1.jpg",
+    "sku": "7506205809033",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Con Hierro Etapa 1 Similac 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963117_1.jpg",
+    "sku": "7501033963117",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Continuacion E2 6-12m 800g Pisa Frisolac Gold 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200727594_1.jpg",
+    "sku": "8716200727594",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula E1 0-6m 800g Pisa Frisolac Gold 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200727532_1.jpg",
+    "sku": "8716200727532",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Para Lactantes Etapa 1 Kabrita Base Leche Cabra 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716677008349_1.jpg",
+    "sku": "8716677008349",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Comfort Ar 0-12m 400g Pisa Frisolac Gold 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200728591_1.jpg",
+    "sku": "8716200728591",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Contin E2 6-12m 400g Pisa Frisolac Gold 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200727570_1.jpg",
+    "sku": "8716200727570",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Esp E3 12-24m Confort 900g Nan Nestle 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058655455_1.jpg",
+    "sku": "7501058655455",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Ar 400g Mead Johnson 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205805028_1.jpg",
+    "sku": "7506205805028",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfamil Sin Lactosa Mead Johnson 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503013040313_1.jpg",
+    "sku": "7503013040313",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Comfort Multio 0-12m 800g Pisa Frisolac Gold 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200733489_1.jpg",
+    "sku": "8716200733489",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Hierro Similac Arroz Advance Abbott 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963001_1.jpg",
+    "sku": "7501033963001",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfalac 0-12 Meses Mead Johnson 720 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205816819_1.jpg",
+    "sku": "7506205816819",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Sin Lactosa Pisa Frisolac Gold 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200730259_1.jpg",
+    "sku": "8716200730259",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Hipoalergenica 0-12m 400g Pisa Frisolac Gold 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200730303_1.jpg",
+    "sku": "8716200730303",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Total Comfort 2 1-3 Años Abbott Similac 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963476_1.jpg",
+    "sku": "7501033963476",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Nutribaby E2 400g Siegfried Rhein 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501300407450_1.jpg",
+    "sku": "7501300407450",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Nutribaby E3 900g Siegfried Rhein Nutribaby 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501300407412_1.jpg",
+    "sku": "7501300407412",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Para Lactantes Etapa 2 Kabrita Base Leche Cabra 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716677008356_1.jpg",
+    "sku": "8716677008356",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Pep Ac Con Hierro 0-12m 400g Pisa Frisolac Gold 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200730273_1.jpg",
+    "sku": "8716200730273",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Nutribaby Etapa 2 900g Siegfried Rhein 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501300407481_1.jpg",
+    "sku": "7501300407481",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Necesidades Espec Etapa 3 Novamil Ae 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501318670105_1.jpg",
+    "sku": "7501318670105",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Total Comfort 2 Similac 2 Pack 1600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033963582_1.jpg",
+    "sku": "7501033963582",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Prematuros 400g Pisa Frisolac Gold 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200713344_1.jpg",
+    "sku": "8716200713344",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Infantil Enfalac 0-12 Meses Mead Johnson 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205816826_1.jpg",
+    "sku": "7506205816826",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Intensive Ha 0-12m 400g Pisa Frisolac Gold 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200730327_1.jpg",
+    "sku": "8716200730327",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Continuacion Alula Gold Lactalis Etapa 2 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032208695_1.jpg",
+    "sku": "7503032208695",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Etapa 1 Symbiotic Premium Novamil 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501318677067_1.jpg",
+    "sku": "7501318677067",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Etapa 2 Symbiotic Premium Novamil 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501318676923_1.jpg",
+    "sku": "7501318676923",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Nutribaby Baja Lacto 400g Siegfried Rhein 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501300407641_1.jpg",
+    "sku": "7501300407641",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Nutribaby E1 400g Siegfried Rhein 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501300407443_1.jpg",
+    "sku": "7501300407443",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Lactea Nutribaby E1 900g Siegfried Rhein 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501300407405_1.jpg",
+    "sku": "7501300407405",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Láctea Nutribaby Comfort Lata Co Siegfried Rhein 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501300407542_1.jpg",
+    "sku": "7501300407542",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Formula Para Lactantes Etapa 3 Kabrita Base Leche Cabra 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716677008363_1.jpg",
+    "sku": "8716677008363",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  },
+  {
+    "titulo": "Friso Gold Comfort Next Pisa Nutricionales 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8716200736336_1.jpg",
+    "sku": "8716200736336",
+    "categorias": "Farmacia",
+    "subcategoria": "Fórmulas para bebé"
+  }
+]

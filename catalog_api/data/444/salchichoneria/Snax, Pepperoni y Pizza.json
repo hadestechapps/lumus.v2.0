@@ -1,0 +1,44 @@
+[
+  {
+    "titulo": "Jamon Serrano Parma 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518491654_1.jpg",
+    "sku": "7501518491654",
+    "categorias": "Salchichonería",
+    "subcategoria": "Snax, Pepperoni y Pizza"
+  },
+  {
+    "titulo": "Bites De Salami San Rafael 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040072154_1.jpg",
+    "sku": "7501040072154",
+    "categorias": "Salchichonería",
+    "subcategoria": "Snax, Pepperoni y Pizza"
+  },
+  {
+    "titulo": "Surtido Gourmet Peñaranda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502221581076_1.jpg",
+    "sku": "7502221581076",
+    "categorias": "Salchichonería",
+    "subcategoria": "Snax, Pepperoni y Pizza"
+  },
+  {
+    "titulo": "Mini Chorizo Lemon Pepper San Rafael 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040010873_1.jpg",
+    "sku": "7501040010873",
+    "categorias": "Salchichonería",
+    "subcategoria": "Snax, Pepperoni y Pizza"
+  },
+  {
+    "titulo": "Barra De Proteina Volcánica,México, Snackin For You 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040072789_1.jpg",
+    "sku": "7501040072789",
+    "categorias": "Salchichonería",
+    "subcategoria": "Snax, Pepperoni y Pizza"
+  },
+  {
+    "titulo": "Bites Habanero San Rafael 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040010866_1.jpg",
+    "sku": "7501040010866",
+    "categorias": "Salchichonería",
+    "subcategoria": "Snax, Pepperoni y Pizza"
+  }
+]

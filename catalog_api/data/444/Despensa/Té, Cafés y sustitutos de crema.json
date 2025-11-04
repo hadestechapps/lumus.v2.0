@@ -1,0 +1,3761 @@
+[
+  {
+    "titulo": "Café Molido Descafeinado Gourmet Blason 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338030014_1.jpg",
+    "sku": "97338030014",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Molido Americano Gourmet Blason 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338032278_1.jpg",
+    "sku": "97338032278",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Molido Americano Gourmet Blason 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338032438_1.jpg",
+    "sku": "97338032438",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Molido Coatepec Veracruz Blason 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338000581_1.jpg",
+    "sku": "97338000581",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Clasico Nescafe 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059224827_1.jpg",
+    "sku": "7501059224827",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Americano Garat 908 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419053_1.jpg",
+    "sku": "7501052419053",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Manzanilla La Pastora 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141003001_1.jpg",
+    "sku": "86141003001",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Liquido Vainilla Coffee Mate Nestle 530 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642134_1.jpg",
+    "sku": "7501058642134",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Decaf Nescafe 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058616470_1.jpg",
+    "sku": "7501058616470",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Negro Con Frutos Rojos Golden Hills 50 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026564_1.jpg",
+    "sku": "7506409026564",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Gourmet Garat 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419923_1.jpg",
+    "sku": "7501052419923",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Manzanilla La Pastora 50 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141004008_1.jpg",
+    "sku": "86141004008",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Puro Tostado Y Molido Chiapas Golden Hills 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018446_1.jpg",
+    "sku": "7506409018446",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Negro Earl Grey Golden Hills 50 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026496_1.jpg",
+    "sku": "7506409026496",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzanilla Miel Vainilla Golden Hills 37.5 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026557_1.jpg",
+    "sku": "7506409026557",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Liquido Avellana Coffee Mate Nestle 530 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642141_1.jpg",
+    "sku": "7501058642141",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Capuchino Golden Hills 120 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018378_1.jpg",
+    "sku": "7506409018378",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Clasico Nescafe 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058620101_1.jpg",
+    "sku": "7501058620101",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Americano Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036693103_1.jpg",
+    "sku": "7613036693103",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Y Molido Espresso Blasón 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338034067_1.jpg",
+    "sku": "97338034067",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Manzanilla Mccormick 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003339133_1.jpg",
+    "sku": "7501003339133",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Clasico Nescafe 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058620095_1.jpg",
+    "sku": "7501058620095",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Manzanilla Mccormick 50 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003339171_1.jpg",
+    "sku": "7501003339171",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Manzanilla La Pastora 90 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141005043_1.jpg",
+    "sku": "86141005043",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Hierbabuena La Pastora 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141003025_1.jpg",
+    "sku": "86141003025",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Grano Americano Garat 1000 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419213_1.jpg",
+    "sku": "7501052419213",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Lungo Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059273245_1.jpg",
+    "sku": "7501059273245",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Liquido Caramelo Coffee Mate Nestle 530 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642172_1.jpg",
+    "sku": "7501058642172",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Colombia Starbucks 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036961448_1.jpg",
+    "sku": "7613036961448",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Grano Espresso Garat 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419534_1.jpg",
+    "sku": "7501052419534",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Lungo Descafeinado Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613031794331_1.jpg",
+    "sku": "7613031794331",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Menta Doblett 19 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496200_1.jpg",
+    "sku": "7502254496200",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula House Blend Starbucks 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036957069_1.jpg",
+    "sku": "7613036957069",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Decaf Nescafe 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058628473_1.jpg",
+    "sku": "7501058628473",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Cúrcuma Jengibre Canela Doblett 19.2 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496279_1.jpg",
+    "sku": "7502254496279",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Hierbabuena Mccormick 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304889_1.jpg",
+    "sku": "7501003304889",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Limon La Pastora 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141003018_1.jpg",
+    "sku": "86141003018",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Decaf Nescafe 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058628466_1.jpg",
+    "sku": "7501058628466",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Veracruz Reserva Mexicana Nescafe 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058624147_1.jpg",
+    "sku": "7501058624147",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café En Cápsula Dolce Gusto Nescafe Espresso Intenso 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7891000319147_1.jpg",
+    "sku": "7891000319147",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Liquido Coffee Mate Nestle 530 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642127_1.jpg",
+    "sku": "7501058642127",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Chiapas Reserva Mexicana Nescafe 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058624130_1.jpg",
+    "sku": "7501058624130",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Lungo Punta Del Cielo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743686_1.jpg",
+    "sku": "7503016743686",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema En Polvo Coffee Mate Nestle 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058619211_1.jpg",
+    "sku": "7501058619211",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Manzanilla Con Anis Mccormick 24 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304216_1.jpg",
+    "sku": "7501003304216",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Au Lait Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613034608529_1.jpg",
+    "sku": "7613034608529",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema En Polvo Coffe Mate 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058654205_1.jpg",
+    "sku": "7501058654205",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Jengibre Con Limon Doblett 19 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496248_1.jpg",
+    "sku": "7502254496248",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Espresso Garat 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419558_1.jpg",
+    "sku": "7501052419558",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema En Polvo Coffee Mate Nestle 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058619235_1.jpg",
+    "sku": "7501058619235",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido La Parroquia 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004977017_1.jpg",
+    "sku": "7503004977017",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Desayuno Ingles Twinings 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771000_1.jpg",
+    "sku": "7502223771000",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Pasifloratila Y Manzanilla Luna Remedy 24 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254494015_1.jpg",
+    "sku": "7502254494015",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Descafeinado Garat 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419565_1.jpg",
+    "sku": "7501052419565",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sutituto De Crema Liquido Pumpkin Spice Coffe Mate 530 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475120500_1.jpg",
+    "sku": "7506475120500",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Cappuccino Light Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613031587377_1.jpg",
+    "sku": "7613031587377",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Liquido Irlandesa Coffee Mate Nestle 530 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642158_1.jpg",
+    "sku": "7501058642158",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Blonde Espresso Starbucks 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036961004_1.jpg",
+    "sku": "7613036961004",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Manzanilla Golden Hills 30 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026472_1.jpg",
+    "sku": "7506409026472",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Taster'S Choice Nescafe Creamyvainilla 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642585_1.jpg",
+    "sku": "7501058642585",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion De Manzanilla Miel Y Vainilla Twinings 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771611_1.jpg",
+    "sku": "7502223771611",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Canela A La Manzana Mccormick 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003339522_1.jpg",
+    "sku": "7501003339522",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema En Polvo Coffee Mate Nestle 640 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058622150_1.jpg",
+    "sku": "7501058622150",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té Verde Mccormick 33.6 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/52100737256_1.jpg",
+    "sku": "52100737256",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Doblett 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496033_1.jpg",
+    "sku": "7502254496033",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Nescafe 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475110983_1.jpg",
+    "sku": "7506475110983",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Liquido Canela Coffee Mate Nestle 530 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642165_1.jpg",
+    "sku": "7501058642165",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Express Descafeinado Punta Del Cielo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743679_1.jpg",
+    "sku": "7503016743679",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Gourmet Blend Taster'S Choice Nescafe 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642608_1.jpg",
+    "sku": "7501058642608",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Indian Chai Twinings 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771147_1.jpg",
+    "sku": "7502223771147",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Lungo Intenso Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613034481290_1.jpg",
+    "sku": "7613034481290",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Durazno Fuze Tea 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055317875_1.jpg",
+    "sku": "7501055317875",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Express Robusto Punta Del Cielo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743884_1.jpg",
+    "sku": "7503016743884",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Gourmet Mexicano 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052416205_1.jpg",
+    "sku": "7501052416205",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Verona Starbucks 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036958943_1.jpg",
+    "sku": "7613036958943",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Avellana Americano Garat 250 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419312_1.jpg",
+    "sku": "7501052419312",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Hierbabuena Mccormick 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304865_1.jpg",
+    "sku": "7501003304865",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Vainilla Francesa Americano Garat 250 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419336_1.jpg",
+    "sku": "7501052419336",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Grano Punta Del Cielo 250 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722075_1.jpg",
+    "sku": "7503004722075",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Espresso Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059273252_1.jpg",
+    "sku": "7501059273252",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Liquido Extra Cremoso Coffee Mate Nestle 530 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475101981_1.jpg",
+    "sku": "7506475101981",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Red Fruit Natures Heart 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252482236_1.jpg",
+    "sku": "7502252482236",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Almendra Vainilla Nature'S Heart Terrafertil 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252483943_1.jpg",
+    "sku": "7502252483943",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Clasico Ice Nescafe 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475114998_1.jpg",
+    "sku": "7506475114998",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Taster'S Choice Nescafe 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642592_1.jpg",
+    "sku": "7501058642592",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Earl Grey Twinings 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771024_1.jpg",
+    "sku": "7502223771024",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Black Clasico Nescafe 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475102353_1.jpg",
+    "sku": "7506475102353",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Punta Del Cielo 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743716_1.jpg",
+    "sku": "7503016743716",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Grano Gila 720 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060580_1.jpg",
+    "sku": "7503011060580",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Moka Nescafe 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475111027_1.jpg",
+    "sku": "7506475111027",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Polvo Coffee Mate Nestle 311 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059235038_1.jpg",
+    "sku": "7501059235038",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Intenso Jacobs 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8714599412077_1.jpg",
+    "sku": "8714599412077",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Doce Flores La Pastora 35.25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141005487_1.jpg",
+    "sku": "86141005487",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzana Con Canela Doblett 19 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496231_1.jpg",
+    "sku": "7502254496231",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Con Aroma Jazmin Twinings 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771574_1.jpg",
+    "sku": "7502223771574",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té Negro Mccormick 36 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003339034_1.jpg",
+    "sku": "7501003339034",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Colombiano Kirkland Signature 1.36 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619229734_1.jpg",
+    "sku": "96619229734",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble De Olla Nescafe Frasco 46gr 216 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475114936_1.jpg",
+    "sku": "7506475114936",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Liofilizado Gold Los Portales 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023350132_1.jpg",
+    "sku": "7501023350132",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Tradicional Los Portales 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023350644_1.jpg",
+    "sku": "7501023350644",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion De Manzanilla Pura Twinings 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771642_1.jpg",
+    "sku": "7502223771642",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema En Polvo Balance Coffee Mate 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475117210_1.jpg",
+    "sku": "7506475117210",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Limon Fuze Tea 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055358885_1.jpg",
+    "sku": "7501055358885",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Negro Sabor Frutos Rojas Twinings 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771116_1.jpg",
+    "sku": "7502223771116",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Limón Mccormick 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304896_1.jpg",
+    "sku": "7501003304896",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Con Azucar Legal 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052414447_1.jpg",
+    "sku": "7501052414447",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Taster'S Choice Nescafe 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058649904_1.jpg",
+    "sku": "7501058649904",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Americano Punta Del Cielo 300 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722082_1.jpg",
+    "sku": "7503004722082",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble 24 Kilates Oro 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052417509_1.jpg",
+    "sku": "7501052417509",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Siete Azahares La Pastora 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141003094_1.jpg",
+    "sku": "86141003094",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Capsula Pike Place Roast Starbucks 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036961745_1.jpg",
+    "sku": "7613036961745",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Molido Pluma Oaxaca Blason 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338032360_1.jpg",
+    "sku": "97338032360",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Con Canela Dolca Nescafe 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058619891_1.jpg",
+    "sku": "7501058619891",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Negro La Pastora 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141003049_1.jpg",
+    "sku": "86141003049",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Jengibre-Limón Mccormick 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003314918_1.jpg",
+    "sku": "7501003314918",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Express Punta Del Cielo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743662_1.jpg",
+    "sku": "7503016743662",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsulas Espreso Macchiato Cortado Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613032396350_1.jpg",
+    "sku": "7613032396350",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Molido Orgánico Premium Blason 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338030250_1.jpg",
+    "sku": "97338030250",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion De Hierbabuena Pura Twinings 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771666_1.jpg",
+    "sku": "7502223771666",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Vainilla Nescafe 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475111003_1.jpg",
+    "sku": "7506475111003",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Vainilla Punta Del Cielo 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722068_1.jpg",
+    "sku": "7503004722068",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Polvo Vainilla Coffee Mate Nestle 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058645296_1.jpg",
+    "sku": "7501058645296",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Gourmet Blend Taster'S Choice Nescafe 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058649898_1.jpg",
+    "sku": "7501058649898",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Tueste Especial Marino 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501016747031_1.jpg",
+    "sku": "7501016747031",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Con Azucar Legal 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052411323_1.jpg",
+    "sku": "7501052411323",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Durazno Fuze Tea 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055373451_1.jpg",
+    "sku": "7501055373451",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Veracruz Punta Del Cielo 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722471_1.jpg",
+    "sku": "7503004722471",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Vanicanela Juan Valdez 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7707211632169_1.jpg",
+    "sku": "7707211632169",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Limón Mccormick 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304919_1.jpg",
+    "sku": "7501003304919",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Express Oaxaca Premium Punta Del Cielo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743853_1.jpg",
+    "sku": "7503016743853",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Grano Descafeinado Americano Garat 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419442_1.jpg",
+    "sku": "7501052419442",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema En Polvo Pumpkin Spic Coffee Mate 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475121156_1.jpg",
+    "sku": "7506475121156",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té Chai Blends Mccormick 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304988_1.jpg",
+    "sku": "7501003304988",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Golden Hills 35 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026588_1.jpg",
+    "sku": "7506409026588",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Hierbabuena Golden Hills 35 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026519_1.jpg",
+    "sku": "7506409026519",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Con Caramelo Dolca Nescafe 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058616548_1.jpg",
+    "sku": "7501058616548",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Polvo Avellana Coffee Mate Nestle 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058645302_1.jpg",
+    "sku": "7501058645302",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Tila Mccormick 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304827_1.jpg",
+    "sku": "7501003304827",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Oro 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052417493_1.jpg",
+    "sku": "7501052417493",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Caramel Mac Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613037789188_1.jpg",
+    "sku": "7613037789188",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzanilla Menta Doblett 19.2 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496187_1.jpg",
+    "sku": "7502254496187",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Manzanilla Con Cúrcuma Mccormick 24 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304162_1.jpg",
+    "sku": "7501003304162",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Express Chiapas Premium Punta Del Cielo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743860_1.jpg",
+    "sku": "7503016743860",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Oaxaca Punta Del Cielo 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722464_1.jpg",
+    "sku": "7503004722464",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Curcuma Y Jengibre Nature'S Heart Terrafertil 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252484445_1.jpg",
+    "sku": "7502252484445",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Suave Jacobs 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8714599412169_1.jpg",
+    "sku": "8714599412169",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Liofilizado Descafeinado Juan Valdez 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7707211631612_1.jpg",
+    "sku": "7707211631612",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Polvo Lautrec 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200462122_1.jpg",
+    "sku": "7501200462122",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Suave Jacobs 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8714599412138_1.jpg",
+    "sku": "8714599412138",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Jamaica La Pastora 35.25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141003056_1.jpg",
+    "sku": "86141003056",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Vainilla Splenda 237 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/722776005415_1.jpg",
+    "sku": "722776005415",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Latte Nescafe Pumpkin Spic 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475126731_1.jpg",
+    "sku": "7506475126731",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Y Molido Mexicano Regular 908 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052416601_1.jpg",
+    "sku": "7501052416601",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Intenso Jacobs 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8714599412046_1.jpg",
+    "sku": "8714599412046",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Folgers 272 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/25500065588_1.jpg",
+    "sku": "25500065588",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café De Olla Nescafe 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058618917_1.jpg",
+    "sku": "7501058618917",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Limón Fuze Tea 1.89 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055374403_1.jpg",
+    "sku": "7501055374403",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion De Fresa Y Mango Twinings 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771628_1.jpg",
+    "sku": "7502223771628",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Y Molido La Giralda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501415401022_1.jpg",
+    "sku": "7501415401022",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Balance Buenas Noches Mccormick 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003301802_1.jpg",
+    "sku": "7501003301802",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Frutos Rojos Fuze Tea 600 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055343690_1.jpg",
+    "sku": "7501055343690",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Caramelo Canela Piloncillo Dolca Nescafe 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058618931_1.jpg",
+    "sku": "7501058618931",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Avellana Splenda 237 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/722776005439_1.jpg",
+    "sku": "722776005439",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado En Grano Blason 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338000604_1.jpg",
+    "sku": "97338000604",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Tisana Frutos Del Bosque Golden Hills 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016787_1.jpg",
+    "sku": "7506409016787",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Chiapas Punta Del Cielo 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722488_1.jpg",
+    "sku": "7503004722488",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Veracruz Reserva Mexicana Nescafe 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058624154_1.jpg",
+    "sku": "7501058624154",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Durazno Fuze Tea 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055366798_1.jpg",
+    "sku": "7501055366798",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Y Molido La Parroquia 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004977543_1.jpg",
+    "sku": "7503004977543",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Punta Del Cielo Alta Extraccion 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003279259_1.jpg",
+    "sku": "7503003279259",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Limon Golden Hills 30 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026458_1.jpg",
+    "sku": "7506409026458",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Seleccion Twinings 34 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771581_1.jpg",
+    "sku": "7502223771581",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Con Azucar Legal 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052411118_1.jpg",
+    "sku": "7501052411118",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Latte Macchiato Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613037504941_1.jpg",
+    "sku": "7613037504941",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Americano Starbucks 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036941334_1.jpg",
+    "sku": "7613036941334",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Jengibre Limon Golden Hills 35 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026526_1.jpg",
+    "sku": "7506409026526",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Americano Internacional 908 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052418056_1.jpg",
+    "sku": "7501052418056",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Manzanilla Con Anis Golden Hills 30 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026540_1.jpg",
+    "sku": "7506409026540",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzanilla Jengibre Doblett 19.2 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496378_1.jpg",
+    "sku": "7502254496378",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Descafeinado Punta Del Cielo 300 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722099_1.jpg",
+    "sku": "7503004722099",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Avellana Juan Valdez 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7701362014904_1.jpg",
+    "sku": "7701362014904",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Regular Juan Valdez 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7707211631469_1.jpg",
+    "sku": "7707211631469",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Con Caramelo Dolca Nescafe 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058620019_1.jpg",
+    "sku": "7501058620019",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Taster'S Choice Nescafe 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642615_1.jpg",
+    "sku": "7501058642615",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Capuchino Descafeinado Golden Hills 120 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018354_1.jpg",
+    "sku": "7506409018354",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion De Frambuesa Y Granada Twinings 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771673_1.jpg",
+    "sku": "7502223771673",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Jamaica Mccormick 49 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003339560_1.jpg",
+    "sku": "7501003339560",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Espresso Gila 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060566_1.jpg",
+    "sku": "7503011060566",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Molido Coatepec Veracruz Blason 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338030168_1.jpg",
+    "sku": "97338030168",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Capuchino Vainilla Golden Hills 132 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018385_1.jpg",
+    "sku": "7506409018385",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Golden Hills 50 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026441_1.jpg",
+    "sku": "7506409026441",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Grano Vivendi 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852411122_1.jpg",
+    "sku": "633852411122",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Con Azucar Legal 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052411316_1.jpg",
+    "sku": "7501052411316",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzana Canela Golden Hills 35 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026533_1.jpg",
+    "sku": "7506409026533",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion De Rooibos Fresa Y Vainilla Twinings 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771635_1.jpg",
+    "sku": "7502223771635",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Spice Natures Heart 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252482335_1.jpg",
+    "sku": "7502252482335",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Super Green Detox Natures Heart 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252482250_1.jpg",
+    "sku": "7502252482250",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Oro 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052417400_1.jpg",
+    "sku": "7501052417400",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Espresso Intenso Garat 10 pza ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052484211_1.jpg",
+    "sku": "7501052484211",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble De Olla Legal 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052414478_1.jpg",
+    "sku": "7501052414478",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Matcha Vainilla Nature'S Heart Terrafertil 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252484421_1.jpg",
+    "sku": "7502252484421",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Con Frambuesa Doblett 19 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496262_1.jpg",
+    "sku": "7502254496262",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion De Limon Rosa Mosqueta Y Jamai Twinings 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771659_1.jpg",
+    "sku": "7502223771659",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Polvo Coffee Mate Nestle 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058619228_1.jpg",
+    "sku": "7501058619228",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Frutos Rojos Vitte 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501430020239_1.jpg",
+    "sku": "7501430020239",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Extra Cremoso Coffe Mate 365 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058655172_1.jpg",
+    "sku": "7501058655172",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Espresso Lungo Garat 10 pza ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052484204_1.jpg",
+    "sku": "7501052484204",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Capsula Latte Pumpkin Nescafé Starbucks 129 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8445291160835_1.jpg",
+    "sku": "8445291160835",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble 24 Kilates Oro 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052417516_1.jpg",
+    "sku": "7501052417516",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Amareto Taster Choice Nescafé 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475123150_1.jpg",
+    "sku": "7506475123150",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Manzanilla Golden Hills 120 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026489_1.jpg",
+    "sku": "7506409026489",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Tila La Pastora 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/86141003032_1.jpg",
+    "sku": "86141003032",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Oro 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052417202_1.jpg",
+    "sku": "7501052417202",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Matcha En Polvo Zoma Tea Collection 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264764900_1.jpg",
+    "sku": "7502264764900",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Legal 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052415628_1.jpg",
+    "sku": "7501052415628",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzanilla Curcuma Canela Doblett 19.2 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496385_1.jpg",
+    "sku": "7502254496385",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Relax Natures Heart 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252482267_1.jpg",
+    "sku": "7502252482267",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Lifiolizado Juan Valdez 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7707211637829_1.jpg",
+    "sku": "7707211637829",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Vanilla Bombay Chai Alessa 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254493070_1.jpg",
+    "sku": "7502254493070",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Americano Internacional 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052418490_1.jpg",
+    "sku": "7501052418490",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Gourmet La Finca 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/681034000060_1.jpg",
+    "sku": "681034000060",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado En Grano Golden Hills 350 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018682_1.jpg",
+    "sku": "7506409018682",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Liquido Splenda 237 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/722776005422_1.jpg",
+    "sku": "722776005422",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Chocolate Juan Valdez 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7707211631865_1.jpg",
+    "sku": "7707211631865",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Liofilizado Regular Juan Valdez 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7707211631476_1.jpg",
+    "sku": "7707211631476",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Capuchino Crema Irlandesa Golden Hills 132 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018347_1.jpg",
+    "sku": "7506409018347",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Internacional 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052418834_1.jpg",
+    "sku": "7501052418834",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzanilla Anis Doblett 19.2 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496194_1.jpg",
+    "sku": "7502254496194",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Refreshing Triple Mint Alessa 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254493025_1.jpg",
+    "sku": "7502254493025",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café De Olla Nescafe 260 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475103855_1.jpg",
+    "sku": "7506475103855",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café En Capsulas Descafeinando Gila 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060016_1.jpg",
+    "sku": "7503011060016",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Limon Fuze Tea 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055358861_1.jpg",
+    "sku": "7501055358861",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Veracruz Gila 320 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060481_1.jpg",
+    "sku": "7503011060481",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Con Vainilla Mumbai 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254497023_1.jpg",
+    "sku": "7502254497023",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Chococino Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613035697508_1.jpg",
+    "sku": "7613035697508",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Tradicional Los Portales 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023350675_1.jpg",
+    "sku": "7501023350675",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cápsula De Café Espresso Blason 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338000475_1.jpg",
+    "sku": "97338000475",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Tradicional Jacobs 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000590751_1.jpg",
+    "sku": "8711000590751",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café En Capsula Mexico Gila 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060214_1.jpg",
+    "sku": "7503011060214",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Toronjil Y Lavanda Ola Remedy 24 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254494022_1.jpg",
+    "sku": "7502254494022",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Caramel Macchiato Starbucks 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036942706_1.jpg",
+    "sku": "7613036942706",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Cosecha Oaxaca Punta Del Cielo 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743938_1.jpg",
+    "sku": "7503016743938",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Intenso Los Portales 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501038350219_1.jpg",
+    "sku": "7501038350219",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Canela Avellana Punta Del Cielo 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722174_1.jpg",
+    "sku": "7503004722174",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Vainilla Light Mumbai 156 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254497078_1.jpg",
+    "sku": "7502254497078",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Limon Fuze Tea 453 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055346691_1.jpg",
+    "sku": "7501055346691",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Con Mango Doblett 19 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496255_1.jpg",
+    "sku": "7502254496255",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Ristretto Garat 10 pza ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052404233_1.jpg",
+    "sku": "7501052404233",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Negro Café 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852513130_1.jpg",
+    "sku": "633852513130",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Puro Tostado Y Molido Tres Regiones Golden Hills 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018439_1.jpg",
+    "sku": "7506409018439",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Manzanilla Con Toronjil Y Menta Mccormick 24 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304209_1.jpg",
+    "sku": "7501003304209",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Cafiver 380 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852112111_1.jpg",
+    "sku": "633852112111",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Crema Irlandesa Americano Garat 250 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052419329_1.jpg",
+    "sku": "7501052419329",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Express La Finca 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/681034000091_1.jpg",
+    "sku": "681034000091",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Clasico Nescafe Black 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475102346_1.jpg",
+    "sku": "7506475102346",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Con Leche Punta Del Cielo 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722044_1.jpg",
+    "sku": "7503004722044",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Y Molido Colina Juan Valdez 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7707280880287_1.jpg",
+    "sku": "7707280880287",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Limon Golden Hills 60 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026465_1.jpg",
+    "sku": "7506409026465",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Y Molido Americano Nescafe 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058654793_1.jpg",
+    "sku": "7501058654793",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Americano Descafeinado Punta Del Cielo 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722365_1.jpg",
+    "sku": "7503004722365",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido La Parroquia 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004977192_1.jpg",
+    "sku": "7503004977192",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Puro Soluble Descafeinado Golden Hills 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016565_1.jpg",
+    "sku": "7506409016565",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Descafeinado Mexicano 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052416403_1.jpg",
+    "sku": "7501052416403",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Espresso Gila 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060986_1.jpg",
+    "sku": "7503011060986",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Gourmet Tueste Oscuro Gila 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060528_1.jpg",
+    "sku": "7503011060528",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Regular Ke Precio 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501010775825_1.jpg",
+    "sku": "7501010775825",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Manzanilla Palomitas Caramelo Alice In Wonderland Mccormick 24 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003113122_1.jpg",
+    "sku": "7501003113122",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Puro Soluble Regular Golden Hills 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016541_1.jpg",
+    "sku": "7506409016541",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Original Mumbai 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254497009_1.jpg",
+    "sku": "7502254497009",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Coconut Tropical Natures Heart 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252482229_1.jpg",
+    "sku": "7502252482229",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Espresso Largo Blason 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338000499_1.jpg",
+    "sku": "97338000499",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Oaxaca Gila 320 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060498_1.jpg",
+    "sku": "7503011060498",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado Y Molido Golden Hills 454 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018705_1.jpg",
+    "sku": "7506409018705",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Express Veracruz Premium Punta Del Cielo 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743877_1.jpg",
+    "sku": "7503016743877",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Gourmet Blend Taster'S Choice Nescafe 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058642622_1.jpg",
+    "sku": "7501058642622",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Colombia Starbucks 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036942546_1.jpg",
+    "sku": "7613036942546",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Jamaica Con Limon Doblett 19 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496224_1.jpg",
+    "sku": "7502254496224",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Americano En Capsulas Golden Hills 112 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409017388_1.jpg",
+    "sku": "7506409017388",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Benedik 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200461255_1.jpg",
+    "sku": "7501200461255",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble De Olla Legal 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052414461_1.jpg",
+    "sku": "7501052414461",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Peach Passion Natures Heart 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252482205_1.jpg",
+    "sku": "7502252482205",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Wild Forest Berries Alessa 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254493063_1.jpg",
+    "sku": "7502254493063",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble De Olla Mas 30 Gramos Nescafe 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475111119_1.jpg",
+    "sku": "7506475111119",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Balance Gordolobo Y Miel Mccormick 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003301826_1.jpg",
+    "sku": "7501003301826",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Cappuccino Starbucks 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036943390_1.jpg",
+    "sku": "7613036943390",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Capsula Espresso Gila Lungo 54 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060023_1.jpg",
+    "sku": "7503011060023",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Region Costa Tradicion Oaxaqueña 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503047138154_1.jpg",
+    "sku": "7503047138154",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Tim Hortons Intenso 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/63209146429_1.jpg",
+    "sku": "63209146429",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Liofilizado Crema Irlandesa Punta Del Cielo 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722310_1.jpg",
+    "sku": "7503004722310",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Negro English Breakfast Golden Hills 50 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026502_1.jpg",
+    "sku": "7506409026502",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Tisana Sabor Maracuya Y Mango Golden Hills 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016824_1.jpg",
+    "sku": "7506409016824",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Cappuccino Punta Del Cielo 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743709_1.jpg",
+    "sku": "7503016743709",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Chiapas Gila 320 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060474_1.jpg",
+    "sku": "7503011060474",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Oro 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052417448_1.jpg",
+    "sku": "7501052417448",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado Y Molido Volcán Juan Valdez 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7707280880256_1.jpg",
+    "sku": "7707280880256",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Puro Tostado Y Molido Veracruz Golden Hills 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018453_1.jpg",
+    "sku": "7506409018453",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Hierbabuena Menta Hoja Remedy 24 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254494046_1.jpg",
+    "sku": "7502254494046",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Chiapas Reserva Mexicana Nescafe 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058624161_1.jpg",
+    "sku": "7501058624161",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Natrosolve Remedio Herbolario Therbal 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501090542416_1.jpg",
+    "sku": "7501090542416",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Original Light Mumbai 156 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254497030_1.jpg",
+    "sku": "7502254497030",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzanilla Curcuma Y Diente De Leon Nature'S Heart Terrafertil 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252484452_1.jpg",
+    "sku": "7502252484452",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Especialidad Costalero 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032442105_1.jpg",
+    "sku": "7503032442105",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Tueste Oscuro Gila 780 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060559_1.jpg",
+    "sku": "7503011060559",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Mezclado Golden Hills 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409020340_1.jpg",
+    "sku": "7506409020340",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Polvo Lite Lautrec 460 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200462184_1.jpg",
+    "sku": "7501200462184",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Cosecha Chiapas Punta Del Cielo 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743952_1.jpg",
+    "sku": "7503016743952",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Espresso Punta Del Cielo 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743808_1.jpg",
+    "sku": "7503016743808",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Vainilla Nescafe 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475120272_1.jpg",
+    "sku": "7506475120272",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Tradicional Los Portales 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023350620_1.jpg",
+    "sku": "7501023350620",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzana Anis Y Arandanos Doblett 19 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254496217_1.jpg",
+    "sku": "7502254496217",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Tisana Guayaba Y Canela Golden Hills 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016794_1.jpg",
+    "sku": "7506409016794",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Espresso En Capsulas Golden Hills 112 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409017371_1.jpg",
+    "sku": "7506409017371",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Negro Café 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852513154_1.jpg",
+    "sku": "633852513154",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Con Caramelo Dolca Nescafe 46 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058620002_1.jpg",
+    "sku": "7501058620002",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Grano Europeo La Finca 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219322803_1.jpg",
+    "sku": "7502219322803",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Negro Café 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852523146_1.jpg",
+    "sku": "633852523146",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Tueste Especial Marino 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501016745273_1.jpg",
+    "sku": "7501016745273",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Oro 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052417424_1.jpg",
+    "sku": "7501052417424",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café En Capsula Master Blend Gila 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060238_1.jpg",
+    "sku": "7503011060238",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Mokachino Golden Hills 132 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018361_1.jpg",
+    "sku": "7506409018361",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capuchino En Capsulas Golden Hills 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409017357_1.jpg",
+    "sku": "7506409017357",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Nube De Aroma Gila 900 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060900_1.jpg",
+    "sku": "7503011060900",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Avellana Marino 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501016737124_1.jpg",
+    "sku": "7501016737124",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Tim Hortons 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/63209117931_1.jpg",
+    "sku": "63209117931",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado Y Molido Descafeinado Golden Hills 454 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018699_1.jpg",
+    "sku": "7506409018699",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Listo Para Beber Negro Durazno Fuze Tea 453 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055344901_1.jpg",
+    "sku": "7501055344901",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Americano Punta Del Cielo 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743815_1.jpg",
+    "sku": "7503016743815",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Con Azucar Y Canela Legal 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052411132_1.jpg",
+    "sku": "7501052411132",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Mezcla Costa Costalero 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462654092_1.jpg",
+    "sku": "7500462654092",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsulas Marrakesh Style Dolce Gusto Nescafe 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613038901190_1.jpg",
+    "sku": "7613038901190",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Tim Hortons Vainilla 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/63209093709_1.jpg",
+    "sku": "63209093709",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Kirkland Signature 1.36 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619103034_1.jpg",
+    "sku": "96619103034",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado Y Molido Cumbre Juan Valdez 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7707280880218_1.jpg",
+    "sku": "7707280880218",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té Frambuesa Coco Vainilla Alice In Wonderland Mccormick 24 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003113092_1.jpg",
+    "sku": "7501003113092",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Bebida Sabor Durazno Y Te Negro Bonafont 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/758104008575_1.jpg",
+    "sku": "758104008575",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Descafeinado Internacional 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052418865_1.jpg",
+    "sku": "7501052418865",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Negro Café 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852513147_1.jpg",
+    "sku": "633852513147",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Moka Benedik 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200461460_1.jpg",
+    "sku": "7501200461460",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Negro Café 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852523139_1.jpg",
+    "sku": "633852523139",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Con Leche En Capsulas Golden Hills 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409017340_1.jpg",
+    "sku": "7506409017340",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Puro Soluble Colombiano Golden Hills 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409020388_1.jpg",
+    "sku": "7506409020388",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Jacobs 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8714599411988_1.jpg",
+    "sku": "8714599411988",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Capsula Latte Macchiato Starbucks 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036941396_1.jpg",
+    "sku": "7613036941396",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café En Cápsula Lungo Lor 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7896089088335_1.jpg",
+    "sku": "7896089088335",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Descafeinado Negro Café 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852523153_1.jpg",
+    "sku": "633852523153",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café De Olla Finca De Adobe Bolsa 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027321040_1.jpg",
+    "sku": "7503027321040",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Polvo Lautrec 460 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200462153_1.jpg",
+    "sku": "7501200462153",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Cardon Remedio Herbolario Therbal 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501090542379_1.jpg",
+    "sku": "7501090542379",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Rojo Golden Hills 30 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409026571_1.jpg",
+    "sku": "7506409026571",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Descafeinado Internacional 908 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052418117_1.jpg",
+    "sku": "7501052418117",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Organico La Finca 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503025346021_1.jpg",
+    "sku": "7503025346021",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Marino 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501016737100_1.jpg",
+    "sku": "7501016737100",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Con Azucar Legal 175 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052414430_1.jpg",
+    "sku": "7501052414430",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Menta Mumbai 156 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254497061_1.jpg",
+    "sku": "7502254497061",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Cúrcuma Mandarina Man Alessa 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254492134_1.jpg",
+    "sku": "7502254492134",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Cosecha Veracruz Punta Del Cielo 16 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503016743945_1.jpg",
+    "sku": "7503016743945",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado Y Molido Espresso Roast Taster Choice 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475104258_1.jpg",
+    "sku": "7506475104258",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Manzanilla Equinacea Y Naranja Remedy 24 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254494084_1.jpg",
+    "sku": "7502254494084",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Grano Descafeinado Vivendi 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852421121_1.jpg",
+    "sku": "633852421121",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Lungo En Capsulas Golden Hills 112 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409017364_1.jpg",
+    "sku": "7506409017364",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Puro Liofilizado Golden Hills 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016589_1.jpg",
+    "sku": "7506409016589",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Puro Soluble Descafeinado Golden Hills 100 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016558_1.jpg",
+    "sku": "7506409016558",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Puro Soluble Regular Golden Hills 100 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016534_1.jpg",
+    "sku": "7506409016534",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Mezclado Golden Hills 100 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409020364_1.jpg",
+    "sku": "7506409020364",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Liofilizado Chocolate Punta Del Cielo 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003279051_1.jpg",
+    "sku": "7503003279051",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Cúrcuma Jengibre Chai Alessa 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254492042_1.jpg",
+    "sku": "7502254492042",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Matcha Latte En Polvo Vechele 162 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463334801_1.jpg",
+    "sku": "7500463334801",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Barritas De Amaranto Con Almendras Quali 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503003488781_1.jpg",
+    "sku": "7503003488781",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Seleccion Profesional Punta Del Cielo 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722457_1.jpg",
+    "sku": "7503004722457",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Tim Hortons Ligero 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/63209117948_1.jpg",
+    "sku": "63209117948",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Vainilla Marino 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501016737117_1.jpg",
+    "sku": "7501016737117",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Y Molido Mezcla De La Casa Blason 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338030106_1.jpg",
+    "sku": "97338030106",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café En Cápsula Onyx Lor 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000362631_1.jpg",
+    "sku": "8711000362631",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Natural Gran Aroma 10 Nsp Alu 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684959976_1.jpg",
+    "sku": "8410684959976",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Con Cajeta Mumbai 156 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254497054_1.jpg",
+    "sku": "7502254497054",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Jengibre Con Limon Pompadour 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900401184_1.jpg",
+    "sku": "8412900401184",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Bebida Latte En Polvo Sabor Taro Teisti 168 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026572344_1.jpg",
+    "sku": "7503026572344",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Capsula Latte Vainilla Starbucks 132 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8445290754202_1.jpg",
+    "sku": "8445290754202",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble En Polvo Latte Avellana Nescafe 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475117999_1.jpg",
+    "sku": "7506475117999",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Menta Y Poleo 25 Bolsitas Pompadour Caja 34 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4009300501138_1.jpg",
+    "sku": "4009300501138",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Natures Heart Jenbigre Limon 28 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252486845_1.jpg",
+    "sku": "7502252486845",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Pronuit Remedio Herbolario Therbal 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501090542812_1.jpg",
+    "sku": "7501090542812",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Espresso Robusto Blason 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338000482_1.jpg",
+    "sku": "97338000482",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Crema Irlandesa Punta Del Cielo 300 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503004722242_1.jpg",
+    "sku": "7503004722242",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Descafeinado Tueste Medio Gila 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060542_1.jpg",
+    "sku": "7503011060542",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Gourmet Tueste Medio Gila 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060511_1.jpg",
+    "sku": "7503011060511",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Y Tostado Con Azucar La Giralda 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501415401404_1.jpg",
+    "sku": "7501415401404",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Descafeinado Benedik 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200461347_1.jpg",
+    "sku": "7501200461347",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Vainilla Benedik 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200461569_1.jpg",
+    "sku": "7501200461569",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Natures Heart Manzanilla Vainilla Miel 28 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252486623_1.jpg",
+    "sku": "7502252486623",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Jegibre Con Limon Remedy 24 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254494060_1.jpg",
+    "sku": "7502254494060",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Puebla Tresso 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463591976_1.jpg",
+    "sku": "7500463591976",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café En Cápsula Colombia Lor 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000362679_1.jpg",
+    "sku": "8711000362679",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Mezclado Golden Hills 200 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409020357_1.jpg",
+    "sku": "7506409020357",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Descafeinado 10 Nsp Alu 1 52 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684959983_1.jpg",
+    "sku": "8410684959983",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Azoth Remedio Herbolario Therbal 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501090542386_1.jpg",
+    "sku": "7501090542386",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Glow Superblends Twinings 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223771741_1.jpg",
+    "sku": "7502223771741",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Jengibre Pepino Limón Alessa 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254492103_1.jpg",
+    "sku": "7502254492103",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Latte Caramelo Nescafe 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475117975_1.jpg",
+    "sku": "7506475117975",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Mezclado Ke Precio 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501010775849_1.jpg",
+    "sku": "7501010775849",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Regular Ke Precio 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501010775801_1.jpg",
+    "sku": "7501010775801",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Bebida En Polvo Chai Vainilla Teisti 168 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026572153_1.jpg",
+    "sku": "7503026572153",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Gran Sabor Intenso 10 Nsp Alu 1 52 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684959969_1.jpg",
+    "sku": "8410684959969",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Manzanilla Con Anis Pompadour 25 Bolsitas Pompadour Caja 34 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4009300502302_1.jpg",
+    "sku": "4009300502302",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te De Flores Saroso 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501291096022_1.jpg",
+    "sku": "7501291096022",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Green Energy Nature'S Heart Terrafertil 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252484438_1.jpg",
+    "sku": "7502252484438",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Capsulas Lungo Profundo Lor 52 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000362617_1.jpg",
+    "sku": "8711000362617",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Soluble Tradicional Jacobs 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000590720_1.jpg",
+    "sku": "8711000590720",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Tisana Manzana Y Canela Golden Hills 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016817_1.jpg",
+    "sku": "7506409016817",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Tisana Piña Y Kiwi Golden Hills 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016831_1.jpg",
+    "sku": "7506409016831",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Puro Soluble Colombiano Golden Hills 100 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409020371_1.jpg",
+    "sku": "7506409020371",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Tim Hortons Medio 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/63209148447_1.jpg",
+    "sku": "63209148447",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Regular Ke Precio 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501010775818_1.jpg",
+    "sku": "7501010775818",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Liquido Original Carnation 469 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475115780_1.jpg",
+    "sku": "7506475115780",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Balance Sabor Pitahaya Mccormick 22 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003302212_1.jpg",
+    "sku": "7501003302212",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado Y Molido Mexico Gila 780 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060757_1.jpg",
+    "sku": "7503011060757",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Verde Mumbai 156 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254497047_1.jpg",
+    "sku": "7502254497047",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Capsula Ristretto Lor 52 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000362747_1.jpg",
+    "sku": "8711000362747",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Puro Liofilizado Golden Hills 100 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016572_1.jpg",
+    "sku": "7506409016572",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Chocolate Nescafé Soluble 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475120265_1.jpg",
+    "sku": "7506475120265",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Molido Americano Tresso Chiapas 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503028538140_1.jpg",
+    "sku": "7503028538140",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Curcuma Con Canela Y Vainilla Pompadour 2 Pompadour Caja 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900710354_1.jpg",
+    "sku": "8412900710354",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verdeyerba Mate Y Te Negro Fuego Remedy 24 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254494053_1.jpg",
+    "sku": "7502254494053",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Capsula Dolce Gusto Nescafe 24 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475107105_1.jpg",
+    "sku": "7506475107105",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Tresso 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462273521_1.jpg",
+    "sku": "7500462273521",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Descafeinado Cafiver 380 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852122110_1.jpg",
+    "sku": "633852122110",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Descafeinado La Finca 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/681034000190_1.jpg",
+    "sku": "681034000190",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Jacobs 92.8 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000454114_1.jpg",
+    "sku": "8711000454114",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado Y Molido Veracruz Tresso 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503035891054_1.jpg",
+    "sku": "7503035891054",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Manzanilla Y Menta Pompadour 25 Bolsitas Pompadour Caja 34 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900100100_1.jpg",
+    "sku": "8412900100100",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Bebida Latte En Polvo Sabor Curcuma Teisti 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026572214_1.jpg",
+    "sku": "7503026572214",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Con Azucar Los Portales 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023350255_1.jpg",
+    "sku": "7501023350255",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Bebida Sabor Limon Y Te Negro Bonafont 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/758104008568_1.jpg",
+    "sku": "758104008568",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe De Olla Puro Gusto 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502261230040_1.jpg",
+    "sku": "7502261230040",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe House Blend Grano Kali Coffee 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032454160_1.jpg",
+    "sku": "7503032454160",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Tim Hortons 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/63209117917_1.jpg",
+    "sku": "63209117917",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccinno Tim Hortons Vainilla 224 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/63209150303_1.jpg",
+    "sku": "63209150303",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Mezclado Ke Precio 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501010775832_1.jpg",
+    "sku": "7501010775832",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Pluma Grano Finca De Adobe Bolsa 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027321002_1.jpg",
+    "sku": "7503027321002",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion De Cacao Pompadour 18 Bolsitas 4 Pompadour Caja 41 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900252113_1.jpg",
+    "sku": "8412900252113",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Rojo Sam 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501029514255_1.jpg",
+    "sku": "7501029514255",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Tisana Sabor Jengibre Y Manzana Golden Hills 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016800_1.jpg",
+    "sku": "7506409016800",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Moka Tim Hortons 224 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/63209168827_1.jpg",
+    "sku": "63209168827",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Tradicional Jacobs 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000590690_1.jpg",
+    "sku": "8711000590690",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado Y Molido Leyenda 908 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060184_1.jpg",
+    "sku": "7503011060184",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Extra Intenso 10 Nsp Alu 1 52 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684959723_1.jpg",
+    "sku": "8410684959723",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion Tarta Manzana Pompadour 18 Bolsi Pompadour Caja 41 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900252106_1.jpg",
+    "sku": "8412900252106",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Latte En Polvo Vechele 162 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463334818_1.jpg",
+    "sku": "7500463334818",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Descafeinado Vivendi 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852422128_1.jpg",
+    "sku": "633852422128",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Con Frutos Del Bosque Remedy 24 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254494077_1.jpg",
+    "sku": "7502254494077",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Con Garcinia Cambogia Flor Remedy 24 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502254494039_1.jpg",
+    "sku": "7502254494039",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Tisana En Polvo Golden Milk Zoma Tea Collection 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264763958_1.jpg",
+    "sku": "7502264763958",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Bayas Del Bosque Pompadour 15 Piramides 3 Pompadour Caja 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900709402_1.jpg",
+    "sku": "8412900709402",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Bebida En Polvo Sabor Matcha Coco Teisti 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026572948_1.jpg",
+    "sku": "7503026572948",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Gourmet Vivendi 340 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633852412129_1.jpg",
+    "sku": "633852412129",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Macadamia Taster'S Choice Nescafe 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475106689_1.jpg",
+    "sku": "7506475106689",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion En Frio Frutos Rojos Mccormick 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003308016_1.jpg",
+    "sku": "7501003308016",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion Respira Bien Pompadour 20 Bolsit Pompadour Caja 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900400279_1.jpg",
+    "sku": "8412900400279",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Oferta Armada Cafe Mexico Mas Taza Gila 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020275074_1.jpg",
+    "sku": "7503020275074",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Sustituto De Crema Lautrec 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200462092_1.jpg",
+    "sku": "7501200462092",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Natures Heart Doble Limon 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502252486616_1.jpg",
+    "sku": "7502252486616",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Estres Saroso 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501291096039_1.jpg",
+    "sku": "7501291096039",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Liquidherb Remedio Herbolario Therbal 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501090542768_1.jpg",
+    "sku": "7501090542768",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Bebida En Polvo Sabor Chai Manzana Canela Teisti 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026572962_1.jpg",
+    "sku": "7503026572962",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Bebida Latte En Polvo Sabor Calabaza Teisti 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026572320_1.jpg",
+    "sku": "7503026572320",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Chiapas Molido Medio Kali Coffee 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032454177_1.jpg",
+    "sku": "7503032454177",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Mezclado Con Piloncillo Tresso 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463591952_1.jpg",
+    "sku": "7500463591952",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Mas Taza Nescafe 7 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058631862_1.jpg",
+    "sku": "7501058631862",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion Delgaxan Fibra Plus Pompadour 20 Pompadour Caja 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900710293_1.jpg",
+    "sku": "8412900710293",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion En Frio Durazno Jengibre Mccormick 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003308054_1.jpg",
+    "sku": "7501003308054",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion Tarta Queso Y Fresas Pompadour 1 Pompadour Caja 41 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900706814_1.jpg",
+    "sku": "8412900706814",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Tisana Sabor Avellana Golden Hills 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016770_1.jpg",
+    "sku": "7506409016770",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Dark Roast Molido Medio Kali Coffee 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032454214_1.jpg",
+    "sku": "7503032454214",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Descafeinado Dg Caps Compatibles 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684109197_1.jpg",
+    "sku": "8410684109197",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion En Frio Limon Jengibre Mccormick 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003308047_1.jpg",
+    "sku": "7501003308047",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Jengibre Y Pitaya Therbal Botanical Wisdom 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501090544557_1.jpg",
+    "sku": "7501090544557",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Antioxidante Saroso 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/824168001200_1.jpg",
+    "sku": "824168001200",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Tostado Y Molido Leyenda 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011060160_1.jpg",
+    "sku": "7503011060160",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cortado Dg Caps Compatibles 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684109203_1.jpg",
+    "sku": "8410684109203",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Extra Intenso Grano 500 Doypack 1 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684001651_1.jpg",
+    "sku": "8410684001651",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Extra Intenso Mezcla Dg Caps Compatibles 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684994090_1.jpg",
+    "sku": "8410684994090",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusioinfusion Digestive Plus Pompinfusi Pompadour Caja 44 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900400354_1.jpg",
+    "sku": "8412900400354",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Intenso Dg Caps Compatibles 1 7 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684109173_1.jpg",
+    "sku": "8410684109173",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Jengibre Con Mango Pompadour 20 Bolsitas Pompadour Caja 36 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900706531_1.jpg",
+    "sku": "8412900706531",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Oferta Armada Cafe Tostado Y Molido Blason Espresso Robusto 900 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97338000802_1.jpg",
+    "sku": "97338000802",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Soluble Natural 200 1 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684800209_1.jpg",
+    "sku": "8410684800209",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Tea Soft Therbal 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501090542898_1.jpg",
+    "sku": "7501090542898",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Capsula India Lor 10 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000431108_1.jpg",
+    "sku": "8711000431108",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Con Leche Dg Caps Compatibles 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684109210_1.jpg",
+    "sku": "8410684109210",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion Duerme Bien Plus Pompadour 20 Bo Pompadour Caja 44 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900400347_1.jpg",
+    "sku": "8412900400347",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Jengibre Con Mango Pompadour 20 Bolsitas Pompadour Caja 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900708092_1.jpg",
+    "sku": "8412900708092",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Polvo Para Preparar Te Matcha Zoma Tea Collection 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264763934_1.jpg",
+    "sku": "7502264763934",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Polvo Para Preparar Te Thai Latte Zoma Tea Collection 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264763965_1.jpg",
+    "sku": "7502264763965",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Bitaco Dragon Fruit 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7702746189515_1.jpg",
+    "sku": "7702746189515",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té De Manzanilla 20% Mccormick 36 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003302304_1.jpg",
+    "sku": "7501003302304",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Varanasi Intenso Grano 500 Doypack 1 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684000906_1.jpg",
+    "sku": "8410684000906",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Finca El Ensueño Tresso 390 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462273514_1.jpg",
+    "sku": "7500462273514",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Molido Natural Bonka Bonka 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410100024202_1.jpg",
+    "sku": "8410100024202",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Café Pluma Molido Finca De Adobe Bolsa 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027321019_1.jpg",
+    "sku": "7503027321019",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion Tranquila-Mente Pompadour 20 Bol Pompadour Caja 44 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900401399_1.jpg",
+    "sku": "8412900401399",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Largo Dg Caps Compatibles 1 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684109180_1.jpg",
+    "sku": "8410684109180",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Manzanilla Pompadour 25 Bolsitas 275 G Pompadour Caja 34 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4009300501152_1.jpg",
+    "sku": "4009300501152",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Polvo Para Preparar Bebida Smores Latte Zoma 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264765099_1.jpg",
+    "sku": "7502264765099",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Polvo Para Preparar Bebida Chocolate Cha Teisti 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503040928486_1.jpg",
+    "sku": "7503040928486",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Polvo Para Preparar Bebida Platano Chia Vechele 162 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463334832_1.jpg",
+    "sku": "7500463334832",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Rooibos Chai Bazar Pompadour 15 Piramides Pompadour Caja 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900709693_1.jpg",
+    "sku": "8412900709693",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Vainilla Oregon Chai 946 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/707082150325_1.jpg",
+    "sku": "707082150325",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Mango Tropical Pompadour Pompadour 15 Pompadour Caja 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900709433_1.jpg",
+    "sku": "8412900709433",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Verde Pompadour Pompadour 15 Piramides Pompadour Caja 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900709440_1.jpg",
+    "sku": "8412900709440",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Baque Descaf Mezc Mol 250 1 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684954452_1.jpg",
+    "sku": "8410684954452",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Baque Extra Intenso Mol 250 1 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684002108_1.jpg",
+    "sku": "8410684002108",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Capsula Caramelo Lor 10 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000488232_1.jpg",
+    "sku": "8711000488232",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe En Capsula Vainilla Lor 10 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8711000488218_1.jpg",
+    "sku": "8711000488218",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Soluble Cappuccino Dubai Chocolate Jacobs 156 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8714599203620_1.jpg",
+    "sku": "8714599203620",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Y Molido Mezcla 7030 4 3 Bolsa 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410100024356_1.jpg",
+    "sku": "8410100024356",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Dark Chocolate Cherry Bomb Latte Zoma Tea Collection 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264765037_1.jpg",
+    "sku": "7502264765037",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "La Colec 100 Arabicas Mol 250 Doypack 1 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684954100_1.jpg",
+    "sku": "8410684954100",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "La Colec Colombia Mol 250 Doypack 1 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684954117_1.jpg",
+    "sku": "8410684954117",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Natural Grano 500 Doypack 1 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684901517_1.jpg",
+    "sku": "8410684901517",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Polvo Para Preparar Bebidas Red Velvet Zoma 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502264765082_1.jpg",
+    "sku": "7502264765082",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Bitaco Berry Blush 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7702746099289_1.jpg",
+    "sku": "7702746099289",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Chai Sin Azucar Oregon Chai 946 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/707082120328_1.jpg",
+    "sku": "707082120328",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Baque Descaf Mol 250 1 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684955251_1.jpg",
+    "sku": "8410684955251",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Baque Gr Sabor Mol 250 1 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684952250_1.jpg",
+    "sku": "8410684952250",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Baque Natural Mol 250 1 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684951253_1.jpg",
+    "sku": "8410684951253",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Molido Extra Fuert 4 3 Bolsa 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036322751_1.jpg",
+    "sku": "7613036322751",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Cafe Tostado Y Molido Descafeinado 4 3 Bolsa 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410100024301_1.jpg",
+    "sku": "8410100024301",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Infusion Detox Pompadour 20 Bolsitas 40 G Pompadour Caja 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412900401177_1.jpg",
+    "sku": "8412900401177",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "La Colec Expresso Mol 250 Doypack 1 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684954124_1.jpg",
+    "sku": "8410684954124",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Soluble Descaf 200 1 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410684810208_1.jpg",
+    "sku": "8410684810208",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Bitaco Chai Vainilla 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7702746019294_1.jpg",
+    "sku": "7702746019294",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Bitaco Jengibre Curcuma Piña 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7702746039261_1.jpg",
+    "sku": "7702746039261",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Bitaco Manzanilla Menta 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7702746039278_1.jpg",
+    "sku": "7702746039278",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Bitaco Golden Berries 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7702746189744_1.jpg",
+    "sku": "7702746189744",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Bebe Saroso 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501291096015_1.jpg",
+    "sku": "7501291096015",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Te Hanabis Remedio Herbolario Therbal 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501090544588_1.jpg",
+    "sku": "7501090544588",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  },
+  {
+    "titulo": "Té Listo Para Beber Negro Frambuesa Lifti 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032031118_1.jpg",
+    "sku": "7503032031118",
+    "categorias": "Despensa",
+    "subcategoria": "Té, Cafés y sustitutos de crema"
+  }
+]

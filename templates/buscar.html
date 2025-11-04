@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Buscar productos</h2>
+<form class="mb-3" method="get" action="{{ url_for('buscar') }}">
+  <div class="input-group">
+    <input id="global-search" class="form-control" type="search" name="q" value="{{ q or '' }}" placeholder="SKU o nombre" list="search-suggestions" autocomplete="off">
+    <button class="btn btn-primary" type="submit">Buscar</button>
+  </div>
+  <datalist id="search-suggestions"></datalist>
+</form>
+
+{% if q %}
+<p class="text-muted">Resultados para <b>{{ q }}</b>: {{ meta.total }}</p>
+{% endif %}
+
+<div class="row">
+  {% for p in resultados %}
+  <div class="col-md-3 mb-4">
+    <div class="card h-100 shadow-sm">
+      {% if p.image_url %}<img src="{{ p.image_url }}" class="card-img-top" alt="img">{% endif %}
+      <div class="card-body">
+        <h6 class="text-muted">{{ p.sku }}</h6>
+        <h5 class="card-title">{{ p.nombre }}</h5>
+        <p class="card-text">{{ p.categoria }}{% if p.subcategoria %} / {{ p.subcategoria }}{% endif %}</p>
+        <a class="btn btn-sm btn-outline-primary" href="{{ url_for('inventario_por_subcategoria', categoria=p.categoria or 'Sin categoría', subcategoria=p.subcategoria or 'Sin subcategoría') }}">
+          Ver en su subcategoría
+        </a>
+        <a class="btn btn-sm btn-primary ms-2" href="{{ url_for('producto_detalle', sku=p.sku) }}">Ver detalle</a>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<script>
+(async function() {
+  const input = document.getElementById('global-search');
+  const list = document.getElementById('search-suggestions');
+  if (!input || !list) return;
+  let controller = null;
+  input.addEventListener('input', async () => {
+    const q = input.value.trim();
+    if (controller) controller.abort();
+    controller = new AbortController();
+    list.innerHTML = '';
+    if (!q || q.length < 2) return;
+    try {
+      const res = await fetch(`/api/autocomplete?q=${encodeURIComponent(q)}`, { signal: controller.signal });
+      if (!res.ok) return;
+      const items = await res.json();
+      list.innerHTML = items.map(it => `<option value="${(it.sku || '') + ' ' + (it.titulo || '')}">`).join('');
+    } catch (e) {}
+  });
+})();
+</script>
+{% endblock %}

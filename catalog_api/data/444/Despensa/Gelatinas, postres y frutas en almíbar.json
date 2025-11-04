@@ -1,0 +1,842 @@
+[
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Jell-O Sabor Fresa 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300471811_1.jpg",
+    "sku": "7622300471811",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Jell-O Sabor Mandarina 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300471828_1.jpg",
+    "sku": "7622300471828",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Grenetina En Polvo Knox Sin Sabor 28 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200481109_1.jpg",
+    "sku": "7501200481109",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Jell-O Sabor Piña 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300471842_1.jpg",
+    "sku": "7622300471842",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Fresa 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002513_1.jpg",
+    "sku": "735257002513",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Fresa Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003039_1.jpg",
+    "sku": "735257003039",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Mandarina 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002483_1.jpg",
+    "sku": "735257002483",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Jell-O Sabor Limon 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300471859_1.jpg",
+    "sku": "7622300471859",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Fresa Cereza Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003268_1.jpg",
+    "sku": "735257003268",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Limon 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002490_1.jpg",
+    "sku": "735257002490",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Durazno Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003022_1.jpg",
+    "sku": "735257003022",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Mango 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482380_1.jpg",
+    "sku": "7501200482380",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Frambuesa 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002520_1.jpg",
+    "sku": "735257002520",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Naranja 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482342_1.jpg",
+    "sku": "7501200482342",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Piña 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002469_1.jpg",
+    "sku": "735257002469",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Naranja Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003091_1.jpg",
+    "sku": "735257003091",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Limon 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482335_1.jpg",
+    "sku": "7501200482335",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Jerez 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002506_1.jpg",
+    "sku": "735257002506",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Limon Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003077_1.jpg",
+    "sku": "735257003077",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Uva 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002452_1.jpg",
+    "sku": "735257002452",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Pure De Manzana La Costeña 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005147_1.jpg",
+    "sku": "7501017005147",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Jell-O Sabor Fresa 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210696816_1.jpg",
+    "sku": "7622210696816",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Duraznos En Almibar Clemente Jacques Trocitos 440 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052477121_1.jpg",
+    "sku": "7501052477121",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Cereza 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482304_1.jpg",
+    "sku": "7501200482304",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Jerez Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003060_1.jpg",
+    "sku": "735257003060",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Mandarina Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003183_1.jpg",
+    "sku": "735257003183",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Frambuesa 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482311_1.jpg",
+    "sku": "7501200482311",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Duraznos En Almibar La Costeña En Mitades 820 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003167_1.jpg",
+    "sku": "7501017003167",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Uva Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003114_1.jpg",
+    "sku": "735257003114",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Piñas En Almibar Golden Hills En Trozos 800 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409015544_1.jpg",
+    "sku": "7506409015544",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Uva 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482366_1.jpg",
+    "sku": "7501200482366",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Pure De Manzana La Costeña 465 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017004805_1.jpg",
+    "sku": "7501017004805",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Grenetina En Polvo Duche Sin Sabor 28 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/762065013004_1.jpg",
+    "sku": "762065013004",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Piñas En Almibar Golden Hills En Rebanadas 800 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409015537_1.jpg",
+    "sku": "7506409015537",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Leche En Polvo D-Gari Sabor Fresa Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003138_1.jpg",
+    "sku": "735257003138",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Fresa 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482328_1.jpg",
+    "sku": "7501200482328",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Duraznos Mitades En Almibar Golden Hills 820 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409015551_1.jpg",
+    "sku": "7506409015551",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Mango Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003244_1.jpg",
+    "sku": "735257003244",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Manzana 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002568_1.jpg",
+    "sku": "735257002568",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Frutos Rojos 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002551_1.jpg",
+    "sku": "735257002551",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Piña Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003107_1.jpg",
+    "sku": "735257003107",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Jell-O Sabor Durazno 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210697431_1.jpg",
+    "sku": "7622210697431",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Leche En Polvo D-Gari Sabor Pistache 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002681_1.jpg",
+    "sku": "735257002681",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Leche En Polvo D-Gari Sabor Fresa 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002643_1.jpg",
+    "sku": "735257002643",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Jell-O Sabor Uva 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210697325_1.jpg",
+    "sku": "7622210697325",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Piña 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482359_1.jpg",
+    "sku": "7501200482359",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Jell-O Sabor Cereza 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210699176_1.jpg",
+    "sku": "7622210699176",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Mango 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002582_1.jpg",
+    "sku": "735257002582",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Leche En Polvo D-Gari Sabor Vainilla 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002636_1.jpg",
+    "sku": "735257002636",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Ate De Membrillo La Costeña 700 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76397801025_1.jpg",
+    "sku": "76397801025",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Cereza 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002445_1.jpg",
+    "sku": "735257002445",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Leche En Polvo D-Gari Sabor Rompope 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002629_1.jpg",
+    "sku": "735257002629",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Grenetina En Polvo D-Gari Sin Sabor 28 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257013007_1.jpg",
+    "sku": "735257013007",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Durazno 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002537_1.jpg",
+    "sku": "735257002537",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Duraznos En Almibar Clemente Jacques En Mitades 820 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052477107_1.jpg",
+    "sku": "7501052477107",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Grosella 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002544_1.jpg",
+    "sku": "735257002544",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Duraznos En Almibar La Costeña Rebanados 820 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003389_1.jpg",
+    "sku": "7501017003389",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Naranja 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002476_1.jpg",
+    "sku": "735257002476",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Toronja 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482274_1.jpg",
+    "sku": "7501200482274",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Flan D-Gari Sabor Vainilla Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257031834_1.jpg",
+    "sku": "735257031834",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Duraznos En Almibar La Costena En Cubos 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017043705_1.jpg",
+    "sku": "7501017043705",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Pronto Sabor Limon 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482137_1.jpg",
+    "sku": "7501200482137",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Leche En Polvo D-Gari Sabor Coco 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002674_1.jpg",
+    "sku": "735257002674",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Ate De Guayaba La Costeña 700 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76397801018_1.jpg",
+    "sku": "76397801018",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Mora 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002599_1.jpg",
+    "sku": "735257002599",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Jell-O Sabor Frambuesa 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210699305_1.jpg",
+    "sku": "7622210699305",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Piñas En Almibar Del Monte Rebanadas 567 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021632135_1.jpg",
+    "sku": "7503021632135",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Flan Pronto Sabor Vainilla Con Caramelo 136 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200480515_1.jpg",
+    "sku": "7501200480515",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Jell-O Sabor Limon 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210697271_1.jpg",
+    "sku": "7622210697271",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Leche En Polvo D-Gari Sabor Leche Condensada 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002698_1.jpg",
+    "sku": "735257002698",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Mangos En Almibar La Costeña Rebanados 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003341_1.jpg",
+    "sku": "7501017003341",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Toronja Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003190_1.jpg",
+    "sku": "735257003190",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Jamaica Sin Azúcar 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003206_1.jpg",
+    "sku": "735257003206",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Jell-O Sabor Mango 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210699190_1.jpg",
+    "sku": "7622210699190",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Piñas En Almibar Clemente Jacques Trocitos 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052477213_1.jpg",
+    "sku": "7501052477213",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Pronto Sabor Fresa 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482120_1.jpg",
+    "sku": "7501200482120",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Anis 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002575_1.jpg",
+    "sku": "735257002575",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Piñas En Almibar Clemente Jacques Rebanadas 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052477206_1.jpg",
+    "sku": "7501052477206",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Light Pronto Sabor Jamaica 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482281_1.jpg",
+    "sku": "7501200482281",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Leche En Polvo D-Gari Sabor Chocolate 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002650_1.jpg",
+    "sku": "735257002650",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Jell-O Sabor Naranja 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210699299_1.jpg",
+    "sku": "7622210699299",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Chongos Zamoranos La Herradura 470 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501016000709_1.jpg",
+    "sku": "7501016000709",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Piñas En Almibar La Costeña Rebanadas 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003334_1.jpg",
+    "sku": "7501017003334",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Puré De Manzana Sin Azúcares Añadidos Yils 652 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503029488024_1.jpg",
+    "sku": "7503029488024",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Jell-O Sabor Piña 25 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210697394_1.jpg",
+    "sku": "7622210697394",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Duraznos En Almíbar Ke Precio Mitades 820 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409017890_1.jpg",
+    "sku": "7506409017890",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Cerezas En Almibar Lol Tun Enteras 132 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501037217124_1.jpg",
+    "sku": "7501037217124",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Galletas Para Bebe Gerber 5 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613036550680_1.jpg",
+    "sku": "7613036550680",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Piñas En Almibar La Costeña Trocitos 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003396_1.jpg",
+    "sku": "7501017003396",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Mandarina En Almibar San Miguel 410 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/24456095021_1.jpg",
+    "sku": "24456095021",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Duraznos En Almibar Clemente Jacques Rebanados 820 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052477114_1.jpg",
+    "sku": "7501052477114",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Flan D-Gari Sabor Vainilla Con Caramelo 134 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002889_1.jpg",
+    "sku": "735257002889",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Flan Sabor Vainilla D'Gari 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003909_1.jpg",
+    "sku": "735257003909",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Sin Endulzar A Tu Gusto D-Gari Sabor Limón 23 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003961_1.jpg",
+    "sku": "735257003961",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo D-Gari Sabor Agua Cristalina 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002612_1.jpg",
+    "sku": "735257002612",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Piñas En Almibar Del Monte Trocitos 567 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021632449_1.jpg",
+    "sku": "7503021632449",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Cerezas En Almibar Lol Tun 304 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501037217063_1.jpg",
+    "sku": "7501037217063",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Chongos Zamoranos Coro 480 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501022687185_1.jpg",
+    "sku": "7501022687185",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Chongos Zamoranos La Herradura 910 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501016000013_1.jpg",
+    "sku": "7501016000013",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Leche En Polvo D-Gari Sabor Coco Piña 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257002704_1.jpg",
+    "sku": "735257002704",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Pronto Sabor Naranja 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482144_1.jpg",
+    "sku": "7501200482144",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Coctel De Frutas En Almibar Golden Hills 820 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409017937_1.jpg",
+    "sku": "7506409017937",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Flan Jell-O Sabor Vainilla Con Caramelo 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300471873_1.jpg",
+    "sku": "7622300471873",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Sin Endulzar A Tu Gusto D-Gari Sabor Uva 23 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003992_1.jpg",
+    "sku": "735257003992",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Duraznos En Almibar Rebanados 6254 1 Golden Hills 820 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409029770_1.jpg",
+    "sku": "7506409029770",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Lichis En Almibar San Miguel 567 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/24456095717_1.jpg",
+    "sku": "24456095717",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Pronto Sabor Cereza 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200482106_1.jpg",
+    "sku": "7501200482106",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Sin Endulzar A Tu Gusto D-Gari Sabor Mora 23 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257004005_1.jpg",
+    "sku": "735257004005",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Mangos En Almibar Del Monte En Cubos 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021632418_1.jpg",
+    "sku": "7503021632418",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Grenetina En Polvo Duche Especial Chef 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/762065011970_1.jpg",
+    "sku": "762065011970",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Sabor Durazno Sayes Ligera 24 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501194446092_1.jpg",
+    "sku": "7501194446092",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Guayabas En Almibar La Costeña 820 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003532_1.jpg",
+    "sku": "7501017003532",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Peras En Almibar La Costeña En Mitades 820 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003488_1.jpg",
+    "sku": "7501017003488",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Chongos Zamoranos Coro 920 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501022687116_1.jpg",
+    "sku": "7501022687116",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Sin Endulzar A Tu Gusto D-Gari Sabor Fresa 23 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003978_1.jpg",
+    "sku": "735257003978",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Cerezas Negras En Almibar Del Monte 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11194156770_1.jpg",
+    "sku": "11194156770",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Sin Endulzar A Tu Gusto D-Gari Sabor Piña 23 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257003985_1.jpg",
+    "sku": "735257003985",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Coctel De Frutas En Almibar Clemente Jacques 850 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052477008_1.jpg",
+    "sku": "7501052477008",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Gelatina De Agua En Polvo Sabor Piña Sayes Ligera 24 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501194446047_1.jpg",
+    "sku": "7501194446047",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  },
+  {
+    "titulo": "Coctel De Frutas En Almibar La Costeña 850 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003358_1.jpg",
+    "sku": "7501017003358",
+    "categorias": "Despensa",
+    "subcategoria": "Gelatinas, postres y frutas en almíbar"
+  }
+]

@@ -1,0 +1,786 @@
+[
+  {
+    "titulo": "Bebida Preparada Whisky Ginger Jack Daniels 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607008204_1.jpg",
+    "sku": "744607008204",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Whisky Ginger Jack Daniels 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607008174_1.jpg",
+    "sku": "744607008174",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Whisky Mineral Jack Daniels 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607008358_1.jpg",
+    "sku": "744607008358",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Whisky Mineral Jack Daniels 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607008327_1.jpg",
+    "sku": "744607008327",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Sidra Appel Gold Strongbow 330 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024416558_1.jpg",
+    "sku": "7503024416558",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcohólica Preparada Coca Cola Bacardi 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055387854_1.jpg",
+    "sku": "7501055387854",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Sidra Apple Red Berries Strongbow 330 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024416572_1.jpg",
+    "sku": "7503024416572",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Sidra Apple Rose Strongbow 330 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024416589_1.jpg",
+    "sku": "7503024416589",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Sidraapple Honey Strongbow 330 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024416565_1.jpg",
+    "sku": "7503024416565",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Frutos Rojos Seagrams Escapes 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009045577_1.jpg",
+    "sku": "764009045577",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Fresa Guayaba Topo Chico 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055379866_1.jpg",
+    "sku": "7501055379866",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Mandarina Seagrams Escapes 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009047250_1.jpg",
+    "sku": "764009047250",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Tropical Mango Topo Chico 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055379835_1.jpg",
+    "sku": "7501055379835",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Mix Seagrams Escapes 6 Pack 2130 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009053718_1.jpg",
+    "sku": "764009053718",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Cantarito Drinks Mexicanos Topo Chico 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055385577_1.jpg",
+    "sku": "7501055385577",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Durazno Caribe Cooler 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501032485016_1.jpg",
+    "sku": "7501032485016",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Tequila Paloma New Mix 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607002691_1.jpg",
+    "sku": "744607002691",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Piña Maracuya Seagrams Escapes 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009050601_1.jpg",
+    "sku": "764009050601",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Cantarito Drinks Mexicanos Topo Chico 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055385492_1.jpg",
+    "sku": "7501055385492",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Margarita Fresa Jamaica Drinks Mexicanos Topo Chico 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055387014_1.jpg",
+    "sku": "7501055387014",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Paloma Drinks Mexicanos Topo Chico 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055385584_1.jpg",
+    "sku": "7501055385584",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcohólica Sabor Lima Limón Smirnoff 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009049940_1.jpg",
+    "sku": "764009049940",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Paloma Drinks Mexicanos Topo Chico 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055385508_1.jpg",
+    "sku": "7501055385508",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Mixtos Palmar 6 Pack 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503035300044_1.jpg",
+    "sku": "7503035300044",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Margarita Limón Drinks Mexicanos Topo Chico 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055387007_1.jpg",
+    "sku": "7501055387007",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcohólica Sabor Durazno Mango Smirnoff 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009049933_1.jpg",
+    "sku": "764009049933",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Sabor Orange Spritz Seagrams Escapes 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009053275_1.jpg",
+    "sku": "764009053275",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Mandarina Caribe Cooler 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501032485078_1.jpg",
+    "sku": "7501032485078",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Tequila Paloma New Mix 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607840804_1.jpg",
+    "sku": "744607840804",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcohólica Preparada Coca Cola Jack Daniels 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055383900_1.jpg",
+    "sku": "7501055383900",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Vodka Cosmo Skyy 275 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/721059712750_1.jpg",
+    "sku": "721059712750",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Limonada Toronja Seagrams Escapes 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009049896_1.jpg",
+    "sku": "764009049896",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Vodka Blue Skyy 275 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607696012_1.jpg",
+    "sku": "744607696012",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Sabor Durazno Mango Smash Smirnoff 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009055569_1.jpg",
+    "sku": "764009055569",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Vodka Blue Skyy 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021910073_1.jpg",
+    "sku": "7503021910073",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Tequila Vampiro New Mix 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607588805_1.jpg",
+    "sku": "744607588805",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Whisky Manzana Jack Daniels 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607008297_1.jpg",
+    "sku": "744607008297",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Citrus Tonic Signature Blends Seagrams Escapes 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009053251_1.jpg",
+    "sku": "764009053251",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcohólica Preparada Coca Cola Jack Daniels 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055381470_1.jpg",
+    "sku": "7501055381470",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Vodka Appletini Skyy 275 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6648040012900_1.jpg",
+    "sku": "6648040012900",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Berry Boones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/85000003503_1.jpg",
+    "sku": "85000003503",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Durazno Boones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/85000001509_1.jpg",
+    "sku": "85000001509",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Sangria,España/Castilla & Levante, Don Simon Sidra 1500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410261151625_1.jpg",
+    "sku": "8410261151625",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Gin Tonic Rose Express Beex Drinks 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032704012_1.jpg",
+    "sku": "7503032704012",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Maracuya Palmar 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464393296_1.jpg",
+    "sku": "7500464393296",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcoholica New Mix 350millil New Mix 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607006682_1.jpg",
+    "sku": "744607006682",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcohólica Sabor Tamarindo Picoso Smirnoff 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009048356_1.jpg",
+    "sku": "764009048356",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Margarita Mango Bamboo 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009049919_1.jpg",
+    "sku": "764009049919",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Tequila Paloma Vmc 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503035530410_1.jpg",
+    "sku": "7503035530410",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Frutos Rojos Palmar 6 Pack 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464393227_1.jpg",
+    "sku": "7500464393227",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Strawberry Boones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/85000007303_1.jpg",
+    "sku": "85000007303",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Tequila Paloma New Mix 2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607840903_1.jpg",
+    "sku": "744607840903",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Margarita Limon Jose Cuervo 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035025189_1.jpg",
+    "sku": "7501035025189",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Durazno Caribe Cooler 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501032485122_1.jpg",
+    "sku": "7501032485122",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Sangria Boones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/85000009147_1.jpg",
+    "sku": "85000009147",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Tinto La Casera 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410283328357_1.jpg",
+    "sku": "8410283328357",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Pink Lemonade Boones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/85000910610_1.jpg",
+    "sku": "85000910610",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Sabor Guayaba Smirnoff 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009053619_1.jpg",
+    "sku": "764009053619",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Durazno Palmar 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464393203_1.jpg",
+    "sku": "7500464393203",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Tequila Paloma Cabrito Mix 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787930017_1.jpg",
+    "sku": "749787930017",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Tinto Y Limon La Casera 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410283328456_1.jpg",
+    "sku": "8410283328456",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Mix Smirnoff 6 Pack 2130 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009051141_1.jpg",
+    "sku": "764009051141",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Vodka On The Beach Skyy 275 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/664804001092_1.jpg",
+    "sku": "664804001092",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel De Piña Colada Sperrys 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035010338_1.jpg",
+    "sku": "7501035010338",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Durazno Suave Caribe Cooler 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501032485412_1.jpg",
+    "sku": "7501032485412",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Wild Island Boones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/85000005828_1.jpg",
+    "sku": "85000005828",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Vodka Appletini Skyy 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021910097_1.jpg",
+    "sku": "7503021910097",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Vodka Cosmo Skyy 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021910103_1.jpg",
+    "sku": "7503021910103",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Ultra Mora Azul Palmar 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503035300099_1.jpg",
+    "sku": "7503035300099",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcoholica New Mix Tequila El Jimador 350 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607006705_1.jpg",
+    "sku": "744607006705",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcohólica Preparada Coca Cola Jack Daniels 4 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501055381487_1.jpg",
+    "sku": "7501055381487",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Fresa Sandia Viña Real 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501053670569_1.jpg",
+    "sku": "7501053670569",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Toronja Caribe Cooler 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501032485436_1.jpg",
+    "sku": "7501032485436",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Tequila Jamaica Vmc 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503035530373_1.jpg",
+    "sku": "7503035530373",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Vodka On The Beach Skyy 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021910110_1.jpg",
+    "sku": "7503021910110",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Ultra Mora Azul Palmar 6 Pack 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503035300105_1.jpg",
+    "sku": "7503035300105",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Alcohólica Preparada New Mix New Mix 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607002707_1.jpg",
+    "sku": "744607002707",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Durzno Viña Real 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501053670507_1.jpg",
+    "sku": "7501053670507",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Tequila Margarita Vmc 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503035530397_1.jpg",
+    "sku": "7503035530397",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Vodka Tamarindo Skyy 275 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/664804000439_1.jpg",
+    "sku": "664804000439",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Mango Maracuya Viña Real 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501053670552_1.jpg",
+    "sku": "7501053670552",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Sangria Viña Real 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501053673508_1.jpg",
+    "sku": "7501053673508",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Durzno Viña Real 2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501053670309_1.jpg",
+    "sku": "7501053670309",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Piña Colada Viña Real 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501053674505_1.jpg",
+    "sku": "7501053674505",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel De Cereza Frambuesa Zarzamora Medias De Seda Sperrys 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035010352_1.jpg",
+    "sku": "7501035010352",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Rasperry Boones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/85000023495_1.jpg",
+    "sku": "85000023495",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Sangria Viña Real 2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501053673300_1.jpg",
+    "sku": "7501053673300",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Tequila Vampiro New Mix 2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607588904_1.jpg",
+    "sku": "744607588904",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel Bellini Sabor Durazno 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8006233101462_1.jpg",
+    "sku": "8006233101462",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Margarita México Maracuyá Con Mezcal El Sabor De Oaxaca Botella 280 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026626450_1.jpg",
+    "sku": "7503026626450",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Cool Berry Sunset 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/729090019869_1.jpg",
+    "sku": "729090019869",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Durazno Sunset 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/729090019807_1.jpg",
+    "sku": "729090019807",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Piña Colada Viña Real 2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501053674307_1.jpg",
+    "sku": "7501053674307",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Tropical Kiwi Viña Real 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501053670545_1.jpg",
+    "sku": "7501053670545",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Daiquiri Fresa Bamboo 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009024497_1.jpg",
+    "sku": "764009024497",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Sabor Tamarindo Picoso Smirnoff 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009055354_1.jpg",
+    "sku": "764009055354",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Jamaica Caribe Cooler 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501032485672_1.jpg",
+    "sku": "7501032485672",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Lima-Limón Caribe Cooler 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501032485665_1.jpg",
+    "sku": "7501032485665",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Mandarina Saints 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464386700_1.jpg",
+    "sku": "7500464386700",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Margarita México Jamaica Con Mezcal El Sabor De Oaxaca Botella 280 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026626429_1.jpg",
+    "sku": "7503026626429",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Margarita México Tamarindo Con Mezcal El Sabor De Oaxaca Botella 280 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026626474_1.jpg",
+    "sku": "7503026626474",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Con Vino Manzana Boones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/85000007273_1.jpg",
+    "sku": "85000007273",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Piña Colada Bamboo 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/764009047984_1.jpg",
+    "sku": "764009047984",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Hard Seltzer Mango Saints 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464386717_1.jpg",
+    "sku": "7500464386717",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Bebida Preparada Kristal Lemonade Sunset 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501036100809_1.jpg",
+    "sku": "7501036100809",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel Bellini Sabor Durazno 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8006233108003_1.jpg",
+    "sku": "8006233108003",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel Bellini Miovino 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8432286009330_1.jpg",
+    "sku": "8432286009330",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel Mimosa Miovino 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8432286009033_1.jpg",
+    "sku": "8432286009033",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel Rebujito Derby 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412449105895_1.jpg",
+    "sku": "8412449105895",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel Spritz Cítrico Lolea 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437014256925_1.jpg",
+    "sku": "8437014256925",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel Spritz Floral Lolea 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437014256857_1.jpg",
+    "sku": "8437014256857",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  },
+  {
+    "titulo": "Coctel Spritz Sangria Lolea 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437014256826_1.jpg",
+    "sku": "8437014256826",
+    "categorias": "Licores",
+    "subcategoria": "Cocteles Preparados y Coolers"
+  }
+]

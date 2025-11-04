@@ -1,0 +1,58 @@
+[
+  {
+    "titulo": "Queso Emmental,Francia, Santos 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2623776000005_1.jpg",
+    "sku": "2623776000005",
+    "categorias": "Quesos",
+    "subcategoria": "Quesos importados"
+  },
+  {
+    "titulo": "Queso Fromager D Affinois Fromi 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624783000002_1.jpg",
+    "sku": "2624783000002",
+    "categorias": "Quesos",
+    "subcategoria": "Quesos importados"
+  },
+  {
+    "titulo": "Queso Cheddar Suave,Eua, Santos 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2623305000001_1.jpg",
+    "sku": "2623305000001",
+    "categorias": "Quesos",
+    "subcategoria": "Quesos importados"
+  },
+  {
+    "titulo": "Queso Mozzarella,Eua, Galbani 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625589000005_1.jpg",
+    "sku": "2625589000005",
+    "categorias": "Quesos",
+    "subcategoria": "Quesos importados"
+  },
+  {
+    "titulo": "Queso Emmental,Suiza, Emmi 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625339000002_1.jpg",
+    "sku": "2625339000002",
+    "categorias": "Quesos",
+    "subcategoria": "Quesos importados"
+  },
+  {
+    "titulo": "Queso Iberico,España, El Hidalgo 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625266000007_1.jpg",
+    "sku": "2625266000007",
+    "categorias": "Quesos",
+    "subcategoria": "Quesos importados"
+  },
+  {
+    "titulo": "Queso Americano Rebanado Dutch Farms 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/91945300126_1.jpg",
+    "sku": "91945300126",
+    "categorias": "Quesos",
+    "subcategoria": "Quesos importados"
+  },
+  {
+    "titulo": "Queso Puro De Oveja,España, Gran Flor 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625066000009_1.jpg",
+    "sku": "2625066000009",
+    "categorias": "Quesos",
+    "subcategoria": "Quesos importados"
+  }
+]

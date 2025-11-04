@@ -1,0 +1,100 @@
+[
+  {
+    "titulo": "Untable Philadelphia 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210265999_1.jpg",
+    "sku": "7622210265999",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Untable Philadelphia 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210265951_1.jpg",
+    "sku": "7622210265951",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Rebanada Original Philadelphia 144 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210288431_1.jpg",
+    "sku": "7622210288431",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Queso Crema Lala 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501020557107_1.jpg",
+    "sku": "7501020557107",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Nata Natural La Abuela 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502227195024_1.jpg",
+    "sku": "7502227195024",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Queso Crema De Brie President 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77901003805_1.jpg",
+    "sku": "77901003805",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Queso Enchilado Seco Torito 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2620428000000_1.jpg",
+    "sku": "2620428000000",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mousse Atun Mikonos Deli 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502007350704_1.jpg",
+    "sku": "7502007350704",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mousse Aceitunas Verdes Mikonos Deli 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502007350728_1.jpg",
+    "sku": "7502007350728",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mousse Aceitunas Griegas Kalamata Mikonos Deli 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502007350735_1.jpg",
+    "sku": "7502007350735",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mousse Salmon Mikonos Deli 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502007351077_1.jpg",
+    "sku": "7502007351077",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mousse Chipotle Mikonos Deli 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502007351084_1.jpg",
+    "sku": "7502007351084",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mousse Queso Roquefort Mikonos Deli 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502007351060_1.jpg",
+    "sku": "7502007351060",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Queso De Cabra Con Salmon Untable Mikonos Deli 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502007351176_1.jpg",
+    "sku": "7502007351176",
+    "categorias": "Quesos",
+    "subcategoria": "Untables"
+  }
+]

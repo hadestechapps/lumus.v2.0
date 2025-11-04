@@ -1,0 +1,79 @@
+[
+  {
+    "titulo": "Cognac V.S.O.P Martell 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80432112823_1.jpg",
+    "sku": "80432112823",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac V.S Hennessy 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3245990250203_1.jpg",
+    "sku": "3245990250203",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac V.S.O.P Hennessy 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3245990969419_1.jpg",
+    "sku": "3245990969419",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac V.S Martell 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80432112397_1.jpg",
+    "sku": "80432112397",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac Remy Martin 1738 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3024480010233_1.jpg",
+    "sku": "3024480010233",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac V.S.O.P Remy Martin 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3024482270109_1.jpg",
+    "sku": "3024482270109",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac X.O Remy Martin 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3024480004522_1.jpg",
+    "sku": "3024480004522",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac X.O Hennessy 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3245990001218_1.jpg",
+    "sku": "3245990001218",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac Cordon Bled Martell 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80432403754_1.jpg",
+    "sku": "80432403754",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac V.S.O.P Courvoisier 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3049197210981_1.jpg",
+    "sku": "3049197210981",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  },
+  {
+    "titulo": "Cognac X.O Martell 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80432101278_1.jpg",
+    "sku": "80432101278",
+    "categorias": "Licores",
+    "subcategoria": "Cognac"
+  }
+]

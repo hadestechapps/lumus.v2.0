@@ -1,0 +1,639 @@
+[
+  {
+    "titulo": "Salchicha De Pavo San Rafael 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75013820_1.jpg",
+    "sku": "75013820",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Con Dha Zwan 480 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057720727_1.jpg",
+    "sku": "7501057720727",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Balance San Rafael 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040009099_1.jpg",
+    "sku": "7501040009099",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo San Rafael 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040008924_1.jpg",
+    "sku": "7501040008924",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pechuga De Pavo San Rafael 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040003455_1.jpg",
+    "sku": "7501040003455",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Cocktail Zwan 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057720192_1.jpg",
+    "sku": "7501057720192",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Hot Dog Fud 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040007910_1.jpg",
+    "sku": "7501040007910",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo San Rafael 750 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040009907_1.jpg",
+    "sku": "7501040009907",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pechuga De Pavo San Rafael 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040007736_1.jpg",
+    "sku": "7501040007736",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Hot Dog San Rafael 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040027499_1.jpg",
+    "sku": "7501040027499",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Fud 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040003417_1.jpg",
+    "sku": "7501040003417",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Tradicional Oscar Mayer 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875033613_1.jpg",
+    "sku": "608875033613",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Cocktail,Eua, Johnsonville 396 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77782029734_1.jpg",
+    "sku": "77782029734",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pechuga De Pavo Peñaranda 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502221581281_1.jpg",
+    "sku": "7502221581281",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Botanera San Rafael 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040008788_1.jpg",
+    "sku": "7501040008788",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pechuga De Pavo Zwan 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057720567_1.jpg",
+    "sku": "7501057720567",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Hot Dog Fud 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040009839_1.jpg",
+    "sku": "7501040009839",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Sabori 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518492323_1.jpg",
+    "sku": "7501518492323",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Viena San Rafael 550 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040004612_1.jpg",
+    "sku": "7501040004612",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo,Mexico, Bernina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040077012_1.jpg",
+    "sku": "7501040077012",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Tocino De Cerdo Ahumado,Eua, Jimmy Dean 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77900536069_1.jpg",
+    "sku": "77900536069",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Desayuno,Eua, Johnsonville 272 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77782003987_1.jpg",
+    "sku": "77782003987",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pechuga De Pavo Bienestar Zwan 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057720550_1.jpg",
+    "sku": "7501057720550",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Res,Eua, Johnsonville 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77782018325_1.jpg",
+    "sku": "77782018325",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Hotdog,Mexico, Tangamanga 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501576249037_1.jpg",
+    "sku": "7501576249037",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pechuga De Pavo Baby Peñaranda 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502221581212_1.jpg",
+    "sku": "7502221581212",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Bienestar Zwan 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057720437_1.jpg",
+    "sku": "7501057720437",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Viena Tradicional Oscar Mayer 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875033620_1.jpg",
+    "sku": "608875033620",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Kir 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501147515035_1.jpg",
+    "sku": "7501147515035",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Res Angus Zwan 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501507710735_1.jpg",
+    "sku": "7501507710735",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Jumbo Original Oscar Mayer 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875033637_1.jpg",
+    "sku": "608875033637",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Selección,México, Capistrano 438 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689001843_1.jpg",
+    "sku": "7501689001843",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Hot Dog,Mexico, Cuida T+ Fud 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040023712_1.jpg",
+    "sku": "7501040023712",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Fud 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040008894_1.jpg",
+    "sku": "7501040008894",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Hot Dog Zwan 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057720734_1.jpg",
+    "sku": "7501057720734",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pechuga De Pavo Vegetales Peñaranda 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502221581328_1.jpg",
+    "sku": "7502221581328",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Capistrano 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689025009_1.jpg",
+    "sku": "7501689025009",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Con Pavo,México, Sabori 750 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518492224_1.jpg",
+    "sku": "7501518492224",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Frankfurt Peñaranda 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621532000009_1.jpg",
+    "sku": "2621532000009",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Ternera Blanca Tangamanga 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501576249303_1.jpg",
+    "sku": "7501576249303",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Premium Zwan 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2622035000008_1.jpg",
+    "sku": "2622035000008",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Ahumada Queso Cheddar,Eua, Johnsonville 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77782023770_1.jpg",
+    "sku": "77782023770",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Pastel Pimiento Obertal 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621440000009_1.jpg",
+    "sku": "2621440000009",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Con Omega 3 Sabori Parma 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518492293_1.jpg",
+    "sku": "7501518492293",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Lala 100 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501020566376_1.jpg",
+    "sku": "7501020566376",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Hot Dog Fud 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040008900_1.jpg",
+    "sku": "7501040008900",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Res Angus,Mexico, Zwanenberg 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057720581_1.jpg",
+    "sku": "7501057720581",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Cerdo Alemana Capistrano 476 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689025030_1.jpg",
+    "sku": "7501689025030",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Polaca Kurson Kosher 580 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501134505391_1.jpg",
+    "sku": "7501134505391",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Res Polaca Kosher 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501134510944_1.jpg",
+    "sku": "7501134510944",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Jumbo,Mexico, Kir 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621036000000_1.jpg",
+    "sku": "2621036000000",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Wiener Peñaranda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502221580475_1.jpg",
+    "sku": "7502221580475",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Tocino De Cerdo Ahumado Al Manzano Daily S 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/79618325706_1.jpg",
+    "sku": "79618325706",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Tocino De Pavo Butterball 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/22655303015_1.jpg",
+    "sku": "22655303015",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Parma 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518491807_1.jpg",
+    "sku": "7501518491807",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Tocino Kir 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501147515073_1.jpg",
+    "sku": "7501147515073",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Alemana Capistrano 460 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689021995_1.jpg",
+    "sku": "7501689021995",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Blanca Ternera Y Cerdo Obertal 550 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502004982458_1.jpg",
+    "sku": "7502004982458",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Bola De Cerveza Tangamanga 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621909000007_1.jpg",
+    "sku": "2621909000007",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Cheddar Parma 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518491814_1.jpg",
+    "sku": "7501518491814",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Shubling Tangamanga 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501576249297_1.jpg",
+    "sku": "7501576249297",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Tocino De Cerdo Ahumado,Eua, Wright 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/79621461002_1.jpg",
+    "sku": "79621461002",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Baja En Sodio,Mexico, Vita 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689000242_1.jpg",
+    "sku": "7501689000242",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Estilo Aleman Capistrano 476 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689025047_1.jpg",
+    "sku": "7501689025047",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Tocino Natural Sin Curar,México, Hormel 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37600445955_1.jpg",
+    "sku": "37600445955",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Chimex 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040003073_1.jpg",
+    "sku": "7501040003073",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Rosten Wurst Tangamanga 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501576251481_1.jpg",
+    "sku": "7501576251481",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Viena Capistrano 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689022404_1.jpg",
+    "sku": "7501689022404",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Chedar Y Jalapeño Parma 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518491821_1.jpg",
+    "sku": "7501518491821",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pechuga De Pavo Capistrano 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689000785_1.jpg",
+    "sku": "7501689000785",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo Capistrano 1000 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689026402_1.jpg",
+    "sku": "7501689026402",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Pechuga De Pavo Ahumada Zwanenberg 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057720659_1.jpg",
+    "sku": "7501057720659",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Queso Kir 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501147522118_1.jpg",
+    "sku": "7501147522118",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar, México, Capistrano 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689002208_1.jpg",
+    "sku": "7501689002208",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Hotdog De Pavo,México, Capistrano 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689001829_1.jpg",
+    "sku": "7501689001829",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Italiana,México, Golden Hills 520 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409021767_1.jpg",
+    "sku": "7506409021767",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Blanca Desayuno Conde De Luna 520 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007945235_1.jpg",
+    "sku": "7503007945235",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Viena Kurson Kosher 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501134500495_1.jpg",
+    "sku": "7501134500495",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Hotdog De Pavo Capistrano 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689001836_1.jpg",
+    "sku": "7501689001836",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchichon,España, Goikoa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026975268_1.jpg",
+    "sku": "7503026975268",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Seleccion Capistrano 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689025078_1.jpg",
+    "sku": "7501689025078",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchichon Conde De Luna 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007945358_1.jpg",
+    "sku": "7503007945358",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Con Queso, México, Capistrano 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689002215_1.jpg",
+    "sku": "7501689002215",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Para Asar Con Tocino,México, Capistrano 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689002222_1.jpg",
+    "sku": "7501689002222",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchichon Extra,España, Casademont 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411034186165_1.jpg",
+    "sku": "8411034186165",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchichón Loncheado 100 % Ibérico Linaje 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503013293863_1.jpg",
+    "sku": "7503013293863",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchichon Salamanca,España, Redondo Iglesias 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436037451959_1.jpg",
+    "sku": "8436037451959",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha Polaca Chimex Queso Y Jalapeño 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040005572_1.jpg",
+    "sku": "7501040005572",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchicha De Pavo San Rafael 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621785000009_1.jpg",
+    "sku": "2621785000009",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchichón Ibérico Loncheado,España, Espuña 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410060889330_1.jpg",
+    "sku": "8410060889330",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  },
+  {
+    "titulo": "Salchichón Ibérico,México, Juan Pedro Domecq 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625764000004_1.jpg",
+    "sku": "2625764000004",
+    "categorias": "Salchichonería",
+    "subcategoria": "Salchicha y Salchichón"
+  }
+]

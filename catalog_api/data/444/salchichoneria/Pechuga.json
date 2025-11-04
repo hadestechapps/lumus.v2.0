@@ -1,0 +1,527 @@
+[
+  {
+    "titulo": "Pechuga De Pavo Balance San Rafael 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624800000008_1.jpg",
+    "sku": "2624800000008",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Ahumada Bernina 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2620211000002_1.jpg",
+    "sku": "2620211000002",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Peñaranda 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2622676000009_1.jpg",
+    "sku": "2622676000009",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Natural San Rafael 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2623215000009_1.jpg",
+    "sku": "2623215000009",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Balance San Rafael 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040001598_1.jpg",
+    "sku": "7501040001598",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Clasica San Rafael 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2622457000006_1.jpg",
+    "sku": "2622457000006",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Sin Sal Peñaranda 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2623631000003_1.jpg",
+    "sku": "2623631000003",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Natural Bernina 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625151000006_1.jpg",
+    "sku": "2625151000006",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Horneada San Rafael 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2623216000008_1.jpg",
+    "sku": "2623216000008",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Zwan 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2623052000002_1.jpg",
+    "sku": "2623052000002",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Escalonada Balance San Rafael 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040006753_1.jpg",
+    "sku": "7501040006753",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Escalonada,Mexico, San Rafael 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040023965_1.jpg",
+    "sku": "7501040023965",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Clasica Zwan 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625453000001_1.jpg",
+    "sku": "2625453000001",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Sin Sal Bernina 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624528000007_1.jpg",
+    "sku": "2624528000007",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamon De Pavo Real San Rafael 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2622880000000_1.jpg",
+    "sku": "2622880000000",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Extrafina Sabori Parma 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518492538_1.jpg",
+    "sku": "7501518492538",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamon Real De Pavo San Rafael 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040027413_1.jpg",
+    "sku": "7501040027413",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Rebanadas Sandwich San Rafael Balance 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040023491_1.jpg",
+    "sku": "7501040023491",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga Pavo A Natural Sabori 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625394000009_1.jpg",
+    "sku": "2625394000009",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Zwan 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057710483_1.jpg",
+    "sku": "7501057710483",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamón Real De Pavo Rebanada Sandwich,México, San Rafael 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040023972_1.jpg",
+    "sku": "7501040023972",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Para Sandwich Bernina 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2623231000007_1.jpg",
+    "sku": "2623231000007",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Tangamanga 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621926000004_1.jpg",
+    "sku": "2621926000004",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Peñaranda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502221580369_1.jpg",
+    "sku": "7502221580369",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Sabori Parma 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518492484_1.jpg",
+    "sku": "7501518492484",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Clasica Zwan 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057710919_1.jpg",
+    "sku": "7501057710919",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Horneada Rebanada Zwan 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057710704_1.jpg",
+    "sku": "7501057710704",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Ahumada Deluxe,Estados Unidos, Carolina Turkey 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625837000009_1.jpg",
+    "sku": "2625837000009",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Virginia Fud 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040001161_1.jpg",
+    "sku": "7501040001161",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Natural Capistrano 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625691000009_1.jpg",
+    "sku": "2625691000009",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamon De Pavo San Rafael 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040000300_1.jpg",
+    "sku": "7501040000300",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Natural Zwan 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057711060_1.jpg",
+    "sku": "7501057711060",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga Pavo Lala 100 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501020566390_1.jpg",
+    "sku": "7501020566390",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Natural Bienestar Zwan 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057710773_1.jpg",
+    "sku": "7501057710773",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Capistrano 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2623964000008_1.jpg",
+    "sku": "2623964000008",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Virginia Fud 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040027598_1.jpg",
+    "sku": "7501040027598",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Chorizo Pamplona Peñaranda 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621521000003_1.jpg",
+    "sku": "2621521000003",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Premium Obertal 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625368000004_1.jpg",
+    "sku": "2625368000004",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Chorizo Español San Rafael 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621851000001_1.jpg",
+    "sku": "2621851000001",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Rebanada Sandwich,México, San Rafael 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040023958_1.jpg",
+    "sku": "7501040023958",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamón De Pavo Virginia Cuida T+ Fud 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040023705_1.jpg",
+    "sku": "7501040023705",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pollo Rostizado Rebanada Fud 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040003035_1.jpg",
+    "sku": "7501040003035",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Horneada Clasica,Estados Unidos, Carolina Turkey 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625835000001_1.jpg",
+    "sku": "2625835000001",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Tangamanga 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501576251559_1.jpg",
+    "sku": "7501576251559",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Clasica San Rafael 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040000126_1.jpg",
+    "sku": "7501040000126",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Virginia Zwan 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057711084_1.jpg",
+    "sku": "7501057711084",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamon De Pavo Bajo En Sodio,Mexico, Vita 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689000266_1.jpg",
+    "sku": "7501689000266",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Cuida T+ Fud 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501040023675_1.jpg",
+    "sku": "7501040023675",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamon Virginia De Pavo,Mexico, Zwan 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057711015_1.jpg",
+    "sku": "7501057711015",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Virginia Zwan 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057710407_1.jpg",
+    "sku": "7501057710407",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Bienestar 150 Grs,México, Zwan 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501057711282_1.jpg",
+    "sku": "7501057711282",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamón De Pavo Receta Famliar 250grs,México, Capistrano 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689001386_1.jpg",
+    "sku": "7501689001386",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Al Natural Sabori Parma 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518492712_1.jpg",
+    "sku": "7501518492712",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo, México, Capistrano 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625863000004_1.jpg",
+    "sku": "2625863000004",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Horneada Clásica,México, Bernina 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501576277023_1.jpg",
+    "sku": "7501576277023",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Finas Hierbas Peñaranda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502221580673_1.jpg",
+    "sku": "7502221580673",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamon Virginia De Pavo Kir 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501147535194_1.jpg",
+    "sku": "7501147535194",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Honey Cured Sabori 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501518492613_1.jpg",
+    "sku": "7501518492613",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Ahumada,México, Bernina 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501576277030_1.jpg",
+    "sku": "7501576277030",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Chorizo Cantimpalo Fud 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2620847000001_1.jpg",
+    "sku": "2620847000001",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamon A Las Finas Hierbas Peñaranda 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624209000005_1.jpg",
+    "sku": "2624209000005",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Ahumada Tangamanga 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624765000006_1.jpg",
+    "sku": "2624765000006",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Reserva Artesanal,México, Sabori 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625795000004_1.jpg",
+    "sku": "2625795000004",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Natural Capistrano 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689020950_1.jpg",
+    "sku": "7501689020950",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Hormel 227 cja",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37600132602_1.jpg",
+    "sku": "37600132602",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Chorizo Español Capistrano 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2620335000001_1.jpg",
+    "sku": "2620335000001",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Chorizo Salamanca Peñaranda 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621522000002_1.jpg",
+    "sku": "2621522000002",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Natural Dorada,Estados Unidos, Hormel 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2625861000006_1.jpg",
+    "sku": "2625861000006",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Virginia Fud 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624256000003_1.jpg",
+    "sku": "2624256000003",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamon Virginia De Pavo Capistrano 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689021001_1.jpg",
+    "sku": "7501689021001",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Ahumada,México, Kurson Kosher 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503046084100_1.jpg",
+    "sku": "7503046084100",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Baja En Grasa,Mexico, Vita 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501689000150_1.jpg",
+    "sku": "7501689000150",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Pechuga De Pavo Hormel 227 cja",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37600132640_1.jpg",
+    "sku": "37600132640",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Chorizo Español Tangamanga 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624713000003_1.jpg",
+    "sku": "2624713000003",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  },
+  {
+    "titulo": "Jamón De Pavo Rostizado,Mexico, Kurson Kosher 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503046084117_1.jpg",
+    "sku": "7503046084117",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pechuga"
+  }
+]

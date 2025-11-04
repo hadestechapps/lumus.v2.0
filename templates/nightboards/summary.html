@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Totales nocturnos</h3>
+<div class="accordion" id="acc">
+  {% for r in resumen %}
+    {% set key = (r.producto, r.unidad) %}
+    {% set detalles_item = detalles.get(key, []) %}
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="h{{ loop.index }}">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c{{ loop.index }}">
+          {{ r.producto }} — {{ '%.2f'|format(r.total|float) }} {{ r.unidad }}
+        </button>
+      </h2>
+      <div id="c{{ loop.index }}" class="accordion-collapse collapse" data-bs-parent="#acc">
+        <div class="accordion-body">
+          <ul class="mb-2">
+            {% for it in detalles_item %}
+              <li>{{ it.cantidad }} {{ it.unidad }} <span class="text-muted">• {{ it.hora_texto or '-' }} • {{ it.nombre_cliente or '-' }} {% if it.order_ref %}• Ref: {{ it.order_ref }}{% endif %}</span></li>
+            {% endfor %}
+          </ul>
+          <a class="btn btn-sm btn-outline-success" href="{{ url_for('nightboards.board') }}">Volver</a>
+        </div>
+      </div>
+    </div>
+  {% else %}
+    <p class="text-muted">No hay registros en la ventana nocturna.</p>
+  {% endfor %}
+</div>
+{% endblock %}

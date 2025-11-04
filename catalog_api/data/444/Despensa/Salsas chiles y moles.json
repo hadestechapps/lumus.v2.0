@@ -1,0 +1,3264 @@
+[
+  {
+    "titulo": "Salsa Verde Herdez 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003127389_1.jpg",
+    "sku": "7501003127389",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Rojo En Pasta Dona Maria 430 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003108005_1.jpg",
+    "sku": "7501003108005",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Cholula 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/49733000079_1.jpg",
+    "sku": "49733000079",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Valentina 370 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97339000054_1.jpg",
+    "sku": "97339000054",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas La Costeña 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017051335_1.jpg",
+    "sku": "7501017051335",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Para Enchiladas La Costeña 420 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017042081_1.jpg",
+    "sku": "7501017042081",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros La Costeña 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017006021_1.jpg",
+    "sku": "7501017006021",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005031_1.jpg",
+    "sku": "7501017005031",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas La Costeña 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017006014_1.jpg",
+    "sku": "7501017006014",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Guajillo Bueno 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501379190024_1.jpg",
+    "sku": "7501379190024",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Reducido En Sodio Tajín Clasico Reducido En Sodio 255 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148101645_1.jpg",
+    "sku": "633148101645",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Cerdo Chata 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023507123_1.jpg",
+    "sku": "7501023507123",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Tajin 142 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148100013_1.jpg",
+    "sku": "633148100013",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Clasica La Botanera 370 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/738545010481_1.jpg",
+    "sku": "738545010481",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Herdez 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003127600_1.jpg",
+    "sku": "7501003127600",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Pavo Chata 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023507130_1.jpg",
+    "sku": "7501023507130",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Catsup Reducido En Azucar Heinz 369 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875006440_1.jpg",
+    "sku": "608875006440",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Enteros En Adobo Herdez 198 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003103925_1.jpg",
+    "sku": "7501003103925",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Molido Clemente Jacques 220 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473413_1.jpg",
+    "sku": "7501052473413",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Guajillo Verde Valle 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501071304552_1.jpg",
+    "sku": "7501071304552",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas La Costeña 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017043453_1.jpg",
+    "sku": "7501017043453",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Guajillo San Lazaro 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088940224_1.jpg",
+    "sku": "7501088940224",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Valentina 1000 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97339000030_1.jpg",
+    "sku": "97339000030",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Original Hunt'S 620 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006584028_1.jpg",
+    "sku": "7501006584028",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pulpa De Chamoy Sin Azucar Susalia 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503013543975_1.jpg",
+    "sku": "7503013543975",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Clasica La Botanera 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/738545010016_1.jpg",
+    "sku": "738545010016",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros San Marcos 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023318057_1.jpg",
+    "sku": "7501023318057",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas Herdez 205 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003103994_1.jpg",
+    "sku": "7501003103994",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Picados La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005765_1.jpg",
+    "sku": "7501017005765",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde La Costeña 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005925_1.jpg",
+    "sku": "7501017005925",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Para Nachos La Costeña 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017004621_1.jpg",
+    "sku": "7501017004621",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas Herdez 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003104007_1.jpg",
+    "sku": "7501003104007",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Golden Hills 100 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016749_1.jpg",
+    "sku": "7506409016749",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas San Marcos 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023311041_1.jpg",
+    "sku": "7501023311041",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Original Tabasco 60 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210000834_1.jpg",
+    "sku": "11210000834",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Para Nachos La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005062_1.jpg",
+    "sku": "7501017005062",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados En Trozos La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005895_1.jpg",
+    "sku": "7501017005895",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros San Marcos 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023318040_1.jpg",
+    "sku": "7501023318040",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Herdez 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003127334_1.jpg",
+    "sku": "7501003127334",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros La Costeña 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017004911_1.jpg",
+    "sku": "7501017004911",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Almendrado Listo Para Servir Dona Maria 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003100184_1.jpg",
+    "sku": "7501003100184",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Clasico Tajin 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148100556_1.jpg",
+    "sku": "633148100556",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas La Costeña 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003020_1.jpg",
+    "sku": "7501017003020",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Original Tabasco 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210000155_1.jpg",
+    "sku": "11210000155",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Chilaquiles Verdes Dona Chonita 410 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017074075_1.jpg",
+    "sku": "7501017074075",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Guajillo Sin Cabo Intalmesa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326900051_1.jpg",
+    "sku": "7500326900051",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Guajillo Doña Chonita La Costeña 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76397007854_1.jpg",
+    "sku": "76397007854",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros San Marcos 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023318033_1.jpg",
+    "sku": "7501023318033",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas Clemente Jacques 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476001_1.jpg",
+    "sku": "7501052476001",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Pasilla Verde Valle 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501071304569_1.jpg",
+    "sku": "7501071304569",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Cochinita Pibil Chata 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023507147_1.jpg",
+    "sku": "7501023507147",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Dulces Molidos Clemente Jacques 220 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473420_1.jpg",
+    "sku": "7501052473420",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Pasilla Doña Chonita La Costeña 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76397007908_1.jpg",
+    "sku": "76397007908",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Negra Valentina 370 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97339000061_1.jpg",
+    "sku": "97339000061",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Mini Tajin 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148101010_1.jpg",
+    "sku": "633148101010",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde La Costeña 475 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017004683_1.jpg",
+    "sku": "7501017004683",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Guacamole Herdez 445 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003105448_1.jpg",
+    "sku": "7501003105448",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Pasilla San Lazaro 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088940262_1.jpg",
+    "sku": "7501088940262",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas San Marcos 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023311058_1.jpg",
+    "sku": "7501023311058",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Guajillo Tajin 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148311037_1.jpg",
+    "sku": "633148311037",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Poblano Con Cacao Listo Para Servir Dona Maria 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003100177_1.jpg",
+    "sku": "7501003100177",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Catsup Sin Azucar Clemente Jacques 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052472492_1.jpg",
+    "sku": "7501052472492",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Rojo Listo Para Servir Doña Maria 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003100085_1.jpg",
+    "sku": "7501003100085",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Roja Para Enchiladas La Costeña 420 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017042098_1.jpg",
+    "sku": "7501017042098",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Morita San Lazaro 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088940248_1.jpg",
+    "sku": "7501088940248",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros La Costeña 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017043460_1.jpg",
+    "sku": "7501017043460",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Ancho Bueno 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501379190000_1.jpg",
+    "sku": "7501379190000",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas Clemente Jacques 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476018_1.jpg",
+    "sku": "7501052476018",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Clásica Bufalo 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003393050_1.jpg",
+    "sku": "7501003393050",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Macha Chile Morita Don Emilio 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007498120_1.jpg",
+    "sku": "7503007498120",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Tatemada La Costeña 475 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017042609_1.jpg",
+    "sku": "7501017042609",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chile Serrano Gourmet La Costeña 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017051854_1.jpg",
+    "sku": "7501017051854",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Ancho Verde Valle 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501071304576_1.jpg",
+    "sku": "7501071304576",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Pasilla Sin Cabo Intalmesa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326900068_1.jpg",
+    "sku": "7500326900068",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Chipotle San Lazaro 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088940217_1.jpg",
+    "sku": "7501088940217",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Tipo Guacamole Herdez 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003105431_1.jpg",
+    "sku": "7501003105431",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados En Trozos San Marcos 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023319047_1.jpg",
+    "sku": "7501023319047",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Ancho San Lazaro 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088940187_1.jpg",
+    "sku": "7501088940187",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Del Monte 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75014469_1.jpg",
+    "sku": "75014469",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Taquera Herdez 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003127587_1.jpg",
+    "sku": "7501003127587",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chipotle Adobo Sin Semilla Lucero Chipotles Adobados 460 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052486178_1.jpg",
+    "sku": "7501052486178",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Extra Picante El Yucateco 120 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017660223_1.jpg",
+    "sku": "7501017660223",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Taquera Herdez 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003127556_1.jpg",
+    "sku": "7501003127556",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Zanahorias En Escabeche Del Monte 390 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006516142_1.jpg",
+    "sku": "7501006516142",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Picados La Costeña 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017040681_1.jpg",
+    "sku": "7501017040681",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Rajas De Jalapeño En Escabeche Golden Hills 215 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016718_1.jpg",
+    "sku": "7506409016718",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Rojo En Pasta Doña Maria 235 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003150233_1.jpg",
+    "sku": "7501003150233",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Picados La Costeña 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017006212_1.jpg",
+    "sku": "7501017006212",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chipotle San Marcos 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023348245_1.jpg",
+    "sku": "7501023348245",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile De Arbol Verde Valle 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501071304545_1.jpg",
+    "sku": "7501071304545",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante De Chile Habanero Rojo Lol Tun 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501037217179_1.jpg",
+    "sku": "7501037217179",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Heinz 390 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/608875007072_1.jpg",
+    "sku": "608875007072",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Chilaquiles Rojos Dona Chonita 410 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017074068_1.jpg",
+    "sku": "7501017074068",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chipotle En Escabeche Lucero Chipotles En Escabeche 460 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052486208_1.jpg",
+    "sku": "7501052486208",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Lucero 270 G Lucero 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052486307_1.jpg",
+    "sku": "7501052486307",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas San Marcos 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023311034_1.jpg",
+    "sku": "7501023311034",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Arriera La Costeña 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005956_1.jpg",
+    "sku": "7501017005956",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Tabasco Tabasco 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210660298_1.jpg",
+    "sku": "11210660298",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Huichol 190 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/12957100016_1.jpg",
+    "sku": "12957100016",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pimiento Morron San Miguel 185 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/24456006997_1.jpg",
+    "sku": "24456006997",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Largos Gueros Lol Tun 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000208573_1.jpg",
+    "sku": "7503000208573",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Clemente Jacques 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476360_1.jpg",
+    "sku": "7501052476360",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros Del Monte 205 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006536683_1.jpg",
+    "sku": "7501006536683",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Guacamole Picante Herdez 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003100917_1.jpg",
+    "sku": "7501003100917",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas Rojas La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005055_1.jpg",
+    "sku": "7501017005055",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Original Hunt'S 305 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75081898_1.jpg",
+    "sku": "75081898",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Redhot Wings Franks 354 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41500840260_1.jpg",
+    "sku": "41500840260",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Casera Picante Herdez 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003100115_1.jpg",
+    "sku": "7501003100115",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Golden Hills 215 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016756_1.jpg",
+    "sku": "7506409016756",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Roja Tatemada Y Martajada Herdez 440 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003105202_1.jpg",
+    "sku": "7501003105202",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Mexicana Casera La Costeña 475 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017004676_1.jpg",
+    "sku": "7501017004676",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Tatemada Y Martajada Herdez 440 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003105196_1.jpg",
+    "sku": "7501003105196",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros La Costeña 780 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003006_1.jpg",
+    "sku": "7501017003006",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Almendrado Dona Maria 235 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003108395_1.jpg",
+    "sku": "7501003108395",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile De Arbol Tajin 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148311020_1.jpg",
+    "sku": "633148311020",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados En Trozos La Costeña 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017051281_1.jpg",
+    "sku": "7501017051281",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Güeros En Escabeche Golden Hills 250 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016763_1.jpg",
+    "sku": "7506409016763",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Picor Botanero Yaya 325 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148101522_1.jpg",
+    "sku": "633148101522",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Taquera Del Monte 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75014452_1.jpg",
+    "sku": "75014452",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Serranos Toreados En Rodajas La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017051489_1.jpg",
+    "sku": "7501017051489",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Macha Chile De Arbol Don Emilio 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007498151_1.jpg",
+    "sku": "7503007498151",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Verde Doña Chonita La Costeña 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76397007700_1.jpg",
+    "sku": "76397007700",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Negra La Costeña 360 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017043255_1.jpg",
+    "sku": "7501017043255",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chamoy Con Limon Tajin 475 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148100617_1.jpg",
+    "sku": "633148100617",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Chipotle Doña Chonita La Costeña 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76397007809_1.jpg",
+    "sku": "76397007809",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Verde En Pasta Dona Maria 235 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003149138_1.jpg",
+    "sku": "7501003149138",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros Clemente Jacques 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476308_1.jpg",
+    "sku": "7501052476308",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Cholula 60 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/49733000062_1.jpg",
+    "sku": "49733000062",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Rajas De Jalapeños En Escabeche Golden Hills 380 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016725_1.jpg",
+    "sku": "7506409016725",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Pasilla Tajin 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148311044_1.jpg",
+    "sku": "633148311044",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Cerdo Chata 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023507963_1.jpg",
+    "sku": "7501023507963",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Del Primo 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/790208301008_1.jpg",
+    "sku": "790208301008",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Adobo Doña Chonita La Costeña 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76397007601_1.jpg",
+    "sku": "76397007601",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Mexicana Casera La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005079_1.jpg",
+    "sku": "7501017005079",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Verde De Chile Habanero El Yucateco 120 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017660025_1.jpg",
+    "sku": "7501017660025",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Clásica Bufalo 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003393067_1.jpg",
+    "sku": "7501003393067",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Verde Listo Para Servir Dona Maria 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003100191_1.jpg",
+    "sku": "7501003100191",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Casera Arriera La Costeña 475 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017004348_1.jpg",
+    "sku": "7501017004348",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile De Arbol San Lazaro 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088940194_1.jpg",
+    "sku": "7501088940194",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Para Nachos Clemente Jacques 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476117_1.jpg",
+    "sku": "7501052476117",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Liquida Tajin 475 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148100112_1.jpg",
+    "sku": "633148100112",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chamoy Monk Fruit Chilito Flama Susalia 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019831052_1.jpg",
+    "sku": "7503019831052",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Para Nachos Clemente Jacques 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476100_1.jpg",
+    "sku": "7501052476100",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tomate Con Albahaca Rummo 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8008343299671_1.jpg",
+    "sku": "8008343299671",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Líquida Bufalo 260 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003303639_1.jpg",
+    "sku": "7501003303639",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Dulces En Trozo Gourmet Clemente Jacques 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052478319_1.jpg",
+    "sku": "7501052478319",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pimiento Morron Serpis 185 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410344804028_1.jpg",
+    "sku": "8410344804028",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros La Costeña 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017051328_1.jpg",
+    "sku": "7501017051328",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Rajas De Jalapeño En Escabeche Golden Hills 105 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016701_1.jpg",
+    "sku": "7506409016701",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Carne Horneada De Cerdo Spam 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37600189095_1.jpg",
+    "sku": "37600189095",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Guajillo Catarinos 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501020300024_1.jpg",
+    "sku": "7501020300024",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante De Chile Habanero Verde Lol Tun 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501037217223_1.jpg",
+    "sku": "7501037217223",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Carne Al Pastor Chata 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023508540_1.jpg",
+    "sku": "7501023508540",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas Clemente Jacques 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476025_1.jpg",
+    "sku": "7501052476025",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Para Nachos La Costeña 820 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003075_1.jpg",
+    "sku": "7501017003075",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pimiento Morron Tiras Aviles 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502277101129_1.jpg",
+    "sku": "7502277101129",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Pollo Chata 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023507161_1.jpg",
+    "sku": "7501023507161",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Miel Hunt'S 620 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006584042_1.jpg",
+    "sku": "7501006584042",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Guacamole Habanero Loma Linda 290 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473178_1.jpg",
+    "sku": "7501052473178",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chipotle Herdez 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003127785_1.jpg",
+    "sku": "7501003127785",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Chipotle La Costeña 145 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017006045_1.jpg",
+    "sku": "7501017006045",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Carne De Cerdo Deshebrada Bbq Chata 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023511649_1.jpg",
+    "sku": "7501023511649",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile De Arbol Catarinos 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501020300055_1.jpg",
+    "sku": "7501020300055",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros Clemente Jacques 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476315_1.jpg",
+    "sku": "7501052476315",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Alitas Hunt'S 550 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006505689_1.jpg",
+    "sku": "7501006505689",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados Enteros Del Monte 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006563535_1.jpg",
+    "sku": "7501006563535",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante De Chile Habanero Caribeña El Yucateco 120 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017660230_1.jpg",
+    "sku": "7501017660230",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chamoy Chilerito 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/647541022025_1.jpg",
+    "sku": "647541022025",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Cerdo Chata 370 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023507970_1.jpg",
+    "sku": "7501023507970",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Serranos Enteros La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005017_1.jpg",
+    "sku": "7501017005017",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Rojo Dona Maria 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003150219_1.jpg",
+    "sku": "7501003150219",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Mexicana Verde La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005123_1.jpg",
+    "sku": "7501017005123",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Negra Huichol 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/12957100085_1.jpg",
+    "sku": "12957100085",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Original Sweet Baby Rays 510 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/13409518298_1.jpg",
+    "sku": "13409518298",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapenos En Rajas Clemente Jacques 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476063_1.jpg",
+    "sku": "7501052476063",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Ancho Tajin 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148311013_1.jpg",
+    "sku": "633148311013",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Guacamole Picante Herdez 440 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003100849_1.jpg",
+    "sku": "7501003100849",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pozole Rojo La Costeña 810 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003648_1.jpg",
+    "sku": "7501017003648",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Jalapeño Tabasco 60 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210009387_1.jpg",
+    "sku": "11210009387",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Mañanera Gavilla 360 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000634303_1.jpg",
+    "sku": "7503000634303",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Roja De Chile Habanero El Yucateco 240 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017660216_1.jpg",
+    "sku": "7501017660216",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Taquera Roja La Costeña 475 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017004706_1.jpg",
+    "sku": "7501017004706",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Y Limon En Polvo La Fina 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/34587090468_1.jpg",
+    "sku": "34587090468",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Rojo Doña Chonita La Costeña 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76397007656_1.jpg",
+    "sku": "76397007656",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Pavo Sinaloa 205 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502277100931_1.jpg",
+    "sku": "7502277100931",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Habaneros En Rajas Lol Tun 238 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501037217018_1.jpg",
+    "sku": "7501037217018",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas Rojas La Costeña 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017006069_1.jpg",
+    "sku": "7501017006069",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Clasica Bufalo 1000 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003393081_1.jpg",
+    "sku": "7501003393081",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pozole Blanco La Costeña 810 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003631_1.jpg",
+    "sku": "7501017003631",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Carnitas De Cerdo Chata 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023507574_1.jpg",
+    "sku": "7501023507574",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Rajas De Jalapeños En Escabeche Golden Hills 800 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016732_1.jpg",
+    "sku": "7506409016732",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Toreados Nachos Rojos La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017051496_1.jpg",
+    "sku": "7501017051496",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Cerdo Sinaloa 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503006097416_1.jpg",
+    "sku": "7503006097416",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Guacamole Limon Clemente Jacques 355 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473567_1.jpg",
+    "sku": "7501052473567",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Chipotles Adobados En Escabeche San Marcos 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023318149_1.jpg",
+    "sku": "7501023318149",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Picados La Costeña 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017003181_1.jpg",
+    "sku": "7501017003181",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pimiento Morron Campo Amor 390 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501108101819_1.jpg",
+    "sku": "7501108101819",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chicharron De Cerdo Chata 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023511212_1.jpg",
+    "sku": "7501023511212",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Soya Chata 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023507154_1.jpg",
+    "sku": "7501023507154",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Roja De Chile Habanero El Yucateco 120 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017660018_1.jpg",
+    "sku": "7501017660018",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tomate Arabbiata Rummo 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8008343299688_1.jpg",
+    "sku": "8008343299688",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Tatemada Verde Herdez 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003110053_1.jpg",
+    "sku": "7501003110053",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Jalapeño Verde En Rodajas Tatemado La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017052196_1.jpg",
+    "sku": "7501017052196",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Con Chocholate La Costeña 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017052158_1.jpg",
+    "sku": "7501017052158",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Cerdo Sinaloa 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502277101051_1.jpg",
+    "sku": "7502277101051",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Muy Picante La Botanera 370 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024085990_1.jpg",
+    "sku": "7503024085990",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Guacamole Con Habanero Zaaschila 265 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817122651_1.jpg",
+    "sku": "636817122651",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Habaneros Molidos Clemente Jacques 220 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473437_1.jpg",
+    "sku": "7501052473437",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Alioli Montealbor Frasco 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8422061009488_1.jpg",
+    "sku": "8422061009488",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bolognesa Panzani 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3038354210803_1.jpg",
+    "sku": "3038354210803",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Mayakut De Chile Habanero El Yucateco 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017660094_1.jpg",
+    "sku": "7501017660094",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Adobo Listo Para Servir Dona Maria 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003100160_1.jpg",
+    "sku": "7501003100160",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Redhot Original Franks 354 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41500840253_1.jpg",
+    "sku": "41500840253",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chipotle Cremosa Zaaschila 265 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817702655_1.jpg",
+    "sku": "636817702655",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chimichurri Loma Linda 315 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326376856_1.jpg",
+    "sku": "7500326376856",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Tamazula 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97339000085_1.jpg",
+    "sku": "97339000085",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Sriracha Tabasco 256 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210697003_1.jpg",
+    "sku": "11210697003",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Serranos Enteros La Costeña 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017004010_1.jpg",
+    "sku": "7501017004010",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Valentina 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97339010015_1.jpg",
+    "sku": "97339010015",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Guacamole Serrano Clemente Jacques 355 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473574_1.jpg",
+    "sku": "7501052473574",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Guajillo Molido Intalmesa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326891366_1.jpg",
+    "sku": "7500326891366",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Botanera Mix Chilerito 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/647541070026_1.jpg",
+    "sku": "647541070026",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chile De Arbol Zaaschila 265 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817202650_1.jpg",
+    "sku": "636817202650",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Serranos Nachos La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005864_1.jpg",
+    "sku": "7501017005864",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Spicy Red Hot Franks 575 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003306616_1.jpg",
+    "sku": "7501003306616",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chamoy La Anita 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848330044_1.jpg",
+    "sku": "11848330044",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Habanero Tatemado Gavilla 360 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529255_1.jpg",
+    "sku": "7503027529255",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Botanera Zaaschila 265 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817242656_1.jpg",
+    "sku": "636817242656",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Jalapeño Intenso Gavilla 360 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503018274485_1.jpg",
+    "sku": "7503018274485",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Alitas Aviles 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502277100115_1.jpg",
+    "sku": "7502277100115",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile De Arbol Molido Intalmesa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326891342_1.jpg",
+    "sku": "7500326891342",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapenos Enteros San Marcos 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023310044_1.jpg",
+    "sku": "7501023310044",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Habanera Huichol 190 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/12957101013_1.jpg",
+    "sku": "12957101013",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros En Escabeche Golden Hills 380 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016695_1.jpg",
+    "sku": "7506409016695",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Serranos Toreados La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017051472_1.jpg",
+    "sku": "7501017051472",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chipotle Tabasco 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210007703_1.jpg",
+    "sku": "11210007703",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Habanero Tatemado Roja La Anita 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848123189_1.jpg",
+    "sku": "11848123189",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Molidos Clemente Jacques 220 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473406_1.jpg",
+    "sku": "7501052473406",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Ajo Don Emilio 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007498144_1.jpg",
+    "sku": "7503007498144",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Carne Horneada De Cerdo Y De Pollo Spam 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37600400701_1.jpg",
+    "sku": "37600400701",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Guacamole Habanero Clemente Jacques 355 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473550_1.jpg",
+    "sku": "7501052473550",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Habanera La Costeña 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017085644_1.jpg",
+    "sku": "7501017085644",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Pasilla Catarinos 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501020300048_1.jpg",
+    "sku": "7501020300048",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Aguacate Y Habanero Patricia Quintana Gavilla 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529248_1.jpg",
+    "sku": "7503027529248",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Habanero Tatemado Verde La Anita 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848123196_1.jpg",
+    "sku": "11848123196",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Serrano Smp 355 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463271281_1.jpg",
+    "sku": "7500463271281",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Chipotle Hunt'S 305 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75081881_1.jpg",
+    "sku": "75081881",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Guacamole Zaaschila 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817114250_1.jpg",
+    "sku": "636817114250",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Marinador De Pastor La Anita 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848123011_1.jpg",
+    "sku": "11848123011",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pipian Listo Para Servir Dona Maria 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003100153_1.jpg",
+    "sku": "7501003100153",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Negra Con Chile Chiltepin La Anita 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848124131_1.jpg",
+    "sku": "11848124131",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Achiote Liquido Para Adobo La Anita 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848125763_1.jpg",
+    "sku": "11848125763",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Gravy De Res Williams 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503008648203_1.jpg",
+    "sku": "7503008648203",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Casera Con Chile Habanero Herdez 544 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003107985_1.jpg",
+    "sku": "7501003107985",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tres Chiles Gavilla 360 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000634327_1.jpg",
+    "sku": "7503000634327",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Barbacoa De Res El Gallo Giro 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944009656_1.jpg",
+    "sku": "739944009656",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Rojo La Costeña 235 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017005369_1.jpg",
+    "sku": "7501017005369",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chipotle Cremosa Zaaschila 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817014253_1.jpg",
+    "sku": "636817014253",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Con Pollo La Costeña 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017052370_1.jpg",
+    "sku": "7501017052370",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Botanera Black Zaaschila 265 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817232657_1.jpg",
+    "sku": "636817232657",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Casera Con Habanero La Costeña 475 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017043156_1.jpg",
+    "sku": "7501017043156",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chamoy Chilerito 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/647541022032_1.jpg",
+    "sku": "647541022032",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Chilokia 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502262390156_1.jpg",
+    "sku": "7502262390156",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile En Polvo Chilito La Costeña 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017043385_1.jpg",
+    "sku": "7501017043385",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Yo Mamas 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850008833120_1.jpg",
+    "sku": "850008833120",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Guacamole Más Sartén Herdez 885 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003117090_1.jpg",
+    "sku": "7501003117090",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños En Rajas La Costeña 2800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017002023_1.jpg",
+    "sku": "7501017002023",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros Clemente Jacques 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476209_1.jpg",
+    "sku": "7501052476209",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pollo En Mole La Sierra 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052488004_1.jpg",
+    "sku": "7501052488004",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Buffalo Ranch Wings Franks 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41500010694_1.jpg",
+    "sku": "41500010694",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Casera Habanero Zaaschila 255 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817602658_1.jpg",
+    "sku": "636817602658",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Buffalo Yo Mamas 330 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850008833137_1.jpg",
+    "sku": "850008833137",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Clemente Jacques 370 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473505_1.jpg",
+    "sku": "7501052473505",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Habaneros En Rajas Lol Tun 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501037217155_1.jpg",
+    "sku": "7501037217155",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiltepin Susalia Susalia Extra Picoso 195 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019831069_1.jpg",
+    "sku": "7503019831069",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Brava Montealbor Frasco 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8422061009389_1.jpg",
+    "sku": "8422061009389",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chingona De Habanero Lol Tun Botella 210 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000208634_1.jpg",
+    "sku": "7503000208634",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Con Limon Huichol 190 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/12957100054_1.jpg",
+    "sku": "12957100054",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Picor Extremo Yaya 325 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148101539_1.jpg",
+    "sku": "633148101539",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Piquin En Polvo Señor Piquin 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024544237_1.jpg",
+    "sku": "7503024544237",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Cochinita Pibil La Sierra 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052488011_1.jpg",
+    "sku": "7501052488011",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Pesto Bella Sun Lucy 241 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/35342600380_1.jpg",
+    "sku": "35342600380",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Tamazula 140 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97339000016_1.jpg",
+    "sku": "97339000016",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chimichurri Clasico Escosa 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501076111179_1.jpg",
+    "sku": "7501076111179",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Arbol Martajada Lol Tun 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000208474_1.jpg",
+    "sku": "7503000208474",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tomate Tuscanini 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/710069312104_1.jpg",
+    "sku": "710069312104",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tomate Machacado Tuscanini 700 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/710069312128_1.jpg",
+    "sku": "710069312128",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Huichol 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/12957100078_1.jpg",
+    "sku": "12957100078",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante De Chile Habanero La Anita 120 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848205717_1.jpg",
+    "sku": "11848205717",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante De Chile Habanero Verde La Anita 120 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848425726_1.jpg",
+    "sku": "11848425726",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros San Marcos 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023310037_1.jpg",
+    "sku": "7501023310037",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros Clemente Jacques 780 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476223_1.jpg",
+    "sku": "7501052476223",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Jalapeño Rojo En Rodajas Tatemado La Costeña 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017050000_1.jpg",
+    "sku": "7501017050000",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Habanero Hunt'S 305 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75081874_1.jpg",
+    "sku": "75081874",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Honey Sweet Baby Rays 510 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/13409518311_1.jpg",
+    "sku": "13409518311",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante De Chile Habanero Verde La Anita 230 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848255729_1.jpg",
+    "sku": "11848255729",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Mariscos Valentina 370 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/97339000207_1.jpg",
+    "sku": "97339000207",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Ancho Catarinos 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501020300017_1.jpg",
+    "sku": "7501020300017",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Cerdo Sinaloa 410 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503006097126_1.jpg",
+    "sku": "7503006097126",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Mole Almendrado La Costeña 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017052141_1.jpg",
+    "sku": "7501017052141",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Lista Para Guisados Guajillo Veggie Mix 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026441503_1.jpg",
+    "sku": "7503026441503",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Barbacoa La Sierra 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052488028_1.jpg",
+    "sku": "7501052488028",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pasta De Pimiento Rojo Dom Duarte Frasco 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5608771082116_1.jpg",
+    "sku": "5608771082116",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chata Cochinita Pibil De Soya Chata 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023510864_1.jpg",
+    "sku": "7501023510864",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros San Marcos 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023310020_1.jpg",
+    "sku": "7501023310020",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Cochinita Pibil El Gallo Giro 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944010515_1.jpg",
+    "sku": "739944010515",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bolonesa Las Coronas 420 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437006098236_1.jpg",
+    "sku": "8437006098236",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chile Jalapeño El Yucateco 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017660131_1.jpg",
+    "sku": "7501017660131",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Habanero Güera 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007829245_1.jpg",
+    "sku": "7503007829245",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Taquera Clemente Jacques 370 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473529_1.jpg",
+    "sku": "7501052473529",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros En Escabeche Golden Hills 780 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409016688_1.jpg",
+    "sku": "7506409016688",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Hoja De Aguacate Deshidratada Mi Alma 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503031887945_1.jpg",
+    "sku": "7503031887945",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Ajo Tabasco 148 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210007352_1.jpg",
+    "sku": "11210007352",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chamoy Mucamoy 285 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007452207_1.jpg",
+    "sku": "7503007452207",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chile Habanero Tatemado Clemente Jacques 370 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052487069_1.jpg",
+    "sku": "7501052487069",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Botanera Snack Zaaschila 265 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817292651_1.jpg",
+    "sku": "636817292651",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante La Costeña 145 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017006038_1.jpg",
+    "sku": "7501017006038",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Pasilla Molido Intalmesa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326891373_1.jpg",
+    "sku": "7500326891373",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Lista Para Guisados Morita Veggie Mix 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026441534_1.jpg",
+    "sku": "7503026441534",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Botanera Muy Picante La Botanera 1000 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503035555253_1.jpg",
+    "sku": "7503035555253",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Ancho Molido Intalmesa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326891359_1.jpg",
+    "sku": "7500326891359",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Habaneros En Rajas La Costeña 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017051243_1.jpg",
+    "sku": "7501017051243",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Cerdo El Gallo Giro 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944012168_1.jpg",
+    "sku": "739944012168",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Paquete De Salsas Picante Tabasco 3 Pack 180 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502275147099_1.jpg",
+    "sku": "7502275147099",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Pesto A La Genovesa Rummo 185 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8008343279963_1.jpg",
+    "sku": "8008343279963",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante De Chile Habanero Roja La Anita 230 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848255736_1.jpg",
+    "sku": "11848255736",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio La Costeña 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017052356_1.jpg",
+    "sku": "7501017052356",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Habanero Biani 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326338175_1.jpg",
+    "sku": "7500326338175",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tamarindo Biani 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326338106_1.jpg",
+    "sku": "7500326338106",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chamoy Con Monkfruit Burchers 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026572689_1.jpg",
+    "sku": "7503026572689",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Amarilla De Chile Habanero Chimay 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500465245624_1.jpg",
+    "sku": "7500465245624",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Soya Altamar 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503006097478_1.jpg",
+    "sku": "7503006097478",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pimiento Pepus 260 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8427230991755_1.jpg",
+    "sku": "8427230991755",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Sweet & Spicy Tabasco 256 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210694002_1.jpg",
+    "sku": "11210694002",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Catsup Sin Sal Heinz 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/13000008976_1.jpg",
+    "sku": "13000008976",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Macha Chile Morita La Villana 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/865359000404_1.jpg",
+    "sku": "865359000404",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Taquera Güera 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007829337_1.jpg",
+    "sku": "7503007829337",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Carne De Cerdo Deshebrada Con Salsa Bbq Jm Foods 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944012137_1.jpg",
+    "sku": "739944012137",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Gravy De Pavo Williams 51 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503008648227_1.jpg",
+    "sku": "7503008648227",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Habanero Flamas Zaaschila 265 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817262654_1.jpg",
+    "sku": "636817262654",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Mango Habanero Zaaschila 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817074257_1.jpg",
+    "sku": "636817074257",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Alitas Pimienta Limón Aviles 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502277101181_1.jpg",
+    "sku": "7502277101181",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Papas Fritas Dom Duarte Frasco 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5608771401085_1.jpg",
+    "sku": "5608771401085",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Habanero Bufalo 144 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003104489_1.jpg",
+    "sku": "7501003104489",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Almendra Natural La Colina 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/785365940856_1.jpg",
+    "sku": "785365940856",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Hickory And Brown Sugar Sweet Baby Rays 510 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/13409518304_1.jpg",
+    "sku": "13409518304",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Buffalo Win Sweet Sweet Baby Rays 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/13409518359_1.jpg",
+    "sku": "13409518359",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chipotle Güera Picante Papera 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007829238_1.jpg",
+    "sku": "7503007829238",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tomate Rodolfi 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8008825015409_1.jpg",
+    "sku": "8008825015409",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Guacamole Herdez 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003112811_1.jpg",
+    "sku": "7501003112811",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Lista Para Guisados Pasilla Veggie Mix 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026441527_1.jpg",
+    "sku": "7503026441527",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chicharron En Salsa Verde El Gallo Giro 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944011246_1.jpg",
+    "sku": "739944011246",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Habaneros Entero La Costeña 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017051236_1.jpg",
+    "sku": "7501017051236",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Alitas Tabasco Tabasco 256 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210692008_1.jpg",
+    "sku": "11210692008",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Habanero Tabasco 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210125209_1.jpg",
+    "sku": "11210125209",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Para Alitas Chilokia 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503018256160_1.jpg",
+    "sku": "7503018256160",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Carne De Res Deshebrada Con Salsa Bbq Jm Foods 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944012144_1.jpg",
+    "sku": "739944012144",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros Clemente Jacques 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052476216_1.jpg",
+    "sku": "7501052476216",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Cochinita Pibil La Costeña 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017052363_1.jpg",
+    "sku": "7501017052363",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Lista Para Guisados Adobo Veggie Mix 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026441510_1.jpg",
+    "sku": "7503026441510",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Vinagreta Dom Duarte Frasco 255 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5608771401153_1.jpg",
+    "sku": "5608771401153",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chimichurri Picante Escosa 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501076111186_1.jpg",
+    "sku": "7501076111186",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De 7 Chiles Chicoro 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022845053_1.jpg",
+    "sku": "7503022845053",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Jitomate Con Poro D Mane 490 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011114153_1.jpg",
+    "sku": "7503011114153",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Pasta Pasta Casa Medrano 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436012967505_1.jpg",
+    "sku": "8436012967505",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Negra De Chile Habanero Chimay 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500465245617_1.jpg",
+    "sku": "7500465245617",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Tampico Extra Picante Bufalo 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003393111_1.jpg",
+    "sku": "7501003393111",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Adobo Chipotle Gavilla 360 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529026_1.jpg",
+    "sku": "7503027529026",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Serrano Crujiente La Villana 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850012039181_1.jpg",
+    "sku": "850012039181",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Jalapeños Enteros La Costeña 2800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017002009_1.jpg",
+    "sku": "7501017002009",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Crema De Trufa Negra Zaphron 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503023549417_1.jpg",
+    "sku": "7503023549417",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chilpotle Líquida Bufalo 260 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003304193_1.jpg",
+    "sku": "7501003304193",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Lista Para Guisados Chipotle Veggie Mix 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026441497_1.jpg",
+    "sku": "7503026441497",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Macha Chile De Arbol La Villana 226 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850012039167_1.jpg",
+    "sku": "850012039167",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Maya Kut Kan Negra La Anita 145 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848123356_1.jpg",
+    "sku": "11848123356",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Adobo Ciruela Gavilla 360 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529033_1.jpg",
+    "sku": "7503027529033",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Blanca Smp 355 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463271250_1.jpg",
+    "sku": "7500463271250",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bufalo Tabasco 148 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210002500_1.jpg",
+    "sku": "11210002500",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Aguachile Smp 355 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463271267_1.jpg",
+    "sku": "7500463271267",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Gourmet Habanero Zaaschila 256 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817202506_1.jpg",
+    "sku": "636817202506",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Louisiana La Anita 177 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848123295_1.jpg",
+    "sku": "11848123295",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Verde De Chile Habanero Chimay 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500465245631_1.jpg",
+    "sku": "7500465245631",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Redhot Extrahot Wings Franks 354 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41500799537_1.jpg",
+    "sku": "41500799537",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Sofrito De Tomate Casa Medrano 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436012967499_1.jpg",
+    "sku": "8436012967499",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Largos Gueros San Marcos 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023314028_1.jpg",
+    "sku": "7501023314028",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chilli En Aceite De Oliva Dom Duarte Frasco 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5608771086121_1.jpg",
+    "sku": "5608771086121",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Clásica Extrapicante Bufalo Botella 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003302199_1.jpg",
+    "sku": "7501003302199",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Mango Habanero Biani 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462233976_1.jpg",
+    "sku": "7500462233976",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante De Chile Habanero Roja La Anita 120 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848425733_1.jpg",
+    "sku": "11848425733",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tres Quesos Zaaschila 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/636817044250_1.jpg",
+    "sku": "636817044250",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Con Sal Y Limon Chilin Polin Escosa 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501076114682_1.jpg",
+    "sku": "7501076114682",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Papas Güera Picante 3 Chiles Seca 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007829184_1.jpg",
+    "sku": "7503007829184",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Habanero Rojo La Costeña 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017006410_1.jpg",
+    "sku": "7501017006410",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Rajas Rojas Adobadas San Marcos 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023312079_1.jpg",
+    "sku": "7501023312079",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Habanero Tay Gourmet 148 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019783146_1.jpg",
+    "sku": "7503019783146",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tomate Sofrito Tapas Ferrer 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411026014964_1.jpg",
+    "sku": "8411026014964",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Trufa Negra Sabatino Tartufi 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8054615332027_1.jpg",
+    "sku": "8054615332027",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Gravy De Pollo Campbells 298 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51000025777_1.jpg",
+    "sku": "51000025777",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Habanero Verde La Costeña 145 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501017006403_1.jpg",
+    "sku": "7501017006403",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chilorio De Pollo Avilés Sinaloa 215 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502277101716_1.jpg",
+    "sku": "7502277101716",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bolognesa Oro De España 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436017211740_1.jpg",
+    "sku": "8436017211740",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Pimienta Ahumada Kuhne 235 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/40198651_1.jpg",
+    "sku": "40198651",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tamarindo Biani 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326338144_1.jpg",
+    "sku": "7500326338144",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo La Anita 159 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848245508_1.jpg",
+    "sku": "11848245508",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Escorpion Tabasco 160 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210008557_1.jpg",
+    "sku": "11210008557",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Mojo Picon Montealbor Frasco 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8422061008603_1.jpg",
+    "sku": "8422061008603",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Carne Con Tabasco A-1 283 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/54400012774_1.jpg",
+    "sku": "54400012774",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Pasta Bella Sun Lucy 708 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/35342630103_1.jpg",
+    "sku": "35342630103",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Parrillera Güera 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007829290_1.jpg",
+    "sku": "7503007829290",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Piquin Limon Legendaria 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464125002_1.jpg",
+    "sku": "7500464125002",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Taquera Güera 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007829306_1.jpg",
+    "sku": "7503007829306",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Lomo De Cerdo Dolores 250 G Dolores 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501045404882_1.jpg",
+    "sku": "7501045404882",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Tomate Arrabiata Bella Italia 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8020312003041_1.jpg",
+    "sku": "8020312003041",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Frambuesa Con Chipotle Tabasco 148 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11210008205_1.jpg",
+    "sku": "11210008205",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Gravy De Champiñon Campbells 298 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51000025555_1.jpg",
+    "sku": "51000025555",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Alitas Habanero Aviles 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502277101174_1.jpg",
+    "sku": "7502277101174",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Roja De Chile Habanero Chimay 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500465245600_1.jpg",
+    "sku": "7500465245600",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Sazonadora De Pollo Dom Duarte Frasco 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5608771080112_1.jpg",
+    "sku": "5608771080112",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Seca De Ajo Y Cebolla Con Trufa Crunchy Trucho 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500627000719_1.jpg",
+    "sku": "7500627000719",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Verde Con Chile Habanero Y Chile P De La Viuda Verde 150 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503044354014_1.jpg",
+    "sku": "7503044354014",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Asado De Puerco El Gallo Giro 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944010508_1.jpg",
+    "sku": "739944010508",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chile Jalapeño Crujiente La Villana 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850012039174_1.jpg",
+    "sku": "850012039174",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Chiles Habaneros Rodajas Clemente Jacques 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052478333_1.jpg",
+    "sku": "7501052478333",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pack Salsa Y 2 Vasos Tequileros Cholula 153 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501003116567_1.jpg",
+    "sku": "7501003116567",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Champiñones Con Trufa Giuliano Tartufi 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8025386000170_1.jpg",
+    "sku": "8025386000170",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Pimientos Dom Duarte Frasco 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5608771085117_1.jpg",
+    "sku": "5608771085117",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Jamaica Se Me Chispotió 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501116101542_1.jpg",
+    "sku": "7501116101542",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Mango Se Me Chispotió 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501116101559_1.jpg",
+    "sku": "7501116101559",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Guacamole Serrano Grileros Botella 260 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024544398_1.jpg",
+    "sku": "7503024544398",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Italiana Clasica D Mane 490 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011114139_1.jpg",
+    "sku": "7503011114139",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Carne De Cerdo Y Pollo Hot And Spicy Spam 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37600221214_1.jpg",
+    "sku": "37600221214",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pollo Bañado En Salsa Bufalo Jm Foods 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944012151_1.jpg",
+    "sku": "739944012151",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Bbq Habanero Hunt'S 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75064082_1.jpg",
+    "sku": "75064082",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Jalapeño Rojo Trucho 286 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500627000627_1.jpg",
+    "sku": "7500627000627",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Habanero Con Chipotle La Anita 120 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848124018_1.jpg",
+    "sku": "11848124018",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Habanero Tatemado Pq Gavilla 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529958_1.jpg",
+    "sku": "7503027529958",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Negra Especial Legendaria 350 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464125019_1.jpg",
+    "sku": "7500464125019",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Para Alitas Chilokia 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502262390200_1.jpg",
+    "sku": "7502262390200",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Furiosa La Anita 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/11848126319_1.jpg",
+    "sku": "11848126319",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Arrabiata D Mane 490 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011114146_1.jpg",
+    "sku": "7503011114146",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chimichurri Chicoro 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022845008_1.jpg",
+    "sku": "7503022845008",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Con Trufa De Verano Giuliano Tartufi 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8025386000019_1.jpg",
+    "sku": "8025386000019",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Ajo Negro Kuhne - 235 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/40198644_1.jpg",
+    "sku": "40198644",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chapulín Tradición Gourmet 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022119000_1.jpg",
+    "sku": "7503022119000",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Habanero Trucho 286 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500627000764_1.jpg",
+    "sku": "7500627000764",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Habanero Chicoro 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022845039_1.jpg",
+    "sku": "7503022845039",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Jalapeño Rojo Con Trufa Negra Trucho 286 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500627000733_1.jpg",
+    "sku": "7500627000733",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Clásica Se Me Chispotió 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501116101535_1.jpg",
+    "sku": "7501116101535",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Taquera Clemente Jacques 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052473123_1.jpg",
+    "sku": "7501052473123",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Tatemada Con Ajo Grileros 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024544299_1.jpg",
+    "sku": "7503024544299",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Adobo Para Carnes El Rebozo 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020081668_1.jpg",
+    "sku": "7503020081668",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Pollo Con Papas En Salsa De Queso Dolores 285 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501045404875_1.jpg",
+    "sku": "7501045404875",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Alioli Grileros 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024544305_1.jpg",
+    "sku": "7503024544305",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Chile De Arbol Pq Gavilla 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529934_1.jpg",
+    "sku": "7503027529934",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Con Albahaca Bella Italia 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8020312003058_1.jpg",
+    "sku": "8020312003058",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Aji Panca Kuhne - 355 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/40122168_1.jpg",
+    "sku": "40122168",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa De Chile Morita Trucho 286 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500627000726_1.jpg",
+    "sku": "7500627000726",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa En Polvo Tamarindo Se Me Chispotió 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501116101566_1.jpg",
+    "sku": "7501116101566",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Extra Picante Pq Gavilla 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529941_1.jpg",
+    "sku": "7503027529941",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Habanero Y Papaya La Meridana 150 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021855053_1.jpg",
+    "sku": "7503021855053",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Napolitana Oro De España 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436017217117_1.jpg",
+    "sku": "8436017217117",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Chipotle Tay Gourmet 148 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019783139_1.jpg",
+    "sku": "7503019783139",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante De Chile Amashito Tay Gourmet 148 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019783078_1.jpg",
+    "sku": "7503019783078",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Habanero Habafuego 180 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506137700064_1.jpg",
+    "sku": "7506137700064",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Habanero Ranch Habafuego 180 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506137700095_1.jpg",
+    "sku": "7506137700095",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  },
+  {
+    "titulo": "Salsa Picante Negra La Cruz Habafuego 180 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506137700149_1.jpg",
+    "sku": "7506137700149",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas chiles y moles"
+  }
+]

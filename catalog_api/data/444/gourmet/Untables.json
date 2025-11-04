@@ -1,0 +1,499 @@
+[
+  {
+    "titulo": "Miel De Abeja Extra Virgen Tia Ofilia Organica 630 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019292570_1.jpg",
+    "sku": "7503019292570",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Cacahuate Organica Y Keto Just About Foods Cremosa 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850045609276_1.jpg",
+    "sku": "850045609276",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Cacahuate Organica Y Keto Just About Foods Crujiente 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850045609283_1.jpg",
+    "sku": "850045609283",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Dulce De Leche La Lechera 209 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475112093_1.jpg",
+    "sku": "7506475112093",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Maple Aires De Campo Organico 236 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219838328_1.jpg",
+    "sku": "7502219838328",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Cacahuate Aires De Campo Organico 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219839202_1.jpg",
+    "sku": "7502219839202",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Tia Ofilia Organica 1000 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019292372_1.jpg",
+    "sku": "7503019292372",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Tia Ofilia Organico 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019292037_1.jpg",
+    "sku": "7503019292037",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendra Maca Canela Sarais 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463241116_1.jpg",
+    "sku": "7500463241116",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mole Negro Almendrado Cocina Mestiza 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/701662010344_1.jpg",
+    "sku": "701662010344",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja De Dzidzilche Aires De Campo Organico 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219830285_1.jpg",
+    "sku": "7502219830285",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendra Morama 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020188022_1.jpg",
+    "sku": "7503020188022",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Raw Tia Ofilia Organico 330 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019292068_1.jpg",
+    "sku": "7503019292068",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mole Rojo Almendrado Cocina Mestiza 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/701662010313_1.jpg",
+    "sku": "701662010313",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Avellanas Con Cacao Nocilla 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410014477453_1.jpg",
+    "sku": "8410014477453",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mole San Pedro 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501319290012_1.jpg",
+    "sku": "7501319290012",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendra Con Matcha Sarais 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463241123_1.jpg",
+    "sku": "7500463241123",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mole Negro En Pasta El Sabor De Oaxaca 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022119598_1.jpg",
+    "sku": "7503022119598",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja Multifloral Ceimaya Organica 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462537685_1.jpg",
+    "sku": "7500462537685",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Cocada Gourmet Coro 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501022889633_1.jpg",
+    "sku": "7501022889633",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendra Sarais 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026704011_1.jpg",
+    "sku": "7503026704011",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Dulce De Leche Glorias Las Sevillanas 370 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/739944007249_1.jpg",
+    "sku": "739944007249",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Cacahuates Keto Bowl Bar 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462804398_1.jpg",
+    "sku": "7500462804398",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Cacahuate Clementina 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503030921091_1.jpg",
+    "sku": "7503030921091",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja Tsitsilche Ceimaya Organica 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462537661_1.jpg",
+    "sku": "7500462537661",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel Abeja Untable Rancho San Cayetano Organico 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007745057_1.jpg",
+    "sku": "7503007745057",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja Mezquite Ceimaya Organica 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463855481_1.jpg",
+    "sku": "7500463855481",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel Líquida Orgánica Rancho San Cayetano 570 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503007745170_1.jpg",
+    "sku": "7503007745170",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Cajeta Artesanal Quemada Naturasol 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503001750910_1.jpg",
+    "sku": "7503001750910",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Avellana Con Cacao Sarais 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463241109_1.jpg",
+    "sku": "7500463241109",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Raw Tia Ofilia Organica 660 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019292075_1.jpg",
+    "sku": "7503019292075",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Inulina De Agave Nbf Orgánico 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019799758_1.jpg",
+    "sku": "7503019799758",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendra Con Cacao Morama 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020188046_1.jpg",
+    "sku": "7503020188046",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendra Almendrina M De Mani 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502224268714_1.jpg",
+    "sku": "7502224268714",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja Mantequilla Nbf Orgánico 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019799765_1.jpg",
+    "sku": "7503019799765",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendra Justin'S 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/840379100235_1.jpg",
+    "sku": "840379100235",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Avellanas Keto Bowl Bar 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462805203_1.jpg",
+    "sku": "7500462805203",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja De Girasol Aires De Campo Organico 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219830520_1.jpg",
+    "sku": "7502219830520",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Azul Organico Vivio Foods 660 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020483837_1.jpg",
+    "sku": "7503020483837",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja Varaduz Ceimaya Organica 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462537647_1.jpg",
+    "sku": "7500462537647",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendra Con Miel Justin'S 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/894455000025_1.jpg",
+    "sku": "894455000025",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Limon Lady Catherine'S Lemonella 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501116101344_1.jpg",
+    "sku": "7501116101344",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Sabor Maple Campo Vivo Organico 345 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502236172023_1.jpg",
+    "sku": "7502236172023",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendras Keto Natural Bowl Bar 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462804381_1.jpg",
+    "sku": "7500462804381",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Nuez De La India Keto Natural Bowl Bar 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462805265_1.jpg",
+    "sku": "7500462805265",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Nbf Orgánico 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019799468_1.jpg",
+    "sku": "7503019799468",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja Mantequilla Ceimaya Organica 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462537623_1.jpg",
+    "sku": "7500462537623",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Tinto De Verano 00 Con Limon La Casera 275 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410283312240_1.jpg",
+    "sku": "8410283312240",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Azul Mayamel 510 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326348501_1.jpg",
+    "sku": "7500326348501",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Refresco De Limon Efferve 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/819538000051_1.jpg",
+    "sku": "819538000051",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Chocolate Campo Vivo Organico 345 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502236173013_1.jpg",
+    "sku": "7502236173013",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja En Panal Ceimaya Organica 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463855405_1.jpg",
+    "sku": "7500463855405",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Refresco De Limonada Rosa Efferve 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/819538000075_1.jpg",
+    "sku": "819538000075",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Refresco De Limonada Tangerina Y Lima Efferve 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/819538000235_1.jpg",
+    "sku": "819538000235",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Untable Trisabor Nucita 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088211812_1.jpg",
+    "sku": "7501088211812",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Almendras Sabor Chocolate Barney Butter 284 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/852932008094_1.jpg",
+    "sku": "852932008094",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Azul Mayamel 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326348518_1.jpg",
+    "sku": "7500326348518",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Azul Vivio Foods Organico 660 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020483851_1.jpg",
+    "sku": "7503020483851",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Malvavisco Untable Sabor Fresa Fluff 213 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/52600312755_1.jpg",
+    "sku": "52600312755",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja Enature Organico 560 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011913381_1.jpg",
+    "sku": "7503011913381",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mole Coloradito En Pasta El Sabor De Oaxaca 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022119611_1.jpg",
+    "sku": "7503022119611",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Mole Rojo El Sabor De Oaxaca 390 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026626887_1.jpg",
+    "sku": "7503026626887",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Refresco De Limon La Casera 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410283021104_1.jpg",
+    "sku": "8410283021104",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Miel De Abeja Floracion De Azahar Ceimaya Organica 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034176077_1.jpg",
+    "sku": "7503034176077",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Vainilla Campo Vivo Organico 345 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502236173006_1.jpg",
+    "sku": "7502236173006",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Refresco Naranja La Casera 1.5 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410283018005_1.jpg",
+    "sku": "8410283018005",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Inulina De Agave Natural Enature Orgánico 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021714428_1.jpg",
+    "sku": "7503021714428",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Crema De Avellanas Y Cacao Pacari Organico 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7862109277126_1.jpg",
+    "sku": "7862109277126",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Azul Mayamel Sobres 480 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326348532_1.jpg",
+    "sku": "7500326348532",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Jarabe De Agave Sabor Avellana Campo Vivo Organico 345 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502236172030_1.jpg",
+    "sku": "7502236172030",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  },
+  {
+    "titulo": "Refresco De Limon Con Granada Arandano Efferve 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/819538000099_1.jpg",
+    "sku": "819538000099",
+    "categorias": "Gourmet",
+    "subcategoria": "Untables"
+  }
+]

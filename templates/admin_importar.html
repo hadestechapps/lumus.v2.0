@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}Importar CSV/XLS/XLSX/JSON{% endblock %}
+{% block content %}
+<h3>Importar productos</h3>
+<form method="post" enctype="multipart/form-data" class="card p-3">
+  <div class="mb-2">
+    <input type="file" name="archivo" class="form-control" accept=".csv,.xls,.xlsx,.json" required>
+  </div>
+  <button class="btn btn-primary">Subir e importar</button>
+</form>
+<div class="mt-3 text-muted small">
+  Columnas requeridas: <code>sku</code>, <code>nombre</code>. Opcionales: <code>categoria</code>, <code>comentarios</code>, y/o <code>tipo</code>, <code>pasillo</code>, <code>rack</code>, <code>cantidad</code>.<br>
+  En JSON también podés enviar un campo <code>locations</code> por producto (ver ejemplo abajo).
+</div>
+{% endblock %}

@@ -1,0 +1,23 @@
+[
+  {
+    "titulo": "Bagel Natural Canadian Bagel 550 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502002140522_1.jpg",
+    "sku": "7502002140522",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pan y Harinas"
+  },
+  {
+    "titulo": "Muffins Ingles Tradicional Canadian Bagel 390 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502002140720_1.jpg",
+    "sku": "7502002140720",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pan y Harinas"
+  },
+  {
+    "titulo": "Pan De Hogaza Centeno Negro Canadian Bagel 625 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502002140164_1.jpg",
+    "sku": "7502002140164",
+    "categorias": "Salchichonería",
+    "subcategoria": "Pan y Harinas"
+  }
+]

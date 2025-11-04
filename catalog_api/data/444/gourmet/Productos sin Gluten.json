@@ -1,0 +1,359 @@
+[
+  {
+    "titulo": "Avena Tia Ofilia Organico Sin Gluten 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019292174_1.jpg",
+    "sku": "7503019292174",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Papas Con Amaranto Limon I Amaranth 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503028419098_1.jpg",
+    "sku": "7503028419098",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Avena Bob'S Red Mill Organico Sin Gluten 907 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/39978013873_1.jpg",
+    "sku": "39978013873",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Leche De Coco Thai Heritage 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8850781700055_1.jpg",
+    "sku": "8850781700055",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Barra De Amaranto Chocolate Nutriwell 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019548394_1.jpg",
+    "sku": "7503019548394",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Jugo De Manzana Martinellis Botella 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41244020102_1.jpg",
+    "sku": "41244020102",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Galletas Crackets Multigrano Milton'S Sin Gluten 128 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/606541803003_1.jpg",
+    "sku": "606541803003",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Leche De Coco Light Thai Heritage 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8850781700062_1.jpg",
+    "sku": "8850781700062",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Papas Con Amaranto Chipotle I Amaranth 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503028419081_1.jpg",
+    "sku": "7503028419081",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Papas Con Amaranto Jalapeño I Amaranth 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503028419104_1.jpg",
+    "sku": "7503028419104",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Quinoa Organica Bsd Foods Sin Gluten 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463341557_1.jpg",
+    "sku": "7500463341557",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Barra De Amaranto Con Cocoa Nutriwell 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019548455_1.jpg",
+    "sku": "7503019548455",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Cereal De Arroz Koala Crisp Natures Path Organico Sin Gluten 325 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/58449860037_1.jpg",
+    "sku": "58449860037",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Linaza Organica Bsd Foods Sin Gluten 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463341540_1.jpg",
+    "sku": "7500463341540",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Chia Organica Bsd Foods Sin Gluten 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500463341564_1.jpg",
+    "sku": "7500463341564",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Cereal Maíz Inflado Chocolate Choco Chimps Natures Path Organico Sin Gluten 284 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/58449870241_1.jpg",
+    "sku": "58449870241",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Extracto De Coco Thai 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8850227024684_1.jpg",
+    "sku": "8850227024684",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Avena Rápida Cocción Bob'S Red Mill Organico Sin Gluten 794 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/39978013880_1.jpg",
+    "sku": "39978013880",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Barra De Amaranto Con Cacahuate Nutriwell 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019548448_1.jpg",
+    "sku": "7503019548448",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Jugo De Manzana Sin Filtrar Martinellis Botella 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41244040100_1.jpg",
+    "sku": "41244040100",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Barra De Amaranto Arandano Nutriwell 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019548431_1.jpg",
+    "sku": "7503019548431",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Jugo De Uva Light Kedem 1.84 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/73490130410_1.jpg",
+    "sku": "73490130410",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Jugo De Naranja Agria Badia 591.48 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/33844007089_1.jpg",
+    "sku": "33844007089",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Galletas Crackets Milton'S Sin Gluten 128 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/606541803010_1.jpg",
+    "sku": "606541803010",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Cereal Hojuelas De Maíz Inflado Gorilla Munch Natures Path Organico 284 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/58449860020_1.jpg",
+    "sku": "58449860020",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Fabada Asturiana Litoral 435 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413000065504_1.jpg",
+    "sku": "8413000065504",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Jugo De Manzana Martinellis 296 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41244000098_1.jpg",
+    "sku": "41244000098",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Quinoa Campo Vivo Organico Sin Gluten 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502236172511_1.jpg",
+    "sku": "7502236172511",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Pasta De Anchoa Roland 56 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41224183100_1.jpg",
+    "sku": "41224183100",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Barra De Avena Crema Cacahuate Chocolate Bob S Red Mill 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/39978039026_1.jpg",
+    "sku": "39978039026",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Galletas Rellenas Vainilla Noglut Santiveri Sin Gluten 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412170029941_1.jpg",
+    "sku": "8412170029941",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Avena En Hojuelas Okko Superfoods Orgánico Sin Gluten 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500608002220_1.jpg",
+    "sku": "7500608002220",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Jugo De Coco Con Trozos Thai 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8850227022529_1.jpg",
+    "sku": "8850227022529",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Agua Purificada Carton Water Matters 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462842505_1.jpg",
+    "sku": "7500462842505",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Galletas Jungla Noglut Santiveri Sin Gluten 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412170029415_1.jpg",
+    "sku": "8412170029415",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Cereal Maíz Endulzado Jugo De Frutas Natures Path 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/58449600572_1.jpg",
+    "sku": "58449600572",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Pasta De Pimiento La Gitana 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410972009499_1.jpg",
+    "sku": "8410972009499",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Barra De Avena Crema Cacahuate Coco Bob S Red Mill 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/39978059024_1.jpg",
+    "sku": "39978059024",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Alimento Liquido De Coco Uteki Alimentos 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8852671021479_1.jpg",
+    "sku": "8852671021479",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Avena Natures Path Organico Sin Gluten 320 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/58449450573_1.jpg",
+    "sku": "58449450573",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Cocido Madrileño Litoral 440 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8413000065641_1.jpg",
+    "sku": "8413000065641",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Jalea De Jalapeno Gourmet Gloriosas Tentaciones 210 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502236630110_1.jpg",
+    "sku": "7502236630110",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Bacalao A La Vizcaina La Gitana 111 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411555206007_1.jpg",
+    "sku": "8411555206007",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Barra De Avena Crema Cacahuate Platano Bob S Red Mill 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/39978099020_1.jpg",
+    "sku": "39978099020",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Bebida De Coco Sabor Fresa Thai 280 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8850227022925_1.jpg",
+    "sku": "8850227022925",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Mezcla Para Preparar Tortilla Española Plaza Del Sol 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8429874202044_1.jpg",
+    "sku": "8429874202044",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Bacalao Noruego A La Vizcaina Campo Mar 925 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503020036002_1.jpg",
+    "sku": "7503020036002",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Fabada Asturiana La Ermita 550 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436019980583_1.jpg",
+    "sku": "8436019980583",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Patatas Fritas Con Cebolla Grocholl 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850013192021_1.jpg",
+    "sku": "850013192021",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Olla Ferroviaria De Alubias Rojas La Ermita 550 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436019980071_1.jpg",
+    "sku": "8436019980071",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  },
+  {
+    "titulo": "Rosti Grocholl 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850013192014_1.jpg",
+    "sku": "850013192014",
+    "categorias": "Gourmet",
+    "subcategoria": "Productos sin Gluten"
+  }
+]

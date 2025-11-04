@@ -1,0 +1,297 @@
+{% extends 'base.html' %}
+{% block title %}{{ 'Editar' if producto else 'Nuevo' }} producto{% endblock %}
+{% block content %}
+<h3>{{ 'Editar' if producto else 'Nuevo' }} producto</h3>
+
+<form method="post" enctype="multipart/form-data">
+  {% if not producto %}
+  <!-- SKU con botón para escanear -->
+  <div class="mb-3">
+    <label class="form-label">SKU</label>
+    <div class="input-group">
+      <input id="skuInput" name="sku" class="form-control" required>
+      <button class="btn btn-outline-secondary" type="button" id="scanBtn" data-bs-toggle="modal" data-bs-target="#scanModal">📷 Escanear</button>
+    </div>
+    <div class="form-text">Puedes escribirlo o escanearlo con la cámara.</div>
+  </div>
+  {% endif %}
+
+  <div class="mb-3">
+    <label class="form-label">Nombre</label>
+    <input name="nombre" class="form-control" value="{{ producto.nombre if producto }}">
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Categoría</label>
+    <input name="categoria" class="form-control" value="{{ producto.categoria if producto }}">
+  </div>
+
+
+<div class="mb-3">
+  <label class="form-label">Subcategoría</label>
+  <input name="subcategoria" class="form-control" value="{{ producto.subcategoria if producto else '' }}">
+</div>
+
+  <div class="mb-3">
+    <label class="form-label">Comentarios (tips para encontrarlo)</label>
+    <textarea name="comentarios" class="form-control" rows="2">{{ producto.comentarios if producto }}</textarea>
+  </div>
+
+ <div class="mb-3">
+  <label class="form-label">Imagen (URL)</label>
+  <input name="image_url" class="form-control" value="{{ producto.image_url if producto }}">
+  <!-- este input oculto mantiene compatibilidad si otras vistas usan 'imagen' -->
+  <input type="hidden" name="imagen" value="{{ producto.image_url if producto }}">
+</div>
+
+    <div class="col-md-6">
+      <label class="form-label">o Subir imagen del producto (archivo)</label>
+      <input type="file" name="image_file" class="form-control" accept="image/*">
+    </div>
+  </div>
+
+  <button class="btn btn-primary mt-3">Guardar</button>
+</form>
+
+<!-- Eliminar producto (solo Super Admin) -->
+{% if producto and current_user.role == 'admin' %}
+<form method="post"
+      action="{{ url_for('producto_borrar', product_id=producto.id) }}"
+      class="mt-2"
+      onsubmit="return confirm('¿Eliminar producto? Esta acción no se puede deshacer.');">
+  <button class="btn btn-outline-danger">Eliminar producto</button>
+</form>
+{% endif %}
+
+{% if producto %}
+<hr>
+<h5>Ubicaciones</h5>
+
+<ul class="list-group mb-3">
+  {% for loc in producto.locations %}
+  <li class="list-group-item">
+
+    <!-- Cabecera de la ubicación + acciones -->
+    <div class="d-flex justify-content-between align-items-start">
+      <div>
+        <strong>{{ loc.tipo }}</strong>
+        — Pasillo: {{ loc.pasillo or '-' }},
+        Rack: {{ loc.rack or '-' }}
+        — Cantidad: {{ loc.cantidad }}
+      </div>
+
+      <div class="ms-2 d-flex gap-2">
+        <!-- Mostrar/ocultar form de edición -->
+        <button class="btn btn-sm btn-outline-primary"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#editLoc{{ loc.id }}">
+          Editar
+        </button>
+
+        <!-- Borrar ubicación: SOLO admin -->
+        {% if current_user.role == 'admin' %}
+        <form method="post"
+              action="{{ url_for('ubicacion_borrar', loc_id=loc.id) }}"
+              onsubmit="return confirm('¿Eliminar esta ubicación?');">
+          <button class="btn btn-sm btn-outline-danger">Borrar</button>
+        </form>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- Formulario de EDICIÓN (colapsable) -->
+    <div id="editLoc{{ loc.id }}" class="collapse mt-2">
+      <form method="post"
+            action="{{ url_for('ubicacion_editar', loc_id=loc.id) }}"
+            enctype="multipart/form-data"
+            class="row g-2 align-items-end">
+        <div class="col-6 col-md-2">
+          <label class="form-label">Tipo</label>
+          <select name="tipo" class="form-select">
+            <option value="bodega" {{ 'selected' if loc.tipo=='bodega' }}>Bodega</option>
+            <option value="piso" {{ 'selected' if loc.tipo=='piso' }}>Piso de ventas</option>
+            <option value="trastienda" {{ 'selected' if loc.tipo=='trastienda' }}>Trastienda</option>
+          </select>
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label">Pasillo</label>
+          <input name="pasillo" class="form-control" value="{{ loc.pasillo }}">
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label">Rack/Sección</label>
+          <input name="rack" class="form-control" value="{{ loc.rack }}">
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label">Cantidad</label>
+          <input name="cantidad" type="number" min="0" class="form-control" value="{{ loc.cantidad or 0 }}">
+        </div>
+        <div class="col-12 col-md-4">
+          <label class="form-label">Agregar fotos del área</label>
+          <input type="file" name="fotos_area" class="form-control" accept="image/*" multiple>
+        </div>
+        <div class="col-12">
+          <button class="btn btn-primary btn-sm">Guardar ubicación</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Galería de fotos con botón para borrar foto (solo admin) -->
+    <div class="mt-2 d-flex gap-2 flex-wrap gallery">
+      {% for ph in loc.photos %}
+        {% set is_url = ph.filename and ('://' in ph.filename) %}
+        {% set src = ph.filename if is_url else url_for('uploaded_file', filename=ph.filename) %}
+        <div class="position-relative">
+          <img src="{{ src }}"
+               height="90"
+               class="rounded"
+               style="object-fit:cover"
+               data-bs-toggle="modal"
+               data-bs-target="#modalImg"
+               data-img="{{ src }}">
+          {% if current_user.role == 'admin' %}
+          <form method="post"
+                action="{{ url_for('ubicacion_foto_borrar', photo_id=ph.id) }}"
+                class="position-absolute top-0 end-0 m-1"
+                onsubmit="return confirm('¿Eliminar esta foto?');">
+            <button class="btn btn-sm btn-danger px-2 py-1">×</button>
+          </form>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+
+  </li>
+  {% else %}
+  <li class="list-group-item text-muted">Sin ubicaciones aún</li>
+  {% endfor %}
+</ul>
+
+<!-- Agregar nueva ubicación -->
+<form method="post"
+      action="{{ url_for('producto_agregar_ubicacion', product_id=producto.id) }}"
+      enctype="multipart/form-data"
+      class="border rounded p-3">
+  <h6>Agregar ubicación</h6>
+  <div class="row g-2">
+    <div class="col-md-3">
+      <label class="form-label">Tipo</label>
+      <select class="form-select" name="tipo" required>
+        <option value="bodega">Bodega</option>
+        <option value="piso">Piso de ventas</option>
+        <option value="trastienda">Trastienda</option>
+      </select>
+    </div>
+    <div class="col-md-3">
+      <label class="form-label">Pasillo</label>
+      <input class="form-control" name="pasillo">
+    </div>
+    <div class="col-md-3">
+      <label class="form-label">Rack/Sección</label>
+      <input class="form-control" name="rack">
+    </div>
+    <div class="col-md-3">
+      <label class="form-label">Cantidad</label>
+      <input class="form-control" name="cantidad" type="number" min="0" value="0">
+    </div>
+  </div>
+  <div class="mt-2">
+    <label class="form-label">Fotos del área (múltiples)</label>
+    <input type="file" name="fotos_area" class="form-control" multiple accept="image/*">
+  </div>
+  <button class="btn btn-success mt-2">Agregar</button>
+</form>
+
+<!-- Modal para ver imagen en grande -->
+<div class="modal fade" id="modalImg" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-body p-0">
+        <img id="modalImgTag" src="" class="w-100">
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
+
+<!-- Modal de ESCANEO (fuera del form) -->
+<div class="modal fade" id="scanModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Escanear código</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <video id="preview" playsinline style="width:100%;border-radius:.5rem"></video>
+        <div class="small text-muted mt-2">
+          Si la cámara no abre, verifica permisos del navegador o usa HTTPS (o <code>localhost</code>).
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ZXing (lector de códigos) -->
+<script src="https://unpkg.com/@zxing/library@0.20.0/umd/index.min.js"></script>
+
+<script>
+/* Preview de imagen en modal */
+document.addEventListener('click', (e) => {
+  const img = e.target.closest('img[data-img]');
+  if(!img) return;
+  document.getElementById('modalImgTag').src = img.dataset.img;
+});
+
+/* Escaneo de SKU con la cámara */
+(function(){
+  const scanBtn = document.getElementById('scanBtn');
+  if (scanBtn && !(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) {
+    scanBtn.setAttribute('disabled','');
+    scanBtn.title = 'Cámara no soportada por este navegador/dispositivo';
+  }
+
+  const modalEl = document.getElementById('scanModal');
+  if (!modalEl) return;
+
+  let codeReader;
+
+  modalEl.addEventListener('shown.bs.modal', async () => {
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      alert('Tu navegador no permite usar la cámara.');
+      return;
+    }
+    try {
+      const { BrowserMultiFormatReader } = ZXing;
+      codeReader = new BrowserMultiFormatReader();
+      const video = document.getElementById('preview');
+
+      // Elige la cámara trasera si está disponible
+      const devices = await navigator.mediaDevices.enumerateDevices();
+      const cams = devices.filter(d => d.kind === 'videoinput');
+      const rear = cams.find(c => /back|rear|trase|environment/i.test(c.label));
+      const deviceId = rear?.deviceId || cams[0]?.deviceId;
+
+      await codeReader.decodeFromVideoDevice(deviceId, video, (result, err) => {
+        if (result) {
+          const skuInput = document.getElementById('skuInput');
+          if (skuInput) {
+            skuInput.value = result.text;
+            if (navigator.vibrate) navigator.vibrate(50);
+          }
+          bootstrap.Modal.getInstance(modalEl).hide();
+        }
+      });
+    } catch (e) {
+      console.error(e);
+      alert('No se pudo iniciar la cámara. Prueba en HTTPS o en "localhost".');
+    }
+  });
+
+  modalEl.addEventListener('hidden.bs.modal', () => {
+    try { codeReader?.reset(); } catch {}
+  });
+})();
+</script>
+
+{% endblock %}

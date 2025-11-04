@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}{{ categoria }} · {{ subcategoria }}{% endblock %}
+{% block content %}
+<a class="btn btn-secondary mb-3" href="{{ url_for('inventario_subcategorias', categoria=categoria) }}">← Subcategorías</a>
+
+
+<h2 class="h4 mb-3">Productos en {{ categoria }} / {{ subcategoria }}</h2>
+
+<div class="row g-3">
+  {% for p in productos %}
+    <div class="col-6 col-md-4 col-lg-3">
+      <!-- Card clickeable -->
+      <a href="{{ url_for('producto_detalle', product_id=p.id) }}" class="text-decoration-none text-dark">
+        <div class="card h-100 shadow-sm card-hover">
+
+          {% set img = p.image_url
+                      or (url_for('uploaded_file', filename=p.image_file)
+                          if p.image_file and not p.image_file.startswith('http') else p.image_file) %}
+
+          {% if img %}
+            <img src="{{ img }}" class="card-img-top" alt="{{ p.nombre }}"
+                 style="object-fit:cover;height:160px">
+          {% else %}
+            <div class="d-flex align-items-center justify-content-center bg-light"
+                 style="height:160px">
+              <span class="text-muted small">Sin imagen</span>
+            </div>
+          {% endif %}
+
+          <div class="card-body">
+            <div class="fw-semibold">{{ p.nombre }}</div>
+            <div class="text-muted small">SKU: {{ p.sku }}</div>
+            {% if p.comentarios %}
+              <div class="small text-muted mt-1" style="min-height:2.5em; overflow:hidden;">
+                {{ p.comentarios }}
+              </div>
+            {% endif %}
+            <div class="mt-2 small">
+              <strong>Stock:</strong> {{ stock_map[p.id] if p.id in stock_map else 0 }}
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+  {% endfor %}
+</div>
+
+<a href="{{ url_for('inventario_subcategorias', categoria=categoria) }}"
+   class="btn btn-outline-secondary mt-3">← Volver a subcategorías</a>
+
+<!-- Estilos de hover y pequeño respiro para la barra inferior fija -->
+<style>
+  .card-hover:hover {
+    transform: translateY(-3px);
+    transition: transform .2s ease, box-shadow .2s ease;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.08);
+  }
+</style>
+
+{% endblock %}

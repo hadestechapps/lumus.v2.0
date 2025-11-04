@@ -1,0 +1,940 @@
+[
+  {
+    "titulo": "Alzam 0.25mg Tab C/30 Psicofarma 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502171_1.jpg",
+    "sku": "7501384502171",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Kriadex 2.5 Mg Psicofarma Clonazepam 10 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502324_1.jpg",
+    "sku": "7501384502324",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Soloro 7 10mg C4 Parches Buprenorfina Grunenthal 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502209290860_1.jpg",
+    "sku": "7502209290860",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Acxion 30 Mg C/30 Tabs Ifa Celtics Fentermina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249605818_1.jpg",
+    "sku": "7501249605818",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Acxion Ap 30mg Tab C/30 Ifa Celtics Tabletas Lp 30mg 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249605849_1.jpg",
+    "sku": "7501249605849",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Acxion C Fentermina 30 Caps Ifa Celtics 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249607898_1.jpg",
+    "sku": "7501249607898",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Acxion T 30 15mg (Iii) Ifa Celtics Clorhidrato De Fentermina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249605801_1.jpg",
+    "sku": "7501249605801",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Adepsique T 30 (Ii) Psicofarma Amitriptilina Diazepam Perfenacin 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502010_1.jpg",
+    "sku": "7501384502010",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Adepsique T 90 (Ii) Psicofarma Amitriptilina Diazepam Perfenacin 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502027_1.jpg",
+    "sku": "7501384502027",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Alzam 0.50 Mg Tab C/30 Psicofarma 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502201_1.jpg",
+    "sku": "7501384502201",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Alzam 0.5mg Tabs C/60 Psicofarma 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502218_1.jpg",
+    "sku": "7501384502218",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Alzam 025mg Psicofarma Tab C90 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502195_1.jpg",
+    "sku": "7501384502195",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Alzam 05mg Tab C90 Psicofarma 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502225_1.jpg",
+    "sku": "7501384502225",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Alzam T 30 1.0mg (Ii) Psicofarma Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502232_1.jpg",
+    "sku": "7501384502232",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Alzam T 30 2mg (Ii) Psicofarma Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502263_1.jpg",
+    "sku": "7501384502263",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Alzam T 60 0.25mg (Ii) Psicofarma Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502188_1.jpg",
+    "sku": "7501384502188",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Anapsique 25 Mg 50 Tab Psicofarma Amitriptilina 50 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503123_1.jpg",
+    "sku": "7501384503123",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Anapsique 25mg Tab C20 Psicofarma 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384520465_1.jpg",
+    "sku": "7501384520465",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Anapsique T 20 50mg (Iii) Psicofarma Amitriptilinaclorhidrato De 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503116_1.jpg",
+    "sku": "7501384503116",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Asenlix 30 Mg 60 Caps Sanfer Clobenzorex 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501385494925_1.jpg",
+    "sku": "7501385494925",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ativan 1 Mg 40 Tabs Pfizer Loracepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501287619235_1.jpg",
+    "sku": "7501287619235",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ativan 1 Mg 80 Tabs Pfizer Lorazepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501287619204_1.jpg",
+    "sku": "7501287619204",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ativan 2 Mg 40 Tabs Loracepam Pfizer 1 Pza Pfizer Loracepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501287619211_1.jpg",
+    "sku": "7501287619211",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ativan 2 Mg 80 Tabs Pfizer Loracepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501287619228_1.jpg",
+    "sku": "7501287619228",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Brospina 0.3 Mg Amp 6x1 Ml Pisa 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501125192272_1.jpg",
+    "sku": "7501125192272",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Bufigen 10mg/1ml 5 Amp Pisa Nalbufina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501125113659_1.jpg",
+    "sku": "7501125113659",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Clopsine 100 Mg 30 Tabs Psicofarma Clozapina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503253_1.jpg",
+    "sku": "7501384503253",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Clopsine T 30 25mg Psicofarma Clozapina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503246_1.jpg",
+    "sku": "7501384503246",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Concerta 18mg 30 Caps Janssen Metilfenidato 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501109904167_1.jpg",
+    "sku": "7501109904167",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Concerta 27mg Janssen Metilfenidato 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501109904495_1.jpg",
+    "sku": "7501109904495",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Concerta 54 Mg Tab 30 Janssen Metilfenidato 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501109904716_1.jpg",
+    "sku": "7501109904716",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Concerta T 30 36mg Ii Janssen 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501109904174_1.jpg",
+    "sku": "7501109904174",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ergocaf 1/100mg T 20 Probiomed Ergotaminacafeina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000645712_1.jpg",
+    "sku": "7503000645712",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Esbelcaps C30 (Ii) Medix Diazepam Fenproporex 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501293200144_1.jpg",
+    "sku": "7501293200144",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Farmapram 1 Mg 30 Tabs Inves Farmaceutica Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249605443_1.jpg",
+    "sku": "7501249605443",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Farmapram 2 Mg 30 Tabs Inves Farmaceutica Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249605436_1.jpg",
+    "sku": "7501249605436",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Farmapram T 30 0.25 Mg Ifa Celtics Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249605405_1.jpg",
+    "sku": "7501249605405",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Farmapram T 30 0.50 Mg (Ii) Ifa Celtics Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249605412_1.jpg",
+    "sku": "7501249605412",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Fenabbott 100mg Tab C40 Abbott Fenobarbital 40 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501033920363_1.jpg",
+    "sku": "7501033920363",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Flupazine 5mg Iii Psicofarma Trifluoperacina 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503130_1.jpg",
+    "sku": "7501384503130",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Frisium 10 Mg 30 Tabs Sandoz Clobazam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502216932531_1.jpg",
+    "sku": "7502216932531",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Gelcupro 10 Mg Caps 30 Progela 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503008344884_1.jpg",
+    "sku": "7503008344884",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Gelcupro 20 Mg Caps 30 Progela 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503008344891_1.jpg",
+    "sku": "7503008344891",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Halcion T 0.125mg (Ii) Pfizer Triazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/300090010072_1.jpg",
+    "sku": "300090010072",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Halcion T 0.250mg (Ii) Pfizer Triazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/300090017125_1.jpg",
+    "sku": "300090017125",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ifa Lose 1 Mg 30 Tabs Ifa Celtics Mazindol 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249601490_1.jpg",
+    "sku": "7501249601490",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ifa Lose 2 Mg 30 Tabs Ifa Celtics Mazindol 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249605252_1.jpg",
+    "sku": "7501249605252",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ifa Norex 50 Mg 30 Tabs Ifa Celtics Clorhidrato De Anfepramona 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249606068_1.jpg",
+    "sku": "7501249606068",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Itravil Ap T 30 60mg (Iii) Ifa Celtics Clobenzorex 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249601322_1.jpg",
+    "sku": "7501249601322",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Itravil Ifa C 60 30mg (Iii) Ifa Celtics 60 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501249605337_1.jpg",
+    "sku": "7501249605337",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Kodel Susp 200 Ml Columbia 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501086310975_1.jpg",
+    "sku": "7501086310975",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Kriadex 2 Mg Psicofarma Clonazepam 60 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502294_1.jpg",
+    "sku": "7501384502294",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Kriadex 2 Mg Tab Psicofarma Clonazepam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502065_1.jpg",
+    "sku": "7501384502065",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Kriadex 2.5mg/1ml Psicofarma Clonazepam 20 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384520601_1.jpg",
+    "sku": "7501384520601",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Leptopsique 10mg Tab Iii Psicofarma Perfenacina 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503178_1.jpg",
+    "sku": "7501384503178",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Leptopsique 4mg Tab Iii Psicofarma Perfenacina 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503239_1.jpg",
+    "sku": "7501384503239",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Lertus Cd 50/50 Mg Tab Asofarma Codeinafosfato De 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501871720736_1.jpg",
+    "sku": "7501871720736",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Lexotan 3 Mg Tab 30 Moksha8 Farmaceutica 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4260095689351_1.jpg",
+    "sku": "4260095689351",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Lexotan 3mg Tab C100 Moksha8 Farmaceutica 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4260095689344_1.jpg",
+    "sku": "4260095689344",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Lexotan 6mg Tab C100 Moksha8 Farmaceutica 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4260095689368_1.jpg",
+    "sku": "4260095689368",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Lexotan 6mg Tab C30 Moksha8 Farmaceutica 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4260095689375_1.jpg",
+    "sku": "4260095689375",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Lozam T 40 1mg (Ii) Psicofarma Lorazepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502331_1.jpg",
+    "sku": "7501384502331",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Lozam T 40 2mg (Ii) Psicofarma Lorazepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502355_1.jpg",
+    "sku": "7501384502355",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Lozam T 80 2mg (Ii) Psicofarma Lorazepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502362_1.jpg",
+    "sku": "7501384502362",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Mz1 1mg Medix Mazindol 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501293201035_1.jpg",
+    "sku": "7501293201035",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neobes Iii Medix Anfepramona 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501293200243_1.jpg",
+    "sku": "7501293200243",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neotrex 20 Mg Serral Isotretinoina 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501258205818_1.jpg",
+    "sku": "7501258205818",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neotrex C 30 10mg Ii Serral Isotretinoina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501258205801_1.jpg",
+    "sku": "7501258205801",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neupax 0.25 Mg Armstrong Alprazolam 90 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089800794_1.jpg",
+    "sku": "7501089800794",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neupax 0.25mg Armstrong Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089800770_1.jpg",
+    "sku": "7501089800770",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neupax 0.5 Mg Armstrong Alprazolam 90 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089800824_1.jpg",
+    "sku": "7501089800824",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neupax 0.50 Mg Armstrong Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089800800_1.jpg",
+    "sku": "7501089800800",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neupax Duos C/30 Comp Armstrong Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089801302_1.jpg",
+    "sku": "7501089801302",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neupax Sol 20ml 0.75mg/Ml (Ii) Armstrong Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089801364_1.jpg",
+    "sku": "7501089801364",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neupax T 30 1mg (Ii) Armstrong Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089800992_1.jpg",
+    "sku": "7501089800992",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Neupax T 30 2 Mg Armstrong Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089800831_1.jpg",
+    "sku": "7501089800831",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Nocte 10 Mg Armstrong Zolpidem Hemitartrato De 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089800916_1.jpg",
+    "sku": "7501089800916",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Nocte 10 Mg Armstrong Zolpidem Hemitartrato De 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089801098_1.jpg",
+    "sku": "7501089801098",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Numencial T30 50mg/2 5mg (Ii) Armstrong Diazepam Sulpirida 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089800718_1.jpg",
+    "sku": "7501089800718",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Numencial T60 50 Mg/2.5mg(Ii) Armstrong Diazepam Sulpirida 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501089800725_1.jpg",
+    "sku": "7501089800725",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Obeclox 30 Mg Medix Clobenzorex Clorhidrato De 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501293201264_1.jpg",
+    "sku": "7501293201264",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Obeclox 30 Mg Medix Clobenzorex Clorhidrato De 60 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501293201271_1.jpg",
+    "sku": "7501293201271",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ortopsique 10mg Ii Psicofarma Tabletas 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502058_1.jpg",
+    "sku": "7501384502058",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ortopsique 5mg Ii Psicofarma Tabletas 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502041_1.jpg",
+    "sku": "7501384502041",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ortopsique A 5 10mg/2ml (Ii) Psicofarma Diazepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502553_1.jpg",
+    "sku": "7501384502553",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Otedram T 30 3mg (Ii) Psicofarma Bromazepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384502133_1.jpg",
+    "sku": "7501384502133",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Panazeclox 2 Mg 30 Tabs Pisa Clonazepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501125141096_1.jpg",
+    "sku": "7501125141096",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Panazeclox 2.5mg/Ml Sol.Oral Fco. 10ml Pisa Clonazepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501125133329_1.jpg",
+    "sku": "7501125133329",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Panazeclox 2mg 100 Tabs Pisa Clonazepam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501125155994_1.jpg",
+    "sku": "7501125155994",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Pisalpra 0.25 Mg Tabs C/30 Pisa Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501125133183_1.jpg",
+    "sku": "7501125133183",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Pisalpra 1mg Tab Pisa Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501125167249_1.jpg",
+    "sku": "7501125167249",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Pisalpra 2mg Tab Pisa Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501125167256_1.jpg",
+    "sku": "7501125167256",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Pisalpra T 30 0.50mg Pisa Alprazolam 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501125152627_1.jpg",
+    "sku": "7501125152627",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Pontiride 200mg Iii Psicofarma Sulpirida 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503192_1.jpg",
+    "sku": "7501384503192",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Pontiride 50mg Iii Psicofarma Sulpirida 50 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384504267_1.jpg",
+    "sku": "7501384504267",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Redicres 30 Mg Columbia Capsulas 60 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501086311569_1.jpg",
+    "sku": "7501086311569",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ritalin 10 Mg Cpr 30 Novartis 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501124820541_1.jpg",
+    "sku": "7501124820541",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ritalin La 20 Mg Caps Novartis Metilfenidato 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501094913922_1.jpg",
+    "sku": "7501094913922",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ritalin La 30 Mg 30 Caps Novartis Metilfenidato Clorhidrato De 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501094914493_1.jpg",
+    "sku": "7501094914493",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Ritalin La 40 Mg 30 Caps Novartis 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501094917074_1.jpg",
+    "sku": "7501094917074",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Rivotril 2 Mg Cpr 100 042 Biopas 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613326005098_1.jpg",
+    "sku": "7613326005098",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Rivotril 2 Mg Cpr 30 238 Biopas 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613326005081_1.jpg",
+    "sku": "7613326005081",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Rivotril 2.5 Mg Gts 10 Ml Biopas 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7613326005074_1.jpg",
+    "sku": "7613326005074",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Sinogan 25mg Iii Tab Sanofi Levomepromacina Maleato De 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501072340382_1.jpg",
+    "sku": "7501072340382",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Soloro 7 10 Mg 10 Mcg/H 2 Parches Grunenthal Buprenorfina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502209290839_1.jpg",
+    "sku": "7502209290839",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Soloro 7 5 Mg 5 Mcg/H 2 Parches Grunenthal Buprenorfina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502209290822_1.jpg",
+    "sku": "7502209290822",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Solucaps 2mg Iii Cap Medix Mazindol 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501293200366_1.jpg",
+    "sku": "7501293200366",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Stelabid 1 Mg Grag Iii Armstrong Isopropamida Trifluoperaina 25 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75018344_1.jpg",
+    "sku": "75018344",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Stilnox 10 Mg Tab Sanofi Zolpidem Hemitartrato De 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501328979106_1.jpg",
+    "sku": "7501328979106",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Stilnox 10mg Tab Sanofi Zolpidem Hemitartrato De 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501328979090_1.jpg",
+    "sku": "7501328979090",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Stilnox Cr 12.5 Mg Caja C28 Tabs Sanofi Tabletas 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501165005815_1.jpg",
+    "sku": "7501165005815",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Sydolil 36 T Siegfried Rhein Acido Acetilsalicilico Cafeina Er 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501300406651_1.jpg",
+    "sku": "7501300406651",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tafil 0.25mg Ii T Meda Pharma Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/300090029081_1.jpg",
+    "sku": "300090029081",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tafil 0.25mg Ii Tab Meda Pharma Alprazolam 90 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/300090029326_1.jpg",
+    "sku": "300090029326",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tafil 0.50mg Ii T Meda Pharma Alprazolam 90 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/300090055356_1.jpg",
+    "sku": "300090055356",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tafil 0.50mg Ii Tab Meda Pharma Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/300090055097_1.jpg",
+    "sku": "300090055097",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tafil 1mg Ii T Meda Pharma Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/300090090074_1.jpg",
+    "sku": "300090090074",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tafil 1mg Ii Tab Meda Pharma Alprazolam 90 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/300090090333_1.jpg",
+    "sku": "300090090333",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tafil 2mg Ii Tab Meda Pharma Alprazolam 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/300090094119_1.jpg",
+    "sku": "300090094119",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Talpramin 25mg Iii Psicofarma Imipraminaclorhidrato De 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503215_1.jpg",
+    "sku": "7501384503215",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Terfamex C 30 15mg (Iii) Medix Clorhidrato De Fentermina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501293201219_1.jpg",
+    "sku": "7501293201219",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Terfamex C 30 30mg (Iii) Medix Clorhidrato De Fentermina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501293201226_1.jpg",
+    "sku": "7501293201226",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tradea 10 Mg 30 Tabs Psicofarma Clorhidrato De Metilfenidato 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503048_1.jpg",
+    "sku": "7501384503048",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tradea 10 Mg 60 Tabs Psicofarma Clorhidrato De Metilfenidato 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503055_1.jpg",
+    "sku": "7501384503055",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tradea 54 Mg Lp 30c Psicofarma 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503031_1.jpg",
+    "sku": "7501384503031",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tradea Lp 20 Mg 30 Tabs Psicofarma Clorhidrato De Metilfenidato 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384503000_1.jpg",
+    "sku": "7501384503000",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Tradea Lp 36 Mg Tab 30 Metilfenidatoclo Psicofarma 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501384520458_1.jpg",
+    "sku": "7501384520458",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Transtec Parche 20 Mg Caja C/2 Grunenthal Buprenorfina Clorhidrato De 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502209290532_1.jpg",
+    "sku": "7502209290532",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Transtec Parche 30 Mg Caja C/4 Grunenthal Buprenorfina Clorhidrato De 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502209290518_1.jpg",
+    "sku": "7502209290518",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Trevissage 10 Mg 30 Caps Pierre Fabre Isotretinoina 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088504617_1.jpg",
+    "sku": "7501088504617",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Trevissage 20 Mg Caps 30 Pierre Fabre 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088504624_1.jpg",
+    "sku": "7501088504624",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Vastionin 20 Mg 30 Caps Cosmiatria 20mg 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502002461153_1.jpg",
+    "sku": "7502002461153",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Vastionin Bsa Caps 10 Mg 30 Cosmiatria 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502002461160_1.jpg",
+    "sku": "7502002461160",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  },
+  {
+    "titulo": "Victan 2 Mg Blist Sanofi Etiloloflacepato De 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501328980249_1.jpg",
+    "sku": "7501328980249",
+    "categorias": "Farmacia",
+    "subcategoria": "Medicamentos Controlados"
+  }
+]

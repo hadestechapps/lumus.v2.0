@@ -1,0 +1,709 @@
+[
+  {
+    "titulo": "Chocolate De Mesa Granulado Golden Hills 320 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018262_1.jpg",
+    "sku": "7506409018262",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Chocomilk 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205807596_1.jpg",
+    "sku": "7506205807596",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Nesquik Nestle 357 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059296367_1.jpg",
+    "sku": "7501059296367",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Morelia Presidencial 700 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059284388_1.jpg",
+    "sku": "7501059284388",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Maizena 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005110389_1.jpg",
+    "sku": "7501005110389",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Maizena 750 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005110563_1.jpg",
+    "sku": "7501005110563",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Chocomilk 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205802157_1.jpg",
+    "sku": "7506205802157",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Abuelita Nestle Granulado 320 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059289659_1.jpg",
+    "sku": "7501059289659",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Cal C Tose Fortificado 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205807640_1.jpg",
+    "sku": "7506205807640",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Chocomilk 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205807589_1.jpg",
+    "sku": "7506205807589",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Morelia 357 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059296305_1.jpg",
+    "sku": "7501059296305",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Jarabe Sabor Chocolate Hersheys 589 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024577057_1.jpg",
+    "sku": "7501024577057",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Abuelita 630 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475101455_1.jpg",
+    "sku": "7506475101455",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Nesquik Nestle 700 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475106337_1.jpg",
+    "sku": "7506475106337",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Nesquik Nestle 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059214385_1.jpg",
+    "sku": "7501059214385",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Maizena 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005110426_1.jpg",
+    "sku": "7501005110426",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Menos Azucar Choco Milk 440 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205813405_1.jpg",
+    "sku": "7506205813405",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Abuelita 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475101356_1.jpg",
+    "sku": "7506475101356",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Chocomilk 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205802164_1.jpg",
+    "sku": "7506205802164",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Menos Azucar Cal C Tose 440 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205813412_1.jpg",
+    "sku": "7506205813412",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Nesquik Nestle Menos Azucar 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058654267_1.jpg",
+    "sku": "7501058654267",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Nesquik Nestle 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058618597_1.jpg",
+    "sku": "7501058618597",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Sabor Vainilla Maizena 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005106979_1.jpg",
+    "sku": "7501005106979",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Abuelita Nestle 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059289444_1.jpg",
+    "sku": "7501059289444",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Polvo Sabor Chocolate Con Canela Chocomilk 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205807626_1.jpg",
+    "sku": "7506205807626",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Sabor Fresa Maizena 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005106801_1.jpg",
+    "sku": "7501005106801",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Morelia Presidencial 155 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059289239_1.jpg",
+    "sku": "7501059289239",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Cal C Tose Fortificado 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503013040207_1.jpg",
+    "sku": "7503013040207",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Chocomilk 1750 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506205802171_1.jpg",
+    "sku": "7506205802171",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fresa En Polvo Nesquik Nestle 357 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059296374_1.jpg",
+    "sku": "7501059296374",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Vainilla En Polvo Nesquik Nestle 357 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059296381_1.jpg",
+    "sku": "7501059296381",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Sabor Nuez Maizena 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005107150_1.jpg",
+    "sku": "7501005107150",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Sabor Chocolate Maizena 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005107013_1.jpg",
+    "sku": "7501005107013",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Cajeta Maizena Sobre 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005107297_1.jpg",
+    "sku": "7501005107297",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Cal C Tose Fortificado 800 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503013040153_1.jpg",
+    "sku": "7503013040153",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Sabor Arroz Con Leche Maizena 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506306312074_1.jpg",
+    "sku": "7506306312074",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Jarabe Sabor Chocolate Hersheys Light 524 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024577286_1.jpg",
+    "sku": "7501024577286",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Con Malvaviscos Swiss Miss 468 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70920478975_1.jpg",
+    "sku": "70920478975",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Carlos V Nestle 345 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475111713_1.jpg",
+    "sku": "7506475111713",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Ibarra 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014300023_1.jpg",
+    "sku": "7501014300023",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Cal C Tose Fortificado 1750 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503013040160_1.jpg",
+    "sku": "7503013040160",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Sabor Coco Maizena 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005145442_1.jpg",
+    "sku": "7501005145442",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fécula De Maíz Tres Estrellas 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501069214061_1.jpg",
+    "sku": "7501069214061",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fécula De Maíz Tres Estrellas 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501069213972_1.jpg",
+    "sku": "7501069213972",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Ibarra Granulado 320 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302355_1.jpg",
+    "sku": "7501014302355",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole De Cajeta Pronto 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200487439_1.jpg",
+    "sku": "7501200487439",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole De Vainilla Pronto 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200487446_1.jpg",
+    "sku": "7501200487446",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Choco Choco Ibarra 650 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302591_1.jpg",
+    "sku": "7501014302591",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole De Fresa Pronto 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200487422_1.jpg",
+    "sku": "7501200487422",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Ibarra Con Canela 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302249_1.jpg",
+    "sku": "7501014302249",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo La Vaquita 375 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/634130102923_1.jpg",
+    "sku": "634130102923",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole Sabor Guayaba Klass 43 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/754177505553_1.jpg",
+    "sku": "754177505553",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Sin Azucar Moctezuma 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501225100627_1.jpg",
+    "sku": "7501225100627",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Choco Choco Ibarra 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302584_1.jpg",
+    "sku": "7501014302584",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chispas Sabor Chocolate De Leche Golden Hills Para Hornear 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018125_1.jpg",
+    "sku": "7506409018125",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Amargo Uruapan Moctezuma 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501225100801_1.jpg",
+    "sku": "7501225100801",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Casero Moctezuma 540 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501225100122_1.jpg",
+    "sku": "7501225100122",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Jarabe Sabor Fresa Hersheys 589 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024577064_1.jpg",
+    "sku": "7501024577064",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Jarabe Sabor Chocolate D-Gari 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257006399_1.jpg",
+    "sku": "735257006399",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole De Chocolate Pronto 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200487408_1.jpg",
+    "sku": "7501200487408",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chispas Sabor Chocolate Semiamargo Golden Hills Para Hornear 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018118_1.jpg",
+    "sku": "7506409018118",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Moctezuma 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501225103024_1.jpg",
+    "sku": "7501225103024",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Ibarra 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014301228_1.jpg",
+    "sku": "7501014301228",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Mas Lata Coleccionable Abuelita Nestle 510 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475124898_1.jpg",
+    "sku": "7506475124898",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Ibarra 540 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014300016_1.jpg",
+    "sku": "7501014300016",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Napolitano Maizena 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506306321786_1.jpg",
+    "sku": "7506306321786",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Carlos V Nestle 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058643902_1.jpg",
+    "sku": "7501058643902",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Pronto 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501200487019_1.jpg",
+    "sku": "7501200487019",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Jarabe Sabor Chocolate D-Gari 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257006382_1.jpg",
+    "sku": "735257006382",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Semiamargo Moctezuma 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501225100719_1.jpg",
+    "sku": "7501225100719",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Choco Choco Ibarra 152 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302577_1.jpg",
+    "sku": "7501014302577",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Granillo De Chocolate Semiamargo Golden Hills 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018132_1.jpg",
+    "sku": "7506409018132",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole Sabor Cajeta Tres Estrellas 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501069213873_1.jpg",
+    "sku": "7501069213873",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Minitablilla Ibarra 297 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302393_1.jpg",
+    "sku": "7501014302393",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Ghirardelli Doble Chocolate 298 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599616990_1.jpg",
+    "sku": "747599616990",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Tim Hortons 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/63209090692_1.jpg",
+    "sku": "63209090692",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole De Fresa Zuko 44 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503045425294_1.jpg",
+    "sku": "7503045425294",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa A La Taza Valor 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109000108_1.jpg",
+    "sku": "8410109000108",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Jarabe Sabor Vainilla D-Gari 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257006412_1.jpg",
+    "sku": "735257006412",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Valor A La Taza 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109000580_1.jpg",
+    "sku": "8410109000580",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole De Vainilla Zuko 44 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503045425270_1.jpg",
+    "sku": "7503045425270",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Golden Hills 540 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018279_1.jpg",
+    "sku": "7506409018279",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole Sabor Vainilla Klass 43 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/754177830419_1.jpg",
+    "sku": "754177830419",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole De Chocolate Zuko 44 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503045425317_1.jpg",
+    "sku": "7503045425317",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole Sabor Chocolate Klass 43 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/754177830396_1.jpg",
+    "sku": "754177830396",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Atole Sabor Fresa Klass 43 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/754177830402_1.jpg",
+    "sku": "754177830402",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Ibarra 5 Tablillas 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302614_1.jpg",
+    "sku": "7501014302614",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Cocoa Natural Golden Hills 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018200_1.jpg",
+    "sku": "7506409018200",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Sabor Vainilla Tres Estrellas 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501069213835_1.jpg",
+    "sku": "7501069213835",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Jarabe Sabor Fresa D-Gari 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/735257006405_1.jpg",
+    "sku": "735257006405",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa 2 Pack Ibarra 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302362_1.jpg",
+    "sku": "7501014302362",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa A La Taza Valor Sin Azucar 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109113082_1.jpg",
+    "sku": "8410109113082",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Almendrado Mayordomo 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501727400607_1.jpg",
+    "sku": "7501727400607",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate De Mesa Sabor Nuez Mayordomo 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501727400584_1.jpg",
+    "sku": "7501727400584",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Sabor Galleta Choco Choco Ibarra 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302690_1.jpg",
+    "sku": "7501014302690",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Galleta Boxcao Tirma 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085210614_1.jpg",
+    "sku": "8410085210614",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Fecula De Maíz Sabor Chocolate Tres Estrellas 47 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501069213859_1.jpg",
+    "sku": "7501069213859",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Granillo De Chocolate Con Leche Golden Hills 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409018149_1.jpg",
+    "sku": "7506409018149",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Ghirardelli Mocha 298 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599617010_1.jpg",
+    "sku": "747599617010",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Chocolate En Polvo Sabor Helado Vainilla Ibarra 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501014302508_1.jpg",
+    "sku": "7501014302508",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  },
+  {
+    "titulo": "Galleta Tircao Tirma 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085211253_1.jpg",
+    "sku": "8410085211253",
+    "categorias": "Despensa",
+    "subcategoria": "Chocolates, saborizantes y modificadores"
+  }
+]

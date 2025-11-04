@@ -1,0 +1,72 @@
+[
+  {
+    "titulo": "Queso Cotija Gallo Dorado 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2622671000004_1.jpg",
+    "sku": "2622671000004",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  },
+  {
+    "titulo": "Requeson Bajo En Grasa Bionda 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503005898410_1.jpg",
+    "sku": "7503005898410",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  },
+  {
+    "titulo": "Queso Cotija La Huastequita 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624664000008_1.jpg",
+    "sku": "2624664000008",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  },
+  {
+    "titulo": "Requeson Aguascalientes 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501216820329_1.jpg",
+    "sku": "7501216820329",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  },
+  {
+    "titulo": "Queso Fresco Zwan 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501002204326_1.jpg",
+    "sku": "7501002204326",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  },
+  {
+    "titulo": "Queso Fresco Ranchero,México, Bove 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501639310094_1.jpg",
+    "sku": "7501639310094",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  },
+  {
+    "titulo": "Queso Canasto Artesanal La Huastequita 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624455000002_1.jpg",
+    "sku": "2624455000002",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  },
+  {
+    "titulo": "Queso Chiapas La Huastequita 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503012671020_1.jpg",
+    "sku": "7503012671020",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  },
+  {
+    "titulo": "Queso Fresco Para Asar En Sarten Bionda 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024259896_1.jpg",
+    "sku": "7503024259896",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  },
+  {
+    "titulo": "Queso Fresco Ranchero, México, Golden Hills 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506409030622_1.jpg",
+    "sku": "7506409030622",
+    "categorias": "Quesos",
+    "subcategoria": "Fresco"
+  }
+]

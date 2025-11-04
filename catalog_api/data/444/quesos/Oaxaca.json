@@ -1,0 +1,44 @@
+[
+  {
+    "titulo": "Queso Oaxaca Artesanal La Huastequita 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2624096000003_1.jpg",
+    "sku": "2624096000003",
+    "categorias": "Quesos",
+    "subcategoria": "Oaxaca"
+  },
+  {
+    "titulo": "Queso Oaxaca Esmeralda 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2620773000007_1.jpg",
+    "sku": "2620773000007",
+    "categorias": "Quesos",
+    "subcategoria": "Oaxaca"
+  },
+  {
+    "titulo": "Queso Oaxaca Caperucita 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2620334000002_1.jpg",
+    "sku": "2620334000002",
+    "categorias": "Quesos",
+    "subcategoria": "Oaxaca"
+  },
+  {
+    "titulo": "Queso Oaxaca Covadonga 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2620448000004_1.jpg",
+    "sku": "2620448000004",
+    "categorias": "Quesos",
+    "subcategoria": "Oaxaca"
+  },
+  {
+    "titulo": "Queso Oaxaca Bafar 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621359000008_1.jpg",
+    "sku": "2621359000008",
+    "categorias": "Quesos",
+    "subcategoria": "Oaxaca"
+  },
+  {
+    "titulo": "Imitacion Queso Oaxaca La Villita 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/2621168000008_1.jpg",
+    "sku": "2621168000008",
+    "categorias": "Quesos",
+    "subcategoria": "Oaxaca"
+  }
+]

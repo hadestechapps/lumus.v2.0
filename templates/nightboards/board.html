@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Tu tablero de Comandas nocturnas</h3>
+<form id="quickForm" class="row g-2" onsubmit="return addQuick()">
+  <div class="col-md-3"><input class="form-control" placeholder="Producto" id="q_producto" required></div>
+  <div class="col-md-2"><input class="form-control" placeholder="Cantidad" id="q_cantidad" type="number" step="0.01" value="1"></div>
+  <div class="col-md-2">
+    <select class="form-select" id="q_unidad"><option value="pz">pz</option><option value="kg">kg</option></select>
+  </div>
+  <div class="col-md-2"><input class="form-control" placeholder="Hora (HH:MM)" id="q_hora"></div>
+  <div class="col-md-3"><input class="form-control" placeholder="Cliente / Pedido" id="q_cliente"></div>
+  <div class="col-12">
+    <select class="form-select" id="q_categoria">
+      <option value="otro">Otro</option><option value="carnes">Carnes</option><option value="tortillas">Tortillas</option>
+      <option value="pan">Pan</option><option value="salchichoneria_granel">Salchichonería a granel</option><option value="faltante">Producto faltante</option>
+    </select>
+  </div>
+  <div class="col-12"><button class="btn btn-primary">Agregar</button>
+    <a class="btn btn-outline-secondary" href="{{ url_for('nightboards.summary') }}">Ver totales</a></div>
+</form>
+<div id="items" class="mt-3">
+  {% for it in items %}
+    <div class="border rounded p-2 mb-2 d-flex justify-content-between align-items-center">
+      <div>
+        <strong>{{ it.producto }}</strong> — {{ it.cantidad }} {{ it.unidad }}
+        <span class="text-muted">[{{ it.categoria or 'otro' }}]</span>
+        <div class="small text-muted">{{ it.hora_texto or '-' }} • {{ it.nombre_cliente or '-' }} {% if it.order_ref %}• Ref: {{ it.order_ref }}{% endif %}</div>
+      </div>
+      <div class="d-flex gap-2">
+        <button class="btn btn-sm btn-outline-secondary" onclick="toggleItem({{ it.id }})">Toggle</button>
+        <button class="btn btn-sm btn-outline-danger" onclick="deleteItem({{ it.id }})">Borrar</button>
+      </div>
+    </div>
+  {% else %}
+    <p class="text-muted">No tienes registros nocturnos en esta ventana.</p>
+  {% endfor %}
+</div>
+<script>
+async function addQuick(){
+  const payload = {
+    producto: document.getElementById('q_producto').value,
+    cantidad: document.getElementById('q_cantidad').value,
+    unidad: document.getElementById('q_unidad').value,
+    hora: document.getElementById('q_hora').value,
+    cliente: document.getElementById('q_cliente').value,
+    categoria: document.getElementById('q_categoria').value
+  };
+  const r = await fetch('{{ url_for("nightboards.create") }}', {
+    method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload)
+  });
+  if(r.ok){ location.reload(); } else { alert('Error al crear'); }
+  return false;
+}
+async function toggleItem(id){
+  const r = await fetch(`{{ url_for("nightboards.toggle", item_id=0) }}`.replace('0', id), {method:'POST'});
+  if(r.ok){ location.reload(); }
+}
+async function deleteItem(id){
+  if(!confirm('¿Eliminar este registro?')) return;
+  const r = await fetch(`{{ url_for("nightboards.delete", item_id=0) }}`.replace('0', id), {method:'POST'});
+  if(r.ok){ location.reload(); }
+}
+</script>
+{% endblock %}

@@ -1,0 +1,933 @@
+[
+  {
+    "titulo": "Cinta Empaque Scotch Transparente 50 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023129820_1.jpg",
+    "sku": "7501023129820",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Masking Tape Scotch 18mm 55 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/21200694769_1.jpg",
+    "sku": "21200694769",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Masking Tape Scotch 24mm 55 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/21200711060_1.jpg",
+    "sku": "21200711060",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Empaque Truper Canela 50 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501206640036_1.jpg",
+    "sku": "7501206640036",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Empaque Scotch Canela 50 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023129813_1.jpg",
+    "sku": "7501023129813",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Plastilina Multiusos Plasti Loka 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501102631008_1.jpg",
+    "sku": "7501102631008",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Sellaductos Scotch 1010 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501023122692_1.jpg",
+    "sku": "7501023122692",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Masking Tape Scotch 36mm 55 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/21200711077_1.jpg",
+    "sku": "21200711077",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Adhesiva Tack Ceys Doble Cara 1.5 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519776195_1.jpg",
+    "sku": "8411519776195",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento De Contacto 5000 Tubo Trans Resistol 21 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199466163_1.jpg",
+    "sku": "7501199466163",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta De Aislar Truper 19mm 18 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501206600801_1.jpg",
+    "sku": "7501206600801",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Industrial 10g Kola Loka Kli 1000 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501102625205_1.jpg",
+    "sku": "7501102625205",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento 850 Profesional Blanco Resistol 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501028815551_1.jpg",
+    "sku": "7501028815551",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Empaque Truper Transparente 50 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501206640029_1.jpg",
+    "sku": "7501206640029",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Plastilina Adhesiva Pritt Tak 35grs Pritt 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199473147_1.jpg",
+    "sku": "7501199473147",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Masking Tape Fandeli 18mm 50 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/799592721614_1.jpg",
+    "sku": "799592721614",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Gancho Colgar Command Mediano 2 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51131851580_1.jpg",
+    "sku": "51131851580",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Masking Tape Blue Truper 18mm 50 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501206693308_1.jpg",
+    "sku": "7501206693308",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegmento Industrial Kola Loka 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501102625007_1.jpg",
+    "sku": "7501102625007",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Contacto 5000 Piel Y Calzado Resistol 21 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199465715_1.jpg",
+    "sku": "7501199465715",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Plastilina Multiusos Plasti Loka 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501102631206_1.jpg",
+    "sku": "7501102631206",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Adhesiva Ceys Doble Cara 1 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519482010_1.jpg",
+    "sku": "8411519482010",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo De Montaje No Mas Clavos Resistol 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7805500004946_1.jpg",
+    "sku": "7805500004946",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Adhesiva Ceys Doble Cara 1.5 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519776409_1.jpg",
+    "sku": "8411519776409",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Kolaloka Lady Con Lampara Uv Kola Loka Kll-5 Mc 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501102615008_1.jpg",
+    "sku": "7501102615008",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Carpintero 10 G Kola Loka Klcarp-10 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501102625298_1.jpg",
+    "sku": "7501102625298",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Gancho Colgar Command Grande 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51141365190_1.jpg",
+    "sku": "51141365190",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Masking Tape Blue Scotch 24mm 50 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51115036811_1.jpg",
+    "sku": "51115036811",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Blanco Resistol 850 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501028815544_1.jpg",
+    "sku": "7501028815544",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Silicon Transparente Sellaceys Ceys 50 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519220117_1.jpg",
+    "sku": "8411519220117",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta De Aislar Negra De 18 Metros Steren 905-822 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506250930836_1.jpg",
+    "sku": "7506250930836",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo Montaje No Mas Clavos Invisible Resistol 200 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199418278_1.jpg",
+    "sku": "7501199418278",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Montaje Resistol No Mas Clavos 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199406169_1.jpg",
+    "sku": "7501199406169",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Topes De Fieltros Redondos 1.5\" Scotch Sp803 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76308874155_1.jpg",
+    "sku": "76308874155",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Montaje Montack Ceys Xpress 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772401_1.jpg",
+    "sku": "8411519772401",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Teflon Truper Ctf-1/2b 2 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501206674468_1.jpg",
+    "sku": "7501206674468",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Silicon Transparente Sellaceys Ceys Cocinas Y Baños 280 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519225020_1.jpg",
+    "sku": "8411519225020",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Silicon Uso General Transparente Sista 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77472140565_1.jpg",
+    "sku": "77472140565",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta De Aislar Osmi 19mm 18 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501120823034_1.jpg",
+    "sku": "7501120823034",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Gancho Colgar Command Pequeño 3 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51131866935_1.jpg",
+    "sku": "51131866935",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Multiusos Ceys Total Tech 10 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772289_1.jpg",
+    "sku": "8411519772289",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Resanador Blanco 473ml Dap Alex Plus 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70798187450_1.jpg",
+    "sku": "70798187450",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Contacto 5000 Plastico Flex Resistol 21 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199465753_1.jpg",
+    "sku": "7501199465753",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Masking Tape Fandeli 24mm 50 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/799592721621_1.jpg",
+    "sku": "799592721621",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Patafix Blanco Pads Uhu 80 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4026700391251_1.jpg",
+    "sku": "4026700391251",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Silicon En Barra 7 Mm X 18cm Gardi 10 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501148282325_1.jpg",
+    "sku": "7501148282325",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Adhesiva Tack Ceys Extra Resistente 5 mt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519776010_1.jpg",
+    "sku": "8411519776010",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cuadrados Montaje Interiores Scotch 111h-Sq-48 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51131769960_1.jpg",
+    "sku": "51131769960",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento 850 Profesional Blanco Resistol 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501028815537_1.jpg",
+    "sku": "7501028815537",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Instantáneo Resistol 911 Mini Duo 1g 2p Resistol 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199426839_1.jpg",
+    "sku": "7501199426839",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Sella Facil Anti-Hongos Sista 177 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199404967_1.jpg",
+    "sku": "7501199404967",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Gancho Extragrande Command 17011 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/68060463500_1.jpg",
+    "sku": "68060463500",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Contacto Ceys Contactceys 30 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519230116_1.jpg",
+    "sku": "8411519230116",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento De Contacto 5000 Automotriz Resistol 21 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199465692_1.jpg",
+    "sku": "7501199465692",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Instantaneo Cianoacrilato Ceys Instant Gota 3.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519000146_1.jpg",
+    "sku": "8411519000146",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Resanador Madera Resistol 115 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501028811775_1.jpg",
+    "sku": "7501028811775",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Uniones Antihongos Transparente Sellaceys Ceys Secado Expres 70 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411660525499_1.jpg",
+    "sku": "8411660525499",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Silicon Vidrio Y Aluminio Transparente Sista 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/77472140718_1.jpg",
+    "sku": "77472140718",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Tiras Sujetadoras Con Adhesivo De 8.8 X Velcro 2 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967800123_1.jpg",
+    "sku": "75967800123",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Tiras Sujetadoras Con Adhesivo De Alta R Velcro 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967800239_1.jpg",
+    "sku": "75967800239",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo De Montaje Montack Ceys 100 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772272_1.jpg",
+    "sku": "8411519772272",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo Sellador Transparente Ceys Total Tech 125 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772425_1.jpg",
+    "sku": "8411519772425",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Gancho Clips Command 17026clr-Es 20 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51141346991_1.jpg",
+    "sku": "51141346991",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Contacto Resistol 5000 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501028812055_1.jpg",
+    "sku": "7501028812055",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Multiusos Ceys Plasticos 30 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519290011_1.jpg",
+    "sku": "8411519290011",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Multiusos Sista Sella Facil 177 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199405148_1.jpg",
+    "sku": "7501199405148",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Silicón Líquido 30 Ml Barrilito Sl30 100 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501214924456_1.jpg",
+    "sku": "7501214924456",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Tira Adhesiva De Montaje Command Grandes 17206 2 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51141322698_1.jpg",
+    "sku": "51141322698",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Tira Sujetadora Con Adhesivo Para Plásti Velcro 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967800352_1.jpg",
+    "sku": "75967800352",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Topes Redondos Antideslizantes 1.5\" Scotch Sp940 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51141598079_1.jpg",
+    "sku": "51141598079",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo Montaje No Mas Clavos Invisible Resistol 310 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199408903_1.jpg",
+    "sku": "7501199408903",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo Sellador Transparente Total Tech Ceys 290 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772265_1.jpg",
+    "sku": "8411519772265",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Para Plomeria Pidsa Silicon 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501018051822_1.jpg",
+    "sku": "7501018051822",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Jeringa Epóxica Repara Fuerte Trans Resistol 14 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199402789_1.jpg",
+    "sku": "7501199402789",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Masking Tape 3/4\" 6 Pack Adir 1280 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506434213618_1.jpg",
+    "sku": "7506434213618",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Instantaneo Cianoacrilato Ceys Super Ceys 3 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519190014_1.jpg",
+    "sku": "8411519190014",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Para Poliestireno Uhu Por 50ml Uhu 9u 40359 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4026700403596_1.jpg",
+    "sku": "4026700403596",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo De Montaje Ceys Fijaceys 20 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519110074_1.jpg",
+    "sku": "8411519110074",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo De Montaje No Mas Clavos Resistol 227 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7805500004953_1.jpg",
+    "sku": "7805500004953",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cemento Plastico Blanco Sherwin Williams Techolastic 946 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501076059006_1.jpg",
+    "sku": "7501076059006",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Sujetadora Extreme Con Adhesivo De Velcro 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967800314_1.jpg",
+    "sku": "75967800314",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Lapiz Adhesivo Uhu Stic 3 Piezas De 8.2g Uhu 9u 27 Bk3 Mx 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4026700373950_1.jpg",
+    "sku": "4026700373950",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Epoxico Ceys Rapido 28 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519010268_1.jpg",
+    "sku": "8411519010268",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Para Modelismo Uhu Hart 35ml Uhu 9u 40936 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4026700409369_1.jpg",
+    "sku": "4026700409369",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "12 Bumpers Cuadrados Anti-Impacto Scotch Sp955 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/76308151768_1.jpg",
+    "sku": "76308151768",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Para Aislar Negra 18m Blister Surtek 138002 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/660731380026_1.jpg",
+    "sku": "660731380026",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cuadros Sujetadores De 2.54 X 2.54 Cm Velcro 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967301774_1.jpg",
+    "sku": "75967301774",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Círculos De 1.9cm Color Blanco Velcro 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967306298_1.jpg",
+    "sku": "75967306298",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Círculos De 1.9cm Color Negro Velcro 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967306304_1.jpg",
+    "sku": "75967306304",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Ganchos Removible Micro Soporta 250g Velcro 4 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967301057_1.jpg",
+    "sku": "75967301057",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "No Mas Clavos Fuerte Y Facil Cartucho Resistol 353 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/79340649460_1.jpg",
+    "sku": "79340649460",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "No Mas Clavos Resistente Al Agua Resistol 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199409443_1.jpg",
+    "sku": "7501199409443",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Ovalos Sujetadores Con Adhesivo De Alta Velcro 6 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967800260_1.jpg",
+    "sku": "75967800260",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Contacto Resistol 5000 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501028812215_1.jpg",
+    "sku": "7501028812215",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Epoxico Ceys Rectificable 28 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519011050_1.jpg",
+    "sku": "8411519011050",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pistola Para Silicon Delgado Pascua 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501148282370_1.jpg",
+    "sku": "7501148282370",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Acrilico Blanco Sista F-130 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199465012_1.jpg",
+    "sku": "7501199465012",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Grietas Ceys Paredes Y Fachadas 280 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519756081_1.jpg",
+    "sku": "8411519756081",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Tira Para Colgar Cuadros Command 17201-4pk 2 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51141321011_1.jpg",
+    "sku": "51141321011",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Tiras Jumbo Blanca Command 17217 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/68060463609_1.jpg",
+    "sku": "68060463609",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Contacto Transparente Ceys Contactceys 30 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519231038_1.jpg",
+    "sku": "8411519231038",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Plumon Renovador Juntas Baño Sano Sista 7 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199423531_1.jpg",
+    "sku": "7501199423531",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Blanco Tubo 162 Ml Dap Alex Plus 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70798340732_1.jpg",
+    "sku": "70798340732",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Sista Elastomérico Blanco 280 Ml Sista 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199426297_1.jpg",
+    "sku": "7501199426297",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Silicon Blanco Sellaceys Ceys 50 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519220216_1.jpg",
+    "sku": "8411519220216",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo De Montaje Montack Ceys 100 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772364_1.jpg",
+    "sku": "8411519772364",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo De Montaje Montack Ceys 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772524_1.jpg",
+    "sku": "8411519772524",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo Sellador Blanco Total Tech Ceys 125 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772326_1.jpg",
+    "sku": "8411519772326",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Cinta Sujetadora Con Adhesivo De Alta Re Velcro 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967905958_1.jpg",
+    "sku": "75967905958",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Espuma De Poliuretano Almendra Spray 340 G Dap Max Fill 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75650000335_1.jpg",
+    "sku": "75650000335",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Contacto Resistol 5000 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501028812024_1.jpg",
+    "sku": "7501028812024",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Contacto Resistol 5000 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501028812208_1.jpg",
+    "sku": "7501028812208",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Epoxico Ceys Retrovisores 1 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519510010_1.jpg",
+    "sku": "8411519510010",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pegamento Instantaneo Cianoacrilato Ceys Super Ceys 5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519191080_1.jpg",
+    "sku": "8411519191080",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Almendra Cartucho 300 Ml Dap Dynaflex 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70798340886_1.jpg",
+    "sku": "70798340886",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Blanco Cartucho 290 Ml Ceys 507216 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772166_1.jpg",
+    "sku": "8411519772166",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Blanco Cartucho 300 Ml Dap Alex 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70798340701_1.jpg",
+    "sku": "70798340701",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Cedro Cartucho 300 Ml Dap Dynaflex 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70798340916_1.jpg",
+    "sku": "70798340916",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Sista Elastomérico 280 Ml Sista Negro 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199426310_1.jpg",
+    "sku": "7501199426310",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Sista Elastomérico Almendra 280 Ml Sista 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199426259_1.jpg",
+    "sku": "7501199426259",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Silicon Acrilico Blanco Ceys Cocinas Y Baños 70 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519755473_1.jpg",
+    "sku": "8411519755473",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo De Montaje Montack Ceys 100 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519110173_1.jpg",
+    "sku": "8411519110173",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Adhesivo De Montaje Montack Ceys 450 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411519772340_1.jpg",
+    "sku": "8411519772340",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Correa Organizadora Ch De 40.64 X 2.54 C Velcro 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75967301200_1.jpg",
+    "sku": "75967301200",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Persiana Enrollable Novacort Beige .70 M 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024317646_1.jpg",
+    "sku": "7501024317646",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Pistola De Silicon Pegatodo De 40w Steren Her-245 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506250920509_1.jpg",
+    "sku": "7506250920509",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Negro Cartucho 300 Ml Dap Dynaflex 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70798340763_1.jpg",
+    "sku": "70798340763",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Blanco Cartucho 300 Ml Dap Alex Plus 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70798340718_1.jpg",
+    "sku": "70798340718",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Blanco Cartucho 300 Ml Dap Dynaflex 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70798340749_1.jpg",
+    "sku": "70798340749",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Gris Cartucho 300 Ml Dap Concreto 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70798340787_1.jpg",
+    "sku": "70798340787",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Silicona 100% Acética Uso General Transparente Tubo 83ml Dap 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7079800753_1.jpg",
+    "sku": "7079800753",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Sellador Sista Elastomérico Gris 280 Ml Sista 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501199426273_1.jpg",
+    "sku": "7501199426273",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  },
+  {
+    "titulo": "Uno Para Todo Cristal Resistol 290 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4015000437578_1.jpg",
+    "sku": "4015000437578",
+    "categorias": "Ferretería, Autos y Jardinería",
+    "subcategoria": "Pegamentos y Adhesivos"
+  }
+]

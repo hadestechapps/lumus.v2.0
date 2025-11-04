@@ -1,0 +1,541 @@
+[
+  {
+    "titulo": "Detergente Lavatrastes Salvo Limon 1.4 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435108249_1.jpg",
+    "sku": "7500435108249",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Axion Limon 900 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546052977_1.jpg",
+    "sku": "7509546052977",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Polvo Bicloro Ajax 582 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035910089_1.jpg",
+    "sku": "7501035910089",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Liquido Lavatrastes Axion Limon Vinagre 900 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546684260_1.jpg",
+    "sku": "7509546684260",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Salvo Limon 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506339304824_1.jpg",
+    "sku": "7506339304824",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Axion Limon 1.4 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546073651_1.jpg",
+    "sku": "7509546073651",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Axion Limon 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546051932_1.jpg",
+    "sku": "7509546051932",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Toque Crema Axion Avena 640 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546076171_1.jpg",
+    "sku": "7509546076171",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Power Clean Salvo 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506309807928_1.jpg",
+    "sku": "7506309807928",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Power Clean Salvo 1.2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435122719_1.jpg",
+    "sku": "7500435122719",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Complete Axion 1.1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546078915_1.jpg",
+    "sku": "7509546078915",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Pasta Axion Lima Limon 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/99176263982_1.jpg",
+    "sku": "99176263982",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes 7 En 1 Axion Power Fresh 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546697468_1.jpg",
+    "sku": "7509546697468",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Natural Essential Axion Eucalipto Y Citricos 1.1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546655994_1.jpg",
+    "sku": "7509546655994",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes 7 En 1 Axion Power Fresh 900 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546697475_1.jpg",
+    "sku": "7509546697475",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Salvo Limon 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435108256_1.jpg",
+    "sku": "7500435108256",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Biodegradable Kuxtal Clavo Y Bergamota 820 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503025939346_1.jpg",
+    "sku": "7503025939346",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Triple Poder Salvo Limon 640 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435146685_1.jpg",
+    "sku": "7500435146685",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Liquido Lavatrastes Sensorial Axion Frutos Rojos 1.1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546687377_1.jpg",
+    "sku": "7509546687377",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Salvo Limon 900 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506195197004_1.jpg",
+    "sku": "7506195197004",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Salvo Limon 300 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506195196984_1.jpg",
+    "sku": "7506195196984",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes X-Treme Axion Limon 1.1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546677897_1.jpg",
+    "sku": "7509546677897",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Lavavajillas En Polvo Finish Original 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002910006938_1.jpg",
+    "sku": "8002910006938",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Dawn Poder Desengrasante 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435247108_1.jpg",
+    "sku": "7500435247108",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Cuidado De Manos Axion Avena Y Vitamina E 1.1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546690094_1.jpg",
+    "sku": "7509546690094",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Lavavajillas En Capsula Finish Original 242 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7891035024368_1.jpg",
+    "sku": "7891035024368",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Pure Salvo 1.2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435147910_1.jpg",
+    "sku": "7500435147910",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Liquido Axion Green Tea 2.8 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546652085_1.jpg",
+    "sku": "7509546652085",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Polvo Axion Limon 720 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546073422_1.jpg",
+    "sku": "7509546073422",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Poder 360 Salvo 900 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435252249_1.jpg",
+    "sku": "7500435252249",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Abrillantador Y Enjuague De Lavavajillas Finish Original 400 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7791130002431_1.jpg",
+    "sku": "7791130002431",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Degreasing Power Dawn Escencia Azul 2.6 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435232104_1.jpg",
+    "sku": "7500435232104",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Pure Salvo 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435147903_1.jpg",
+    "sku": "7500435147903",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Gentle Clean Dawn Rosewood 1.2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435186605_1.jpg",
+    "sku": "7500435186605",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Complete Axion 640 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546076218_1.jpg",
+    "sku": "7509546076218",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Degreasing Power Dawn Escencia Azul 1.2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435232128_1.jpg",
+    "sku": "7500435232128",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Complete Axion 1.1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546078991_1.jpg",
+    "sku": "7509546078991",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Axion Limon 490 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546670591_1.jpg",
+    "sku": "7509546670591",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Salvo Sabila 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435258920_1.jpg",
+    "sku": "7500435258920",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Eficaz Limon 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501025423841_1.jpg",
+    "sku": "7501025423841",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Axion Limon 640 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546663357_1.jpg",
+    "sku": "7509546663357",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Biodegradable Kuxtal Lavanda 820 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500837000196_1.jpg",
+    "sku": "7500837000196",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Eficaz Limon 1.2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501025423964_1.jpg",
+    "sku": "7501025423964",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavavajillas En Tabletas Finish Doypack 30 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3059946160139_1.jpg",
+    "sku": "3059946160139",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavavajillas Platinum Cascade Escencia Fresca 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/30772155356_1.jpg",
+    "sku": "30772155356",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Polvo Salvo Limon 2.1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506195169964_1.jpg",
+    "sku": "7506195169964",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Biodegradable Kuxtal Clavo Y Bergamota 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502319270035_1.jpg",
+    "sku": "7502319270035",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Powerwash Dawn 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37000523666_1.jpg",
+    "sku": "37000523666",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Eficaz Ultra Limon 1.2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501025423056_1.jpg",
+    "sku": "7501025423056",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Lavavajillas En Tabletas Powerball Finish 15 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7791130963312_1.jpg",
+    "sku": "7791130963312",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Poder 360 Salvo 640 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435252270_1.jpg",
+    "sku": "7500435252270",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Desinf Cloralex 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501025406646_1.jpg",
+    "sku": "7501025406646",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Polvo Salvo Limon 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506195169995_1.jpg",
+    "sku": "7506195169995",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Eficaz Manzana 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501025423827_1.jpg",
+    "sku": "7501025423827",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Cuidado De Manos Axion Te Verde 1.4 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546697901_1.jpg",
+    "sku": "7509546697901",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Powerwash Dawn Aroma Fresco 473 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37000523642_1.jpg",
+    "sku": "37000523642",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Eficaz Frutos Rojos 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501025423872_1.jpg",
+    "sku": "7501025423872",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Eficaz Frescura Frutal 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501025423896_1.jpg",
+    "sku": "7501025423896",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Limpieza Suave Dawn 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435247092_1.jpg",
+    "sku": "7500435247092",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Biodegradable Kuxtal Carbon Activo 820 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500837000110_1.jpg",
+    "sku": "7500837000110",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Biodegradable Kuxtal Lavanda 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502319270059_1.jpg",
+    "sku": "7502319270059",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes X-Treme Axion Limon 640 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7509546677880_1.jpg",
+    "sku": "7509546677880",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Eficaz Ultra Limon 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501025423049_1.jpg",
+    "sku": "7501025423049",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Scrub Daddy Limon Fresco 900 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502279106108_1.jpg",
+    "sku": "7502279106108",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Biodegradable By Bio Crystal Limón &amp; Lavanda 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502268989316_1.jpg",
+    "sku": "7502268989316",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Free & Clear Dawn Aroma Limón 2.6 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435220293_1.jpg",
+    "sku": "7500435220293",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Scrub Daddy Flor De Cerezo 900 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502279106139_1.jpg",
+    "sku": "7502279106139",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Scrub Daddy Vainilla Francesa 900 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502279106146_1.jpg",
+    "sku": "7502279106146",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Biodegradable Kuxtal Carbon Activo 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502319270042_1.jpg",
+    "sku": "7502319270042",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Ultra Gain Ralladura De Limon 2.6 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435184885_1.jpg",
+    "sku": "7500435184885",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Salvo Sabila 1.2 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435258937_1.jpg",
+    "sku": "7500435258937",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Dawn Apple Blossom 2.6 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500435188449_1.jpg",
+    "sku": "7500435188449",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Lavatrastes Scrub Daddy Bruma Marina 900 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502279106115_1.jpg",
+    "sku": "7502279106115",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Liquido Lavatrastes Cevre Brises Brisa Citrica 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503039601864_1.jpg",
+    "sku": "7503039601864",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Liquido Lavatrastes Cevre Brises Manzanilla Aloe Vera 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503039601840_1.jpg",
+    "sku": "7503039601840",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Detergente Liquido Lavatrastes Cevre Brises Jugosa Sandia 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503039601833_1.jpg",
+    "sku": "7503039601833",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  },
+  {
+    "titulo": "Lavatrastes En Pastilla Areca 4 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503024483451_1.jpg",
+    "sku": "7503024483451",
+    "categorias": "Limpieza del Hogar",
+    "subcategoria": "Lavatrastes"
+  }
+]

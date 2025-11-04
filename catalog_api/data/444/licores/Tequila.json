@@ -1,0 +1,1360 @@
+[
+  {
+    "titulo": "Tequila Cristalino Reposado 100% Agave Jose Cuervo Tradicional 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035012356_1.jpg",
+    "sku": "7501035012356",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Extra Añejo 100%Agave Centinela Eterno 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787093057_1.jpg",
+    "sku": "749787093057",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Cristalino Diamante Maestro Dobel 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014848_1.jpg",
+    "sku": "7501035014848",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Jose Cuervo Tradicional 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035012035_1.jpg",
+    "sku": "7501035012035",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Jose Cuervo Tradicional 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035012271_1.jpg",
+    "sku": "7501035012271",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Gran Centenario 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501048810017_1.jpg",
+    "sku": "7501048810017",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave El Destilador 1.5 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501233711761_1.jpg",
+    "sku": "7501233711761",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Plata Centenario 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501048810116_1.jpg",
+    "sku": "7501048810116",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Jose Cuervo Especial 990 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035010543_1.jpg",
+    "sku": "7501035010543",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Mas Mini Tequila Cabrito 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787600163_1.jpg",
+    "sku": "749787600163",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Gran Centenario 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501048810307_1.jpg",
+    "sku": "7501048810307",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino 100% Agave Don Julio 70 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000281056265_1.jpg",
+    "sku": "5000281056265",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Don Julio 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000281056272_1.jpg",
+    "sku": "5000281056272",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Jose Cuervo Especial 990 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035010550_1.jpg",
+    "sku": "7501035010550",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Añejo 100% Agave 1800 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035013483_1.jpg",
+    "sku": "7501035013483",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Azul Centenario 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501048840267_1.jpg",
+    "sku": "7501048840267",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Antiguo De Herradura 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607007955_1.jpg",
+    "sku": "744607007955",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Herradura 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607008068_1.jpg",
+    "sku": "744607008068",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Jose Cuervo Tradicional 695 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035012028_1.jpg",
+    "sku": "7501035012028",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Don Julio 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000281056241_1.jpg",
+    "sku": "5000281056241",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Siete Leguas 1000 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501151010014_1.jpg",
+    "sku": "7501151010014",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Destilado De Agave El Capricho 1000 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000955217_1.jpg",
+    "sku": "7503000955217",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Herradura 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607000802_1.jpg",
+    "sku": "744607000802",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Ceniza Don Julio 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000281079868_1.jpg",
+    "sku": "5000281079868",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cazadores Reposado 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7640175660420_1.jpg",
+    "sku": "7640175660420",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Campo Azul 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/652341409365_1.jpg",
+    "sku": "652341409365",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Plata 100% Agave Tradicional Jose Cuervo 695 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026747131_1.jpg",
+    "sku": "7503026747131",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Maestro Dobel 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014817_1.jpg",
+    "sku": "7501035014817",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Azul Casamigos 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000281058382_1.jpg",
+    "sku": "5000281058382",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Herradura 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607008044_1.jpg",
+    "sku": "744607008044",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cazadores Blanco 950 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7640175660475_1.jpg",
+    "sku": "7640175660475",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Silver Patron 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/721733005888_1.jpg",
+    "sku": "721733005888",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave El Jimador 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607049108_1.jpg",
+    "sku": "744607049108",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Añejo 100% Agave Herradura 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607007900_1.jpg",
+    "sku": "744607007900",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Don Julio 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000281056258_1.jpg",
+    "sku": "5000281056258",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Orendain 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501079400010_1.jpg",
+    "sku": "7501079400010",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Reserva 1800 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035013117_1.jpg",
+    "sku": "7501035013117",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado El Charro 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380113014_1.jpg",
+    "sku": "759380113014",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata Mas Tequila 200 Ml Don Ramón 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052806020_1.jpg",
+    "sku": "7501052806020",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Sauza Hornitos 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005617512_1.jpg",
+    "sku": "7501005617512",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Viuda De Romero 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501043722230_1.jpg",
+    "sku": "7501043722230",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave El Jimador 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607048101_1.jpg",
+    "sku": "744607048101",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Reserva 1800 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035013124_1.jpg",
+    "sku": "7501035013124",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Cristalino 100% Agave Gran Centenario Ultra 695 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035040540_1.jpg",
+    "sku": "7501035040540",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Hornitos 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005617505_1.jpg",
+    "sku": "7501005617505",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Mixto Campo Azul 1000 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/652341020010_1.jpg",
+    "sku": "652341020010",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave 1800 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035013018_1.jpg",
+    "sku": "7501035013018",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco El Tequileño 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501398219911_1.jpg",
+    "sku": "7501398219911",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Reposado 100% Agave Antiguo De Herradura 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607007023_1.jpg",
+    "sku": "744607007023",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Hornitos 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005617482_1.jpg",
+    "sku": "7501005617482",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Corralejo 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000677027_1.jpg",
+    "sku": "7503000677027",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cazadores Reposado 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7640175660437_1.jpg",
+    "sku": "7640175660437",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila 100% Agave Patron Añejo Cristalino 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/721733006052_1.jpg",
+    "sku": "721733006052",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Gran Centenario 695 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501048810406_1.jpg",
+    "sku": "7501048810406",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave 1942 Don Julio 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506064300344_1.jpg",
+    "sku": "7506064300344",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Maestro Dobel 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014831_1.jpg",
+    "sku": "7501035014831",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Espolon 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/664804001313_1.jpg",
+    "sku": "664804001313",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Patron 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/721733005895_1.jpg",
+    "sku": "721733005895",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 7 Leguas 100% Agave 1000 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501151010021_1.jpg",
+    "sku": "7501151010021",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Espolon Chardonnay 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/664804001337_1.jpg",
+    "sku": "664804001337",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Gran Centenario 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501048810208_1.jpg",
+    "sku": "7501048810208",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Maestro Dobel 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014824_1.jpg",
+    "sku": "7501035014824",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Reserva De La Familia 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014732_1.jpg",
+    "sku": "7501035014732",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado El Tequileño 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501398189917_1.jpg",
+    "sku": "7501398189917",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Azul Casamigos 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000281058399_1.jpg",
+    "sku": "5000281058399",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Don Ramon Punta Diamante 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/638478000163_1.jpg",
+    "sku": "638478000163",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado El Charro 1.75 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380113083_1.jpg",
+    "sku": "759380113083",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Jarana 1.75 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501043710596_1.jpg",
+    "sku": "7501043710596",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Mas 2 Tequilas 200 Ml Don Ramón 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052806037_1.jpg",
+    "sku": "7501052806037",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Reposado 100% Agave El Jimador 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607006972_1.jpg",
+    "sku": "744607006972",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Mayorazgo 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501043721622_1.jpg",
+    "sku": "7501043721622",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Platino Reserva De La Familia 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014596_1.jpg",
+    "sku": "7501035014596",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Platinum Blanco El Tequileño 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501398100448_1.jpg",
+    "sku": "7501398100448",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Hacienda De Tepa 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380117081_1.jpg",
+    "sku": "759380117081",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo Cristalino Mas Whiskey Herradura 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607209465_1.jpg",
+    "sku": "744607209465",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo Cristalino Platinium Don Ramon 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/638478000354_1.jpg",
+    "sku": "638478000354",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave El Destilador 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501233709881_1.jpg",
+    "sku": "7501233709881",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Clasico Centinela 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787100052_1.jpg",
+    "sku": "749787100052",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Suave 100% Agave Arette 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/704228202009_1.jpg",
+    "sku": "704228202009",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Centinela 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787000024_1.jpg",
+    "sku": "749787000024",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Jarana 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501043710565_1.jpg",
+    "sku": "7501043710565",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Suave 100% Agave Arette 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/704228203006_1.jpg",
+    "sku": "704228203006",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cazadores Añejo 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7640175660161_1.jpg",
+    "sku": "7640175660161",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo Patron 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/721733005901_1.jpg",
+    "sku": "721733005901",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Herradura 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607008037_1.jpg",
+    "sku": "744607008037",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Tres Generaciones 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005618366_1.jpg",
+    "sku": "7501005618366",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Azul Casamigos 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000281058375_1.jpg",
+    "sku": "5000281058375",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Puro De Agave El Tesoro 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80686005919_1.jpg",
+    "sku": "80686005919",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo Gran Reserva El Tequileño 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501398100578_1.jpg",
+    "sku": "7501398100578",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Hacienda De Tepa 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380119115_1.jpg",
+    "sku": "759380119115",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Leyenda Del Milagro 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/663191011011_1.jpg",
+    "sku": "663191011011",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Ollitas 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501079401697_1.jpg",
+    "sku": "7501079401697",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Volcan De Mi Tierra 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503023842013_1.jpg",
+    "sku": "7503023842013",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco Tahona Cascahuin 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/718783000017_1.jpg",
+    "sku": "718783000017",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Añejo Centenario 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035040502_1.jpg",
+    "sku": "7501035040502",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Reposado 100% Agave Tierra Noble 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/836508000088_1.jpg",
+    "sku": "836508000088",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Fresa Picosa Jose Cuervo Especial 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035011939_1.jpg",
+    "sku": "7501035011939",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Negro Zafiro 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/652341408733_1.jpg",
+    "sku": "652341408733",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Campo Azul 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/652341409372_1.jpg",
+    "sku": "652341409372",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Corralejo 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000677010_1.jpg",
+    "sku": "7503000677010",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Altos Infusionado Café 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503032994574_1.jpg",
+    "sku": "7503032994574",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Anejo 100% Agave Patron 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/721733005512_1.jpg",
+    "sku": "721733005512",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo El Destilador 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501233709836_1.jpg",
+    "sku": "7501233709836",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Espolon 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/664804001344_1.jpg",
+    "sku": "664804001344",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Centinela 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787300018_1.jpg",
+    "sku": "749787300018",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Casa Dragones Barrel Blend 375 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850005002482_1.jpg",
+    "sku": "850005002482",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Maestro Dobel 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035043138_1.jpg",
+    "sku": "7501035043138",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Gran Centenario 3 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501048840076_1.jpg",
+    "sku": "7501048840076",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Gran Orendain 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501079400652_1.jpg",
+    "sku": "7501079400652",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo Black Barrel Hornitos 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005617468_1.jpg",
+    "sku": "7501005617468",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo Cristalino El Destilador 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501233711990_1.jpg",
+    "sku": "7501233711990",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo Cristalino Orgánico Reserva De La Familia 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035016514_1.jpg",
+    "sku": "7501035016514",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Casa Dragones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/736040532743_1.jpg",
+    "sku": "736040532743",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Centinela 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787100021_1.jpg",
+    "sku": "749787100021",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Ollitas 375 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501079401741_1.jpg",
+    "sku": "7501079401741",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Pavito Maestro Dobel 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014138_1.jpg",
+    "sku": "7501035014138",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino 100% Agave Mayorazgo 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501043722490_1.jpg",
+    "sku": "7501043722490",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Añejo 100% Agave Tres Generaciones 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005618373_1.jpg",
+    "sku": "7501005618373",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Extra Añejo 100%Agave Centinela Eterno 1.75 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787093064_1.jpg",
+    "sku": "749787093064",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Reposado 100% Agave Hornitos 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005617574_1.jpg",
+    "sku": "7501005617574",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Reposado 100% Agave Ollitas 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501079401796_1.jpg",
+    "sku": "7501079401796",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Casa Dragones 375 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850005002758_1.jpg",
+    "sku": "850005002758",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Don Ramon 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/638478000064_1.jpg",
+    "sku": "638478000064",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Don Ramon Punta Diamante 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/638478000453_1.jpg",
+    "sku": "638478000453",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Cabo Wabo 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/720815910133_1.jpg",
+    "sku": "720815910133",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Antiguo De Herradura 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607007948_1.jpg",
+    "sku": "744607007948",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Clasico De Centinela 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787000185_1.jpg",
+    "sku": "749787000185",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Hacienda De Tepa 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380118309_1.jpg",
+    "sku": "759380118309",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Herencia De Plata 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501054895572_1.jpg",
+    "sku": "7501054895572",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Ollitas 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501079401703_1.jpg",
+    "sku": "7501079401703",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Ollitas 375 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501079401758_1.jpg",
+    "sku": "7501079401758",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Don Nacho 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219450025_1.jpg",
+    "sku": "7502219450025",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Corralejo 3 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000677034_1.jpg",
+    "sku": "7503000677034",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Cristalino Hacienda De Tepa 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380117166_1.jpg",
+    "sku": "759380117166",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Cristalino Viuda De Romero 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501043723312_1.jpg",
+    "sku": "7501043723312",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Gran Reserva El Tequileño 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501398100455_1.jpg",
+    "sku": "7501398100455",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Mas Mini Tequila 3 Caballos 1000 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380118637_1.jpg",
+    "sku": "759380118637",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo Flecha Azul 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850013524044_1.jpg",
+    "sku": "850013524044",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave El Jimador 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607043106_1.jpg",
+    "sku": "744607043106",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Añejo 100% Agave Antigua Cruz 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380113922_1.jpg",
+    "sku": "759380113922",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Corralejo 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000677171_1.jpg",
+    "sku": "7503000677171",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Carlitos 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503029829148_1.jpg",
+    "sku": "7503029829148",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 100% Agave Azul Zafarancho 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/733270200510_1.jpg",
+    "sku": "733270200510",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Blanco 1940 Campo Azul 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503022261594_1.jpg",
+    "sku": "7503022261594",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino 100% Agave Herencia Historico 5 Años 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501054837152_1.jpg",
+    "sku": "7501054837152",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Añejo 100% Agave Antigua Cruz 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380119443_1.jpg",
+    "sku": "759380119443",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Añejo 100% Agave Cosmico 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500462857103_1.jpg",
+    "sku": "7500462857103",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Añejo 100% Agave Tres Generaciones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005617284_1.jpg",
+    "sku": "7501005617284",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Añejo 100% Agave Don Nacho 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219450902_1.jpg",
+    "sku": "7502219450902",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Añejo 100% Agave Luna Azul 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011148097_1.jpg",
+    "sku": "7503011148097",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Extra Añejo Mestro Dobel 50 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026747032_1.jpg",
+    "sku": "7503026747032",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Extra Añejo 100%Agave Centinela Eterno 3 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/749787093088_1.jpg",
+    "sku": "749787093088",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Extra Añejo 100%Agave Maestro Dobel 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014176_1.jpg",
+    "sku": "7501035014176",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Cristalino Reposado El Tequileño 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501398100585_1.jpg",
+    "sku": "7501398100585",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Anejo 100% Agave 1800 Milenio 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035013476_1.jpg",
+    "sku": "7501035013476",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Anejo 100% Agave Atelier Maestro Dobel 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035043107_1.jpg",
+    "sku": "7501035043107",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo Enemigo 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503041486015_1.jpg",
+    "sku": "7503041486015",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Puro De Agave Don Nacho Tributo 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219450032_1.jpg",
+    "sku": "7502219450032",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Agave 1800 Milenio 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026747049_1.jpg",
+    "sku": "7503026747049",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Agave Seleccion Suprema De Herradura 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607005203_1.jpg",
+    "sku": "744607005203",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Agave Sauza Xa Edicion Limitada 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005616966_1.jpg",
+    "sku": "7501005616966",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Agave Reserva De La Familia 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035010802_1.jpg",
+    "sku": "7501035010802",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Agave Reserva De La Familia 2.5 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035010819_1.jpg",
+    "sku": "7501035010819",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Agave Maestro Dobel 50 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014268_1.jpg",
+    "sku": "7501035014268",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Agave Gran Centenario Leyendas 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501048840366_1.jpg",
+    "sku": "7501048840366",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Agave Don Nacho Extra Premium 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219450520_1.jpg",
+    "sku": "7502219450520",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo 100% Agave Atelier Maestro Dobel 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035043374_1.jpg",
+    "sku": "7501035043374",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Extra Añejo Más Kit Coctelería Maestro Dobel 50 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501035014152_1.jpg",
+    "sku": "7501035014152",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Joven 3 Caballos 940 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380113229_1.jpg",
+    "sku": "759380113229",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Don Ramon Platinium 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/638478001023_1.jpg",
+    "sku": "638478001023",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Tres Generaciones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005617291_1.jpg",
+    "sku": "7501005617291",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Plata 100% Agave Severo 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021034458_1.jpg",
+    "sku": "7503021034458",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Flecha Azul 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850013524020_1.jpg",
+    "sku": "850013524020",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Volcan De Mi Tierra 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503023842204_1.jpg",
+    "sku": "7503023842204",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Puro De Agave Don Nacho Tributo 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219450018_1.jpg",
+    "sku": "7502219450018",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Zafarancho 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/733270200527_1.jpg",
+    "sku": "733270200527",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Antigua Cruz 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380113953_1.jpg",
+    "sku": "759380113953",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Hacienda De Tepa 1.75 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380116169_1.jpg",
+    "sku": "759380116169",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave El Charro 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759380117791_1.jpg",
+    "sku": "759380117791",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Teremana 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464274885_1.jpg",
+    "sku": "7500464274885",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Tres Generaciones 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005617307_1.jpg",
+    "sku": "7501005617307",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Reserva Del Señor 1 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501054811206_1.jpg",
+    "sku": "7501054811206",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Gran Orendain 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501079400645_1.jpg",
+    "sku": "7501079400645",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Don Nacho Extra Premium 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502219450506_1.jpg",
+    "sku": "7502219450506",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Corralejo 1.75 lt",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000677096_1.jpg",
+    "sku": "7503000677096",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Corralejo Triple Destilado 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000677263_1.jpg",
+    "sku": "7503000677263",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Los Arango 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503000677492_1.jpg",
+    "sku": "7503000677492",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Luna Azul 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011148028_1.jpg",
+    "sku": "7503011148028",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado 100% Agave Carlitos 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503029829155_1.jpg",
+    "sku": "7503029829155",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Cristalino Herradura 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744607009195_1.jpg",
+    "sku": "744607009195",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Cristalino Volcan De Mi Tierra 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503023842006_1.jpg",
+    "sku": "7503023842006",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Reposado Cristalino Platinium Don Ramon 700 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/638478000361_1.jpg",
+    "sku": "638478000361",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Tamarindo Don Ramon 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/638478000651_1.jpg",
+    "sku": "638478000651",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  },
+  {
+    "titulo": "Tequila Tamarindo 750ml Más 200 Ml Don Ramon 750 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501052805191_1.jpg",
+    "sku": "7501052805191",
+    "categorias": "Licores",
+    "subcategoria": "Tequila"
+  }
+]

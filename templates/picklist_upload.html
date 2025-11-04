@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Cargar Pick List</h2>
+<form method="post" enctype="multipart/form-data" class="mb-4">
+  <div class="mb-2">
+    <label>Archivo (CSV, XLSX, JSON, TXT, JPG/PNG o PDF)</label>
+    <input type="file" name="archivo" accept=".csv,.xlsx,.xls,.json,.txt,.jpg,.jpeg,.png,.pdf" capture="environment" required>
+    <small>Tip: en móvil, elige 'Cámara' para tomar foto del documento.</small>
+  </div>
+  <button class="btn btn-primary" type="submit">Subir</button>
+</form>
+
+<hr/>
+<h3>Planograma (Mapa de pasillos)</h3>
+<p>Guarda tu JSON en <a href="{{ url_for('admin_planograma') }}">Admin → Planograma</a>. Debe incluir opcionalmente <code>pasillos_order</code>, <code>sku_to_loc</code>, <code>categorias</code> y <code>keywords</code>.</p>
+<pre class="bg-light p-2" style="white-space: pre-wrap;">{
+  "pasillos_order": ["1","2","3","lácteos","salchiconeria","refrigeradores"],
+  "sku_to_loc": {"ABC123": {"pasillo":"2","rack":"A3"}},
+  "categorias": {"lacteos": "bunker lácteos"},
+  "keywords": {"yogurt": "lácteos"}
+}</pre>
+{% endblock %}

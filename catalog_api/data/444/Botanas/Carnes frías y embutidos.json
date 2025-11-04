@@ -1,0 +1,37 @@
+[
+  {
+    "titulo": "Carne Seca Original Steakos 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326381157_1.jpg",
+    "sku": "7500326381157",
+    "categorias": "Botanas",
+    "subcategoria": "Carnes frías y embutidos"
+  },
+  {
+    "titulo": "Carne Seca Original Steakos 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500326381140_1.jpg",
+    "sku": "7500326381140",
+    "categorias": "Botanas",
+    "subcategoria": "Carnes frías y embutidos"
+  },
+  {
+    "titulo": "Carne Seca Chile Limon Carnisnack 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019818039_1.jpg",
+    "sku": "7503019818039",
+    "categorias": "Botanas",
+    "subcategoria": "Carnes frías y embutidos"
+  },
+  {
+    "titulo": "Carne Seca Natural Carnisnack 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503015302105_1.jpg",
+    "sku": "7503015302105",
+    "categorias": "Botanas",
+    "subcategoria": "Carnes frías y embutidos"
+  },
+  {
+    "titulo": "Carne Seca Chile Limon Carnisnack 24 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503019818046_1.jpg",
+    "sku": "7503019818046",
+    "categorias": "Botanas",
+    "subcategoria": "Carnes frías y embutidos"
+  }
+]

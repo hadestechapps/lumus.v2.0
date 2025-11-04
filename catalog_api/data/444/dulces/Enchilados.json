@@ -1,0 +1,401 @@
+[
+  {
+    "titulo": "Gomitas Enchiladas Pica Fresa Vero 30 Pza 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759686943421_1.jpg",
+    "sku": "759686943421",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Salsa En Polvo Acidulada Tajin 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/633148101386_1.jpg",
+    "sku": "633148101386",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce De Tamarindo Enchilado Pulparindo De La Rosa 20 Pza 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725226000206_1.jpg",
+    "sku": "725226000206",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Mango Enchilado Balmoro 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7538129502509_1.jpg",
+    "sku": "7538129502509",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Chile En Polvo Sabor Tamarindo Pelon Chilito Rico 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501076120850_1.jpg",
+    "sku": "7501076120850",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Mango Enchilado Balmoro 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7538129510009_1.jpg",
+    "sku": "7538129510009",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce De Tamarindo Enchilado Tamborines 30 Pza 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/634130100516_1.jpg",
+    "sku": "634130100516",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce Enchilado Sabor Tamarindo Pelon Pelon Rico Mini 18 Pza 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/719886225086_1.jpg",
+    "sku": "719886225086",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce De Tamarindo Enchilado Tamborines 100 Pza 450 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/634130100011_1.jpg",
+    "sku": "634130100011",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Gomitas Enchiladas Manchat Sonrics 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011140783_1.jpg",
+    "sku": "7501011140783",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Gomitas Aritos Sandia Con Tajin Snak Club 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/87076568412_1.jpg",
+    "sku": "87076568412",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce De Tamarindo Enchilado Pulparindo De La Rosa Sin Azucar Añadida 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725226004570_1.jpg",
+    "sku": "725226004570",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulces Enchilados Skwinkles Salsaghuetti King Size 70 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/706460240467_1.jpg",
+    "sku": "706460240467",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulces Enchilados Sabor Tamarindo Skwinkles Chunk 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271914640_1.jpg",
+    "sku": "7502271914640",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Caramelo Suave Con Chile De La Rosa 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725226005843_1.jpg",
+    "sku": "725226005843",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce De Tamarindo Enchilado Pulparindo De La Rosa 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725226005850_1.jpg",
+    "sku": "725226005850",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta De Caramelo Grosella Con Chile Miguelito Forma De Raqueta 8 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503005897314_1.jpg",
+    "sku": "7503005897314",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulces Enchilados Sabor Sandía Chamoy Skwinkles Trozos 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271917726_1.jpg",
+    "sku": "7502271917726",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Piña Enchilada Balmoro 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7538129603503_1.jpg",
+    "sku": "7538129603503",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Gomitas Manguitos Enchilados Lucky Gummys 96 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744218121217_1.jpg",
+    "sku": "744218121217",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulces Enchilados Sabor Tamarindo Skwinkles Chunk 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271914619_1.jpg",
+    "sku": "7502271914619",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Salsa Agridulce Y Picante Con Tamarindo Pulparindo De La Rosa Splash 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725226006062_1.jpg",
+    "sku": "725226006062",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta De Caramelo Sandía Enchilada Miguelito 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503005897420_1.jpg",
+    "sku": "7503005897420",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce De Tamarindo Sin Chile Pulparindo De La Rosa 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725226004594_1.jpg",
+    "sku": "725226004594",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Salsa Agridulce Con Mango Y Tamarindo Pulparindo De La Rosa Splash 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725226006079_1.jpg",
+    "sku": "725226006079",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Gomitas Aritos De Mango Con Tajin Snak Club 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/87076568375_1.jpg",
+    "sku": "87076568375",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta De Caramelo Sabor Mango Enchilado Miguelito 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503005897390_1.jpg",
+    "sku": "7503005897390",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce De Tamarindo Con Relleno De Pulpa Pulparindots De La Rosa 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725226005836_1.jpg",
+    "sku": "725226005836",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Gomitas Aritos Durazno Con Tajin Snak Club 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/87076568399_1.jpg",
+    "sku": "87076568399",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Gomitas Ositos Con Tajin Snak Club 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/87076568351_1.jpg",
+    "sku": "87076568351",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce Enchilado Sabor Tamarindo Pelonetes Pelon Rico 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/719886400070_1.jpg",
+    "sku": "719886400070",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta Enchilada Sabor Tamarindo Pelon Pelon Rico 21 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/719886250330_1.jpg",
+    "sku": "719886250330",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce Enchilado Sabor Tamarindo Pelon Pelon Rico 12 Pza 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/719886211737_1.jpg",
+    "sku": "719886211737",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Gomitas Enchiladas Sabor Mango Picagomas Vero 100 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759686661127_1.jpg",
+    "sku": "759686661127",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta Sandibrocha Vero 40 Piezas 640 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759686241121_1.jpg",
+    "sku": "759686241121",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce Enchilado Sabor Tamarindo Pelon Pelon Rico 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/719886211713_1.jpg",
+    "sku": "719886211713",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce Enchilado De Tamarindo Bola Pulparindin Pulparindin 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/725226002194_1.jpg",
+    "sku": "725226002194",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce Enchilado Sabor Tamarindo Pelon Pelonazo 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/719886211898_1.jpg",
+    "sku": "719886211898",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Mango Enchilado Limon Balmoro 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7538129702503_1.jpg",
+    "sku": "7538129702503",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce Enchilado Sabor Tamarindo Pelonetes Pelon Rico 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75064631_1.jpg",
+    "sku": "75064631",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Tamarindo Con Chile Chilecito Checolines 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503009957281_1.jpg",
+    "sku": "7503009957281",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Gomitas Enchiladas Sabor Sandía Lucas 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916217_1.jpg",
+    "sku": "7502271916217",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta De Gomita Sabor Piña Pica Fresa Vero Cubierta De Chile 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622202322563_1.jpg",
+    "sku": "7622202322563",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paletas Enchiladas De Mango Vero 40 Piezas 560 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503030374675_1.jpg",
+    "sku": "7503030374675",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Gomitas Enchiladas Ositos Acidul 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501206901168_1.jpg",
+    "sku": "7501206901168",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Mango Enchilado Extreme Balmoro 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7538129802500_1.jpg",
+    "sku": "7538129802500",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Dulce Enchilado Sabor Tamarindo 18 Piezas Pelon 378 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/719886250323_1.jpg",
+    "sku": "719886250323",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta De Caramelo Sabor Fresa Enchilada Miguelito Forma De Elote 12 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503005897321_1.jpg",
+    "sku": "7503005897321",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Mango Kent Deshidratado Natural Señor Mango Sin Gluten Y Vegano 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464595201_1.jpg",
+    "sku": "7500464595201",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta De Caramelo Sabor Piña Con Chile Miguelito 168 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503005897451_1.jpg",
+    "sku": "7503005897451",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta De Caramelo Sabor Sandía Chile Lucas Lenwas 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271919775_1.jpg",
+    "sku": "7502271919775",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paletas Enchiladas Bomba Chile Vero 600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/759686864122_1.jpg",
+    "sku": "759686864122",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Mango Kent Deshidratado Enchilado Señor Mango Sin Gluten Y Vegano 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464595218_1.jpg",
+    "sku": "7500464595218",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta De Caramelo Sabor Mango Con Chile Lucas Lenwas 560 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271918303_1.jpg",
+    "sku": "7502271918303",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paletas Enchiladas Pachicleta Fuego Pachicleta 520 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/744218007023_1.jpg",
+    "sku": "744218007023",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Surtido De Pulpas De Sabores Frutales Hersheys Crayón 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/719886120183_1.jpg",
+    "sku": "719886120183",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  },
+  {
+    "titulo": "Paleta De Caramelo Sabor Mango Con Chile Lucas Lenwas 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271918266_1.jpg",
+    "sku": "7502271918266",
+    "categorias": "Dulces",
+    "subcategoria": "Enchilados"
+  }
+]

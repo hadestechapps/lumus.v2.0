@@ -1,0 +1,249 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Atenea Web{% endblock %}</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  
+  <style>
+  :root {
+    --splash-bg: #0b1220;
+    --splash-fg: #ffffff;
+    --splash-subtle: rgba(255,255,255,.6);
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --splash-bg: #f8f9fa;
+      --splash-fg: #111827;
+      --splash-subtle: rgba(0,0,0,.55);
+    }
+  }
+
+  .app-splash {
+    position: fixed;
+    inset: 0;
+    z-index: 20000; /* por encima del navbar/modals */
+    display: grid;
+    place-items: center;
+    background:
+      radial-gradient(1200px 600px at 50% -10%, rgba(99,102,241,.10), transparent 50%),
+      var(--splash-bg);
+    color: var(--splash-fg);
+    transition: opacity .35s ease, visibility .35s ease;
+  }
+  .app-splash.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .app-splash-card {
+    text-align: center;
+    padding: 2rem 2.5rem;
+    border-radius: 1.25rem;
+    background: rgba(255,255,255,.04);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    max-width: 420px;
+    width: 92%;
+  }
+  .app-splash-logo {
+    width: 72px; height: 72px; border-radius: 18px;
+    display: inline-grid; place-items: center;
+    margin: 0 auto 1rem;
+    background: rgba(0,0,0,.2);
+    overflow: hidden;
+  }
+  .app-splash-logo img {
+    width: 100%; height: 100%; object-fit: cover;
+  }
+  .app-splash-title {
+    font-weight: 700; font-size: 1.25rem; line-height: 1.2;
+    letter-spacing: .2px; margin-bottom: .25rem;
+  }
+  .app-splash-sub {
+    font-size: .95rem; color: var(--splash-subtle);
+  }
+  .app-spinner {
+    display: inline-block;
+    width: 28px; height: 28px;
+    border: 3px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    margin: 1.25rem 0 .25rem;
+    animation: appspin .8s linear infinite;
+  }
+  @keyframes appspin { to { transform: rotate(360deg) } }
+
+  /* Accesibilidad: reduce motion */
+  @media (prefers-reduced-motion: reduce) {
+    .app-splash { transition: none; }
+    .app-spinner { animation: none; }
+  }
+</style>
+
+  <link href="{{ url_for('static', filename='app.css') }}" rel="stylesheet">
+</head>
+<body>
+  <div id="app-splash" class="app-splash" role="alert" aria-live="polite" aria-busy="true">
+  <div class="app-splash-card">
+    <div class="app-splash-logo" aria-hidden="true">
+      <!-- Pon tu logo en /static/logo.svg (o PNG). Si no, queda el fallback -->
+     <img src="https://i.postimg.cc/KYP2HFy6/Pagkaki-Full.png" 
+     alt="Logo" 
+     height="36">
+    </div>
+    <div class="app-splash-title">Atenea Web · Inventario.Sistema</div>
+    <div class="app-splash-sub">Cargando…</div>
+    <div class="app-spinner" aria-hidden="true"></div>
+  </div>
+</div>
+
+<nav class="navbar navbar-expand-lg bg-white">
+  <div class="container-fluid">
+   <a class="navbar-brand d-flex align-items-center" href="{{ url_for('home') }}">
+  <img src="https://i.postimg.cc/KYP2HFy6/Pagkaki-Full.png"
+       alt="Supermercado" height="76" class="me-2">
+</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('buscar') }}">Buscador</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('comanda_nueva') }}">Pedir producto</a></li>
+        {% if current_user.is_authenticated %}
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('inventario') }}">Inventario</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('inventario') }}">Categorías</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('educacion_list') }}">Educación</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('nightboards.board') }}">Comandas nocturnas</a></li>
+        
+  <li></li><a class="nav-link" href="{{ url_for('picklist_upload') }}">Pick List</a></li>
+        {% if current_user.role in ['admin','bodeguero'] %}
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('admin_dashboard') }}">Admin</a></li>
+        {% endif %}
+        {% endif %}
+      </ul>
+      <div class="d-flex">
+        {% if current_user.is_authenticated %}
+          <span class="me-3 small">👤 {{ current_user.email }} <span class="badge text-bg-secondary">{{ current_user.role }}</span></span>
+          <a class="btn btn-outline-danger btn-sm" href="{{ url_for('logout') }}">Salir</a>
+        {% else %}
+          <a class="btn btn-outline-primary btn-sm" href="{{ url_for('login') }}">Entrar</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+ 
+
+<form class="d-flex ms-auto me-2" role="search" method="get" action="{{ url_for('buscar') }}">
+  <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar" name="q">
+</form>
+</nav>
+
+
+<main class="container py-3">
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      {% for category, message in messages %}
+        <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+          {{ message|safe }}
+          <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+      {% endfor %}
+    {% endif %}
+  {% endwith %}
+  {% block content %}{% endblock %}
+</main>
+
+<!-- Barra inferior fija con íconos -->
+<nav class="navbar fixed-bottom bg-light border-top py-1">
+  <div class="container-fluid d-flex justify-content-around text-center">
+
+    <!-- HOME -->
+    <a href="{{ url_for('home') }}" class="text-dark text-decoration-none">
+      <i class="bi bi-house-door fs-4 d-block"></i>
+      <small>Inicio</small>
+    </a>
+
+    <!-- BUSCAR -->
+    <a href="{{ url_for('buscar') }}" class="text-dark text-decoration-none">
+      <i class="bi bi-search fs-4 d-block"></i>
+      <small>Buscar</small>
+    </a>
+
+    <!-- SOLICITAR -->
+    <a href="{{ url_for('comanda_nueva') }}" class="text-primary text-decoration-none">
+      <i class="bi bi-cart-plus fs-4 d-block"></i>
+      <small>Solicitar</small>
+    </a>
+
+    <!-- ADMIN (solo si está logueado como admin o bodeguero) -->
+    {% if current_user.is_authenticated and current_user.role in ['admin','bodeguero'] %}
+      <a href="{{ url_for('admin_dashboard') }}" class="text-dark text-decoration-none">
+        <i class="bi bi-gear fs-4 d-block"></i>
+        <small>Admin</small>
+      </a>
+    {% endif %}
+
+  </div>
+
+<form class="d-flex ms-auto me-2" role="search" method="get" action="{{ url_for('buscar') }}">
+  <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar" name="q">
+</form>
+</nav>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+{% block scripts %}{% endblock %}
+<script>
+  (function () {
+    const splash = document.getElementById('app-splash');
+    if (!splash) return;
+
+    // Cambia a false si quieres que aparezca en cada carga, no solo la primera de la sesión
+    const showOncePerSession = true;
+
+    // Si ya lo vieron en esta sesión, ocúltalo de entrada
+    if (showOncePerSession && sessionStorage.getItem('appSplashShown') === '1') {
+      splash.classList.add('hidden');
+      return;
+    }
+
+    // Marca como visto para la sesión actual
+    if (showOncePerSession) {
+      try { sessionStorage.setItem('appSplashShown', '1'); } catch {}
+    }
+
+    // Ocultar cuando la página termina de cargar
+    const hide = () => {
+      // pequeño delay para que se note el fade y evitar "flash"
+      setTimeout(() => {
+        splash.classList.add('hidden');
+        // remueve del DOM tras la transición (opcional)
+        setTimeout(() => { splash.remove?.(); }, 400);
+      }, 350);
+    };
+
+    // Si la página ya está lista, ocultamos; si no, esperamos
+    if (document.readyState === 'complete') hide();
+    else window.addEventListener('load', hide);
+
+    // Fallback por si 'load' no dispara (recursos bloqueados, etc.)
+    setTimeout(() => {
+      if (!splash.classList.contains('hidden')) hide();
+    }, 5000);
+  })();
+</script>
+
+</body>
+</html>

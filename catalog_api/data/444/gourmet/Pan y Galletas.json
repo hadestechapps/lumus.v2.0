@@ -1,0 +1,933 @@
+[
+  {
+    "titulo": "Tortitas De Arroz Con Quinoa Santiveri Organico 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412170020726_1.jpg",
+    "sku": "8412170020726",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Atun Claro En Aceite Ortiz 112 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411320334027_1.jpg",
+    "sku": "8411320334027",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Tortitas De Arroz Integral Santiveri Organico 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412170013551_1.jpg",
+    "sku": "8412170013551",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Bonito Del Norte En Aceite De Oliva Ortiz 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411320282830_1.jpg",
+    "sku": "8411320282830",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Bonito Del Norte En Aceite Oliva Ortiz 112 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411320234006_1.jpg",
+    "sku": "8411320234006",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Lomo De Atun Solido Aleta Amarilla Calmex 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501007809830_1.jpg",
+    "sku": "7501007809830",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Pan Buena Semilla Organico Daves Killer Bread 765 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/13764027039_1.jpg",
+    "sku": "13764027039",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Atun Blanco En Aceite De Oliva Vigilante 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410234421069_1.jpg",
+    "sku": "8410234421069",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Ajonjoli Tostado Blue Dragon 160 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502223773127_1.jpg",
+    "sku": "7502223773127",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ventresca De Atun Aleta Amarilla Calmex 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501007809809_1.jpg",
+    "sku": "7501007809809",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Uvas Pasas De California Sun Maid 6 Pack 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41143120101_1.jpg",
+    "sku": "41143120101",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Lunetas De Chocolate Amargo 70 % Cacao Okko 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027946571_1.jpg",
+    "sku": "7503027946571",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Mango Enchilado Con Sal Del Himalaya Mister 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/808806888248_1.jpg",
+    "sku": "808806888248",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Angulas De Surimi La Gitana 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8421095000225_1.jpg",
+    "sku": "8421095000225",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Bonito Del Norte En Aceite De Oliva Ortiz 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411320232903_1.jpg",
+    "sku": "8411320232903",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Filete De Atun En Aceite De Oliva Vasco Da Gama 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601105050225_1.jpg",
+    "sku": "5601105050225",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Angulas De Surimi Al Ajillo Antiqua 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410042764204_1.jpg",
+    "sku": "8410042764204",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Galletas Santiveri Organica Sin Gluten 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412170034662_1.jpg",
+    "sku": "8412170034662",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Angulas De Surimi Al Ajillo Aceite Oliva Ortiz 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411320894095_1.jpg",
+    "sku": "8411320894095",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Azucar De Coco Bob S Red Mill Organico 369 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/39978018175_1.jpg",
+    "sku": "39978018175",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Higos Secos Sin Harina Good Fig 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437002760014_1.jpg",
+    "sku": "8437002760014",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ate De Membrillo Emily Foods 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8426073524014_1.jpg",
+    "sku": "8426073524014",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Filete De Atun En Agua Frasco Vasco Da Gama 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601105050287_1.jpg",
+    "sku": "5601105050287",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Bonito Del Norte En Aceite De Oliva Oro De España 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436017211757_1.jpg",
+    "sku": "8436017211757",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo Yogurt Con Hierbas Kuhne 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/40804873_1.jpg",
+    "sku": "40804873",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Pan De Centeno Y Espelta Mestemacher Organico 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/84213000538_1.jpg",
+    "sku": "84213000538",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Crema De Balsamico Con Pera Y Nuez Carandini 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8014347002780_1.jpg",
+    "sku": "8014347002780",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Filete De Atun En Aceite De Oliva Lata Vasco Da Gama 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601105050034_1.jpg",
+    "sku": "5601105050034",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Higos Secos Good Fig Cajita Regalo 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437002760038_1.jpg",
+    "sku": "8437002760038",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Mango Deshidratado Orgánico Just About Foods 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850045609191_1.jpg",
+    "sku": "850045609191",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Nuez Con Careamelo Rivero Gonzalez 265 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034372400_1.jpg",
+    "sku": "7503034372400",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Uvas Pasas De California Mini Sun Maid 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41143125762_1.jpg",
+    "sku": "41143125762",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Abulon Gigante Entero La Gitana 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503002083024_1.jpg",
+    "sku": "7503002083024",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Soya Y Limon Buen Provecho 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503009504089_1.jpg",
+    "sku": "7503009504089",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Tamarindo Con Chipotle Buen Provecho 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503009504096_1.jpg",
+    "sku": "7503009504096",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Bonito Del Norte En Escabeche Ortiz 1 pza",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411320224007_1.jpg",
+    "sku": "8411320224007",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Pasas Con Chocolate De Leche Mister 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/808806886145_1.jpg",
+    "sku": "808806886145",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ventresca De Atun En Aceite D Oliva La Gitana 111 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411555056060_1.jpg",
+    "sku": "8411555056060",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ate De Membrillo Villa De Patos 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503026994474_1.jpg",
+    "sku": "7503026994474",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Higos Secos Good Fig Cajita Regalo 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437002760144_1.jpg",
+    "sku": "8437002760144",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Mejillones En Escabeche Oro De España 112 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436017217728_1.jpg",
+    "sku": "8436017217728",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo Vinagreta Italiana D Mane 370 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011114306_1.jpg",
+    "sku": "7503011114306",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Angulas De Surimi La Gitana 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8423809000118_1.jpg",
+    "sku": "8423809000118",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ate De Membrillo Con Naranja Emily Foods 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8426073524076_1.jpg",
+    "sku": "8426073524076",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Bombones Con Chocolate De Leche Mister 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/808806888286_1.jpg",
+    "sku": "808806888286",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Bonito Del Norte En Aceite De Oliva Oro De España 111 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436017211764_1.jpg",
+    "sku": "8436017211764",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Higos Suaves 2969 1 Seeberger 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4008258290019_1.jpg",
+    "sku": "4008258290019",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Uvas Pasas Cubiertas Con Yogurt Vanilla Sun Maid 226 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41143092705_1.jpg",
+    "sku": "41143092705",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ventresca De Bonito Del Norte Ortiz 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411320239001_1.jpg",
+    "sku": "8411320239001",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo Cesar Con Aceite De Aguacate Olew 354 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027758600_1.jpg",
+    "sku": "7503027758600",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Mostaza Buen Provecho 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503009504027_1.jpg",
+    "sku": "7503009504027",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Atun En Aceite De Oliva Berthe 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601010532205_1.jpg",
+    "sku": "5601010532205",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Calamar Y Pulpo En Salsa Caldeirada Vasco Da Gama 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601105061009_1.jpg",
+    "sku": "5601105061009",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Dulce Árabe Dedo De Novia Samarit Hanna 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027191094_1.jpg",
+    "sku": "7503027191094",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Filetes De Atun En Aceite De Oliva Capitao Atlantico 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5608516258738_1.jpg",
+    "sku": "5608516258738",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Eneldo D Mane 370 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503011114375_1.jpg",
+    "sku": "7503011114375",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Arandano Con Chocolate De Leche Mister 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/808806888293_1.jpg",
+    "sku": "808806888293",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ate De Membrillo Con Nueces Emily Foods 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8426073524410_1.jpg",
+    "sku": "8426073524410",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Calamar En Su Tinta Relleno Vigilante 111 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410234661069_1.jpg",
+    "sku": "8410234661069",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Higos Secos Enharinados La Tocona 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437002760151_1.jpg",
+    "sku": "8437002760151",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Mango Deshidratado Orgánico Enchilad Just About Foods 368.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850045609320_1.jpg",
+    "sku": "850045609320",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Nuez Con Chocolate Rivero Gonzalez 265 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503023190435_1.jpg",
+    "sku": "7503023190435",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Pulpo En Aceite De Oliva Virgen Vigilante 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410234702069_1.jpg",
+    "sku": "8410234702069",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Surtido De Chocolates Con Leche Godiva 230 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005705530_1.jpg",
+    "sku": "7501005705530",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Trufas De Chocolate Godiva 216 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005705547_1.jpg",
+    "sku": "7501005705547",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Abulon Entero Atlantis 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7801304000092_1.jpg",
+    "sku": "7801304000092",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo Limon Con Romero Buen Provecho 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503009504072_1.jpg",
+    "sku": "7503009504072",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Atun Claro En Aceite Oro De España 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436017211801_1.jpg",
+    "sku": "8436017211801",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Gomitas Figuras Pitufos Haribo 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3103220035542_1.jpg",
+    "sku": "3103220035542",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Pan Tres Granos Mestemacher Organico 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/84213006639_1.jpg",
+    "sku": "84213006639",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Piña Enchilada Con Sal Del Himalaya Mister 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/808806888255_1.jpg",
+    "sku": "808806888255",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Torta De Higo Con Almendra Good Fig 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437002760052_1.jpg",
+    "sku": "8437002760052",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Aceite A Las Hierbas Finas La Oliveria D Zu 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503014671790_1.jpg",
+    "sku": "7503014671790",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Mango Y Piña Gloriosas Tentaciones 345 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502236635122_1.jpg",
+    "sku": "7502236635122",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Tamarindo La Oliveria D Zu 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503014671899_1.jpg",
+    "sku": "7503014671899",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Calamar En Salsa Caldeirada Vasco Da Gama 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601105071008_1.jpg",
+    "sku": "5601105071008",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Calamares En Su Tinta Trozos Oro De España 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436017217759_1.jpg",
+    "sku": "8436017217759",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Crema Vinagre Balsamico Igp Casa Rinaldi 500 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8006165376327_1.jpg",
+    "sku": "8006165376327",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Gomitas Fisguras Cocodrilo Haribo 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3103220033791_1.jpg",
+    "sku": "3103220033791",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Torta De Higo Y Almendras Corona Blanca 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412554000801_1.jpg",
+    "sku": "8412554000801",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ventresca Filete En Aceite De Oliva Vigilante 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410234491062_1.jpg",
+    "sku": "8410234491062",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Castañas Tuscanini 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/710069314603_1.jpg",
+    "sku": "710069314603",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Chipirones En Su Tinta La Gitana 111 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8411555166011_1.jpg",
+    "sku": "8411555166011",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ventresca De Atun En Aceite De Oliva Yurrita 111 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410333001506_1.jpg",
+    "sku": "8410333001506",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo Chamoy Arandano La Oliveria D Zu 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503014671721_1.jpg",
+    "sku": "7503014671721",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Tamarindo Gloriosas Tentaciones 345 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502236635139_1.jpg",
+    "sku": "7502236635139",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Bonito Del Norte En Aceite De Oliva Yurrita 225 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410333000974_1.jpg",
+    "sku": "8410333000974",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Chocolates Rellenos De Coco Sin Azucar Healthy Brand Sin Gluten 245 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027304708_1.jpg",
+    "sku": "7503027304708",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Kiwi Enchilado Con Sal Del Himalaya Mister 280 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/808806888231_1.jpg",
+    "sku": "808806888231",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Surimi De Angulas En Aceite Oro De España 220 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8436017212457_1.jpg",
+    "sku": "8436017212457",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Torta De Datil Y Nueces Corona Corona Blanca 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412554000818_1.jpg",
+    "sku": "8412554000818",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Tortas Nevadas Con Canela Ines Rosales 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410637114117_1.jpg",
+    "sku": "8410637114117",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo De Jamaica Gloriosas Tentaciones 345 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502236635115_1.jpg",
+    "sku": "7502236635115",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Aderezo Mango Chamoy La Oliveria D Zu 250 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503014671714_1.jpg",
+    "sku": "7503014671714",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Almendra Cubierta De Chocolate Obscuro Sorelle Nurzia 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8009410401928_1.jpg",
+    "sku": "8009410401928",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Caramelos De Cafe Kasufai 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4901326031777_1.jpg",
+    "sku": "4901326031777",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Gomitas Manzana Verde / Durazno Finest Norway Ahumado 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503012633028_1.jpg",
+    "sku": "7503012633028",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Gomitas Uva / Mango Morimoto 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503012633042_1.jpg",
+    "sku": "7503012633042",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Pay De Dátil Samarit Hanna 580 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027191070_1.jpg",
+    "sku": "7503027191070",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Scielo Mx Ate De Membrillo Lajas Rivero Gonzalez 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027731290_1.jpg",
+    "sku": "7503027731290",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Torta De Higo Con Manzana Y Mora Azul Good Fig 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437002760090_1.jpg",
+    "sku": "8437002760090",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Arandano Cubiertos De Chocolate Sorelle Nurzia 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8009410401980_1.jpg",
+    "sku": "8009410401980",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Atun Blanco Al Natural Consorcio 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410628464511_1.jpg",
+    "sku": "8410628464511",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Atun Blanco En Aceite De Oliva Consorcio 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410628464504_1.jpg",
+    "sku": "8410628464504",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Atun Claro En Aceite De Oliva Bio Vigilante 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410234416065_1.jpg",
+    "sku": "8410234416065",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Atun Con Limon Berthe 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5601010532212_1.jpg",
+    "sku": "5601010532212",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Avellanas Cubiertas De Chocolate Obscuro Sorelle Nurzia 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8009410401904_1.jpg",
+    "sku": "8009410401904",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Chipirones En Su Tinta Yurrita 111 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410333001988_1.jpg",
+    "sku": "8410333001988",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Dulce De Limon Toronja Y Naranja Morinaga 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/857983004231_1.jpg",
+    "sku": "857983004231",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Fruta Liofilizada Manzana Crunchables Thats It 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502291800732_1.jpg",
+    "sku": "7502291800732",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Fruta Liofilizada Manzana-Mango Crunchables Thats It 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502291800756_1.jpg",
+    "sku": "7502291800756",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Fruta Liofilizada Manzana-Mora Azul Crunchables Thats It 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502291800749_1.jpg",
+    "sku": "7502291800749",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Gomitas De Fresa Con Azucar Tagada Haribo 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3103220009079_1.jpg",
+    "sku": "3103220009079",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Gomitas Limón Cola / Lychee Morimoto 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503012633035_1.jpg",
+    "sku": "7503012633035",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Torta De Frutas Del Bosque Corona Blanca 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412554704464_1.jpg",
+    "sku": "8412554704464",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Torta De Higo Con Almendra Y Naranja Good Fig 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8437002760083_1.jpg",
+    "sku": "8437002760083",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Torta De Naranja Y Almendras Corona Blanca 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8412554000832_1.jpg",
+    "sku": "8412554000832",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron Barra Blanco Almendra Y Pistacho Sorelle Nurzia 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8009410400105_1.jpg",
+    "sku": "8009410400105",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron Barra Blanco Con Avellana Sorelle Nurzia 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80084389_1.jpg",
+    "sku": "80084389",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron Barra Blanco Frutos Del Bosque Sorelle Nurzia 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8009410401492_1.jpg",
+    "sku": "8009410401492",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron Barra Chocolate Gianduia Avellana Sorelle Nurzia 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80388067_1.jpg",
+    "sku": "80388067",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron Blanco Blando Almendra Pistache Sorelle Nurzia 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8009410402345_1.jpg",
+    "sku": "8009410402345",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron Blando Chocolate Avellana Sorelle Nurzia 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8009410401188_1.jpg",
+    "sku": "8009410401188",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron Blando Crujiente Con Chocolate Vicens 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410495542251_1.jpg",
+    "sku": "8410495542251",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron Chupa Chups Fresa Y Nata Vicens Artesana 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410495957666_1.jpg",
+    "sku": "8410495957666",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron De Chocolate Con Leche Sorelle Nurzia Barra 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80388043_1.jpg",
+    "sku": "80388043",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turron De Yema Quemada Vicens 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410495542176_1.jpg",
+    "sku": "8410495542176",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turroncillos Blandos Nurzietto Surtido Sorelle Nurzia 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8009410401607_1.jpg",
+    "sku": "8009410401607",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turrón A Base De Pistachos Albert Adria Natura Vicens 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410495954818_1.jpg",
+    "sku": "8410495954818",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turrón Blando Con Almendra Vicens 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410495542190_1.jpg",
+    "sku": "8410495542190",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turrón De Baileys Chocolate Y Caramelo Vicens 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410495955136_1.jpg",
+    "sku": "8410495955136",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Turrón Duro Con Almendra Vicens 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410495542329_1.jpg",
+    "sku": "8410495542329",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  },
+  {
+    "titulo": "Ventresca En Aceite De Oliva Consorcio 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410628464535_1.jpg",
+    "sku": "8410628464535",
+    "categorias": "Gourmet",
+    "subcategoria": "Pan y Galletas"
+  }
+]

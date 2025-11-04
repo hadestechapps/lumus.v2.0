@@ -1,0 +1,688 @@
+[
+  {
+    "titulo": "Salsa Pesto Barilla 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8076809579346_1.jpg",
+    "sku": "8076809579346",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Tradicional Barilla 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8076809538442_1.jpg",
+    "sku": "8076809538442",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Bolognese Barilla 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8076809513326_1.jpg",
+    "sku": "8076809513326",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tradicional Prego 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011390492_1.jpg",
+    "sku": "7501011390492",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tradicional Prego 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011390911_1.jpg",
+    "sku": "7501011390911",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Rustica Passata Cirio 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000320010088_1.jpg",
+    "sku": "8000320010088",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Pesto Clasico Filippo Berio 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002210112445_1.jpg",
+    "sku": "8002210112445",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pizza Prego 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011351035_1.jpg",
+    "sku": "7501011351035",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tradicional Hunt'S 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006584943_1.jpg",
+    "sku": "7501006584943",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tradicional Hunt'S 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006523959_1.jpg",
+    "sku": "7501006523959",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Para Pizza Hunt'S 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006587081_1.jpg",
+    "sku": "7501006587081",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Bolognesa Hunt'S 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006582949_1.jpg",
+    "sku": "7501006582949",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Cuatro Quesos Hunt'S 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006523973_1.jpg",
+    "sku": "7501006523973",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Bolognesa Hunt'S 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006585100_1.jpg",
+    "sku": "7501006585100",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Pesto Tomate Y Ricota Filippo Berio 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002210125209_1.jpg",
+    "sku": "8002210125209",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Pizza Ragu 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200005507_1.jpg",
+    "sku": "36200005507",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tradicional Ragu 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200000502_1.jpg",
+    "sku": "36200000502",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tomate Cuatro Quesos Hunt'S 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006587197_1.jpg",
+    "sku": "7501006587197",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pizza Prego 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011351042_1.jpg",
+    "sku": "7501011351042",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tradicional Ragu 738 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200002506_1.jpg",
+    "sku": "36200002506",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tomate Con Parmesano Barilla 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8076809538497_1.jpg",
+    "sku": "8076809538497",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Pesto Tomate Seco Filippo Berio 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002210112704_1.jpg",
+    "sku": "8002210112704",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Champiñones Prego 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011390485_1.jpg",
+    "sku": "7501011390485",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Con Champiñones Hunt'S 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006523966_1.jpg",
+    "sku": "7501006523966",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Estilo Alfredo Hunt'S 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006586909_1.jpg",
+    "sku": "7501006586909",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Jitomate Napoletana Cirio 420 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8001440124167_1.jpg",
+    "sku": "8001440124167",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Jitomate Y Albahaca 12341 1 Classico 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/41129077122_1.jpg",
+    "sku": "41129077122",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Alfredo Prego 411 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51000197597_1.jpg",
+    "sku": "51000197597",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Alfredo Queso Parmesano Bertolli 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200219294_1.jpg",
+    "sku": "36200219294",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Con Champiñones Barilla 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8076809538671_1.jpg",
+    "sku": "8076809538671",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Pizza Bajo En Sodio Yo Mamas 354 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850008833045_1.jpg",
+    "sku": "850008833045",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Arrabbiata Barilla 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8076809538473_1.jpg",
+    "sku": "8076809538473",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta De Tomate Marinara Yo Mamas 708 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/868391000319_1.jpg",
+    "sku": "868391000319",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Jitomate Y Albahaca Hunt'S 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006586633_1.jpg",
+    "sku": "7501006586633",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Jitomate Y Albahaca Bertolli 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200219317_1.jpg",
+    "sku": "36200219317",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta De Tomate Con Albahaca Yo Mamas 708 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/868391000357_1.jpg",
+    "sku": "868391000357",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Albahaca Y Tomate Hunt'S Frasco 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006586978_1.jpg",
+    "sku": "7501006586978",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Estilo Alfredo Hunt'S 520 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006586916_1.jpg",
+    "sku": "7501006586916",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Carne Prego 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011390478_1.jpg",
+    "sku": "7501011390478",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Pesto Cirio 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80658375_1.jpg",
+    "sku": "80658375",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Arrabiata Prego 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011350977_1.jpg",
+    "sku": "7501011350977",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Puttanesca Barilla 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8076809538480_1.jpg",
+    "sku": "8076809538480",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Alfredo Con Albahaca Bertolli 425 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200430446_1.jpg",
+    "sku": "36200430446",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Con Albahaca Basilico Cirio 420 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8001440124181_1.jpg",
+    "sku": "8001440124181",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Prego Ajo Asado A La Parmesana Prego 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011390959_1.jpg",
+    "sku": "7501011390959",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta De Tomate Ajo Asado Yo Mamas 708 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850008833113_1.jpg",
+    "sku": "850008833113",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta 4 Quesos Prego 411 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51000249203_1.jpg",
+    "sku": "51000249203",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Artesanal Gallo 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410069018694_1.jpg",
+    "sku": "8410069018694",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Con Champiñones Hunt'S 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006585117_1.jpg",
+    "sku": "7501006585117",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Pesto Verde Gallo 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410069014382_1.jpg",
+    "sku": "8410069014382",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Alfredo Con Queso Ragu 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200013694_1.jpg",
+    "sku": "36200013694",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Pesto Armando Armando 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8005709208612_1.jpg",
+    "sku": "8005709208612",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Con Albahaca Mutti 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8005110517006_1.jpg",
+    "sku": "8005110517006",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Carne Res Ragu 397 ml",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200001004_1.jpg",
+    "sku": "36200001004",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Con Champiñones Prego 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011390942_1.jpg",
+    "sku": "7501011390942",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Rustica Arrabbiata Cirio 420 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8001440124150_1.jpg",
+    "sku": "8001440124150",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Pasta Tomate Bolognesa Vegana Hunt'S Frasco 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006586985_1.jpg",
+    "sku": "7501006586985",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Con Aceite Oliva Y Ajo Bertolli 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200219331_1.jpg",
+    "sku": "36200219331",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tomate Con Trozos Ragu 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200004449_1.jpg",
+    "sku": "36200004449",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Tres Quesos Prego 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011390546_1.jpg",
+    "sku": "7501011390546",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Carne De Res Ragu 738 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200003008_1.jpg",
+    "sku": "36200003008",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Pesto Rosso Gallo 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410069016812_1.jpg",
+    "sku": "8410069016812",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Pasta De Tomate Marinara Picante Yo Mamas 708 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850008833038_1.jpg",
+    "sku": "850008833038",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Con Vegetales Hunts 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006527278_1.jpg",
+    "sku": "7501006527278",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Super Bolognesa Gallo 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410069018731_1.jpg",
+    "sku": "8410069018731",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Prego Tomate Cebolla & Ajo Prego 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011390539_1.jpg",
+    "sku": "7501011390539",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Con Vegetales Hunt'S 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006586640_1.jpg",
+    "sku": "7501006586640",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Pesto Con Sabor A Trufa Filippo Berio 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8002210132337_1.jpg",
+    "sku": "8002210132337",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Picante Para Pizza Prego 397 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/51000284402_1.jpg",
+    "sku": "51000284402",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Alfredo Yo Mamas 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850008833229_1.jpg",
+    "sku": "850008833229",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Con Queso Parmesan Mutti 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8005110000775_1.jpg",
+    "sku": "8005110000775",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Negras Y Verdes Mutti 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8005110516009_1.jpg",
+    "sku": "8005110516009",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Doble Cheddar Ragu 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200002186_1.jpg",
+    "sku": "36200002186",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta De Crema 4 Quesos Ragu 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200344309_1.jpg",
+    "sku": "36200344309",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Napolitana Gallo 350 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410069018687_1.jpg",
+    "sku": "8410069018687",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Marinara Ragu 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200431733_1.jpg",
+    "sku": "36200431733",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta 5 Quesos Y Aceite Oliva Bertolli 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200219225_1.jpg",
+    "sku": "36200219225",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Alfredo Con Tocino Ragu 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200431023_1.jpg",
+    "sku": "36200431023",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa De Tomate Con Chile Mutti 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8005110518003_1.jpg",
+    "sku": "8005110518003",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Carbonara Gallo 330 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410069016904_1.jpg",
+    "sku": "8410069016904",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pastas 4 Quesos Hunts 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006528824_1.jpg",
+    "sku": "7501006528824",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Italiano La Moderna 227 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501018312299_1.jpg",
+    "sku": "7501018312299",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Carne Hunt'S Frasco 380 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006586961_1.jpg",
+    "sku": "7501006586961",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Alfredo Bertolli 479 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200431566_1.jpg",
+    "sku": "36200431566",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Ajo Tostado Y Parmesano Ragu 454 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200002179_1.jpg",
+    "sku": "36200002179",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Alfredo Con Ajo Yo Mamas 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850008833236_1.jpg",
+    "sku": "850008833236",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Pesto De Poblano Patricia Quintana Gavilla 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529330_1.jpg",
+    "sku": "7503027529330",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Tomato Basil Ragu 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200431740_1.jpg",
+    "sku": "36200431740",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Sabor Carne Hunt'S 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501006586657_1.jpg",
+    "sku": "7501006586657",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Vino Blanco Bertolli 479 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200431672_1.jpg",
+    "sku": "36200431672",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Arriabbiata La Moderna 227 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501018312268_1.jpg",
+    "sku": "7501018312268",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Alfredo Picante Yo Mamas 453 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850008833359_1.jpg",
+    "sku": "850008833359",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Vodka Bertolli 737 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200219348_1.jpg",
+    "sku": "36200219348",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Pesto De Aceitunas Patricia Quintana Gavilla 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529347_1.jpg",
+    "sku": "7503027529347",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Pesto De Pepita Patricia Quintana Gavilla 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529323_1.jpg",
+    "sku": "7503027529323",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Roasted Garlic Ragu 680 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/36200431757_1.jpg",
+    "sku": "36200431757",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Arrabiata Al Vino Patricia Quintana Gavilla 360 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503027529378_1.jpg",
+    "sku": "7503027529378",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  },
+  {
+    "titulo": "Salsa Para Pasta Funghi La Moderna 227 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501018312282_1.jpg",
+    "sku": "7501018312282",
+    "categorias": "Despensa",
+    "subcategoria": "Salsas para pastas"
+  }
+]

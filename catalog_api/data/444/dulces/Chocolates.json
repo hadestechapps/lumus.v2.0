@@ -1,0 +1,2858 @@
+[
+  {
+    "titulo": "Crema de avellana con palitos de pan NUTELLA 52 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80050100_1.jpg",
+    "sku": "80050100",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate 70% cacao LINDT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444600_1.jpg",
+    "sku": "9542444600",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate 85% cacao LINDT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444624_1.jpg",
+    "sku": "9542444624",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate con sal LINDT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444679_1.jpg",
+    "sku": "9542444679",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate mini NESTLE 108 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058643339_1.jpg",
+    "sku": "7501058643339",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate larin sin azucar LARIN 76 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475102650_1.jpg",
+    "sku": "7506475102650",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche sin azucar stick NESTLE 112 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058645425_1.jpg",
+    "sku": "7501058645425",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate 78% cacao LINDT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444617_1.jpg",
+    "sku": "9542444617",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche stick CARLOS V 112 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475119153_1.jpg",
+    "sku": "7506475119153",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate 90% cacao LINDT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444631_1.jpg",
+    "sku": "9542444631",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche KINDER BUENO 2 PZA 43 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80052760_1.jpg",
+    "sku": "80052760",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate amargo sin azucar TURIN 90 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271915876_1.jpg",
+    "sku": "7502271915876",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Tablilla de chocolate amargo TURIN PARA REPOSTERIA 150 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008330098_1.jpg",
+    "sku": "7501008330098",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate NESTLE 41.5 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7891000248362_1.jpg",
+    "sku": "7891000248362",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate amargo zero azucar HERSHEYS 102 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024599486_1.jpg",
+    "sku": "7501024599486",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con crema de cacahuate HERSHEYS 39.6 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024592517_1.jpg",
+    "sku": "7501024592517",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche LINDT 125 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444693_1.jpg",
+    "sku": "9542444693",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con naranja LINDT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444655_1.jpg",
+    "sku": "9542444655",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate sin azucar 55% cacao TURIN 16 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271915784_1.jpg",
+    "sku": "7502271915784",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con caramelo NESTLE 35 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059281165_1.jpg",
+    "sku": "7501059281165",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Tablilla de chocolate semiamargo TURIN PARA REPOSTERIA 150 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008330135_1.jpg",
+    "sku": "7501008330135",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate amargo sin azúcar TURIN 145 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916415_1.jpg",
+    "sku": "7502271916415",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Tablilla de chocolate con leche TURIN PARA REPOSTERIA 150 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008330128_1.jpg",
+    "sku": "7501008330128",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche TURIN 200 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/756774063252_1.jpg",
+    "sku": "756774063252",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate 95% cacao LINDT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444648_1.jpg",
+    "sku": "9542444648",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche KINDER 50 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500134702_1.jpg",
+    "sku": "8000500134702",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Galleta rellena de crema avellana cacao NUTELLA B READY 22 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7898024397915_1.jpg",
+    "sku": "7898024397915",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con arroz inflado mini NESTLE 108 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058644596_1.jpg",
+    "sku": "7501058644596",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Tablilla de chocolate blanco TURIN PARA REPOSTERIA 150 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501008330159_1.jpg",
+    "sku": "7501008330159",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate relllno de avellana FERRERO MINIS 180 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500253687_1.jpg",
+    "sku": "8000500253687",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate amargo con frambuesa LINDT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542438920_1.jpg",
+    "sku": "9542438920",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate amargo 70% cacao TURIN 90 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271915852_1.jpg",
+    "sku": "7502271915852",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate amargo HERSHEYS 3 PZA 123 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024501014_1.jpg",
+    "sku": "7501024501014",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate caramelo y sal LINDT 125 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542009588_1.jpg",
+    "sku": "9542009588",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasitas cubiertas con chocolate LAPOSSE 150 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/717557054065_1.jpg",
+    "sku": "717557054065",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate semiamargo HERSHEYS PARA REPOSTERIA 150 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024529186_1.jpg",
+    "sku": "7501024529186",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate relleno caramelo y cacahuate SNICKERS 48 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174512248_1.jpg",
+    "sku": "7506174512248",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate con almendra HERSHEYS ZERO SUGAR 90 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024530304_1.jpg",
+    "sku": "7501024530304",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche KINDER MAXI 21 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80050094_1.jpg",
+    "sku": "80050094",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche mini TURIN CONEJO 200 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271913070_1.jpg",
+    "sku": "7502271913070",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Tablilla De Chocolate Amargo Turin Sin Azucar 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/756774041540_1.jpg",
+    "sku": "756774041540",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Arroz Cubierto Con Chocolate Coskitas Mckim 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503012011536_1.jpg",
+    "sku": "7503012011536",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Sin Azucar Semiamargo Carlos V Nestle 17 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475100953_1.jpg",
+    "sku": "7506475100953",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Classic Hersheys 3 Pza 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024511426_1.jpg",
+    "sku": "7501024511426",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate con caramelo y sal LINDT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444662_1.jpg",
+    "sku": "9542444662",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Negro 70% Cacao Lacasa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740906128_1.jpg",
+    "sku": "8410740906128",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche KISSES 190 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024541768_1.jpg",
+    "sku": "7501024541768",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate con chips ahoy MILKA 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210442086_1.jpg",
+    "sku": "7622210442086",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Rocher Ferrero 16 Pza 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7898024390107_1.jpg",
+    "sku": "7898024390107",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno Caramelo Y Cacahuate Snickers 83 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174512262_1.jpg",
+    "sku": "7506174512262",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Negro 85% Cacao Lacasa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740905855_1.jpg",
+    "sku": "8410740905855",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche relleno de caramelo MILKY WAY MINIS 382.5 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271917849_1.jpg",
+    "sku": "7502271917849",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Carlos V Nestle Sin Azucar 17 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058617736_1.jpg",
+    "sku": "7501058617736",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasitas Cubiertas Con Chocolate Rucas Mckim 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503012011529_1.jpg",
+    "sku": "7503012011529",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate relleno de avellana FERRERO 107.5 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500383056_1.jpg",
+    "sku": "8000500383056",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Sin Azucar Hersheys 17 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024530274_1.jpg",
+    "sku": "7501024530274",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Mini Teens Laposse 108 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/717557071604_1.jpg",
+    "sku": "717557071604",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Oreo Milka 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300617820_1.jpg",
+    "sku": "7622300617820",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Carlos V Nestle 18 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058638083_1.jpg",
+    "sku": "7501058638083",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Conejos Turin 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/756774011567_1.jpg",
+    "sku": "756774011567",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Conejos Turin 500 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/756774020217_1.jpg",
+    "sku": "756774020217",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Vaquita Wongs Mini 135 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501176410042_1.jpg",
+    "sku": "7501176410042",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Hojuela De Maíz Con Chocolate Kranky Ricolino 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757528000301_1.jpg",
+    "sku": "757528000301",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Amargo Con Mazapan Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417025005_1.jpg",
+    "sku": "4000417025005",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Almendras Larin Nestle Sin Azucar 19 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058656247_1.jpg",
+    "sku": "7501058656247",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche KINDER 225 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500348055_1.jpg",
+    "sku": "8000500348055",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate con avellana MILKA 90 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622202264207_1.jpg",
+    "sku": "7622202264207",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Rocher Ferrero 8 Pza 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7861002900117_1.jpg",
+    "sku": "7861002900117",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate con leche y arroz LINDT CRISPY 125 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542443832_1.jpg",
+    "sku": "9542443832",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Rocher Ferrero 24 Pza 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7898024395331_1.jpg",
+    "sku": "7898024395331",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates con leche confitados M&amp;M'S 6 PACK 225 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271917641_1.jpg",
+    "sku": "7502271917641",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasitas Cubiertas Con Chocolate Laposse 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/717557054164_1.jpg",
+    "sku": "717557054164",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Belga 70% Cacao L Atelier 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021151261_1.jpg",
+    "sku": "7503021151261",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate clasica LINDT 125 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444686_1.jpg",
+    "sku": "9542444686",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Lindor Lindt 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542041434_1.jpg",
+    "sku": "9542041434",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Amargo Hersheys Para Reposteria 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024529179_1.jpg",
+    "sku": "7501024529179",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Amargo Con Avellana Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417702005_1.jpg",
+    "sku": "4000417702005",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate de leche MILKA 90 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622202271601_1.jpg",
+    "sku": "7622202271601",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Menta Chocoretas Ricolino 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757528041984_1.jpg",
+    "sku": "757528041984",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Choco Galleta Carlos V Nestle 108 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475100922_1.jpg",
+    "sku": "7506475100922",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasitas Cubiertas Con Chocolate Amargo Laposse 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/717557054300_1.jpg",
+    "sku": "717557054300",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Amargo 70% Cacao Lindor Lindt 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542426460_1.jpg",
+    "sku": "9542426460",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Hojuela De Maíz Con Chocolate Kranky Ricolino 65 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757528042011_1.jpg",
+    "sku": "757528042011",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Caramelo Milky Way 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174512200_1.jpg",
+    "sku": "7506174512200",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate amargo 70% cacao TURIN 16 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271915791_1.jpg",
+    "sku": "7502271915791",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Galleta Kit Kat Nestle Dark 41.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7891000277119_1.jpg",
+    "sku": "7891000277119",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Caramelo Milky Way 83 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174512224_1.jpg",
+    "sku": "7506174512224",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate blanco LINDT CLASSIC RECIPE 125 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37466047263_1.jpg",
+    "sku": "37466047263",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Avellanas Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417700001_1.jpg",
+    "sku": "4000417700001",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Arroz Inflado Crunch Nestle 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059223905_1.jpg",
+    "sku": "7501059223905",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Almendras Hersheys 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024599073_1.jpg",
+    "sku": "7501024599073",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate relleno caramelo y cacahuate SNICKERS 6 PACK 288 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174512255_1.jpg",
+    "sku": "7506174512255",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasitas Cubiertas Con Chocolate La Suiza 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501015038031_1.jpg",
+    "sku": "7501015038031",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate amargo 70% cacao TURIN 145 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916385_1.jpg",
+    "sku": "7502271916385",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Negro 70% Con Menta Lacasa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740907163_1.jpg",
+    "sku": "8410740907163",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate amargo 70% RITTER SPORT 100 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417626011_1.jpg",
+    "sku": "4000417626011",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Dark Hersheys 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024595495_1.jpg",
+    "sku": "7501024595495",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Toblerone 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7614500010013_1.jpg",
+    "sku": "7614500010013",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Niño 2 Pza 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500120699_1.jpg",
+    "sku": "8000500120699",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates confitados con cacahuate M&amp;M'S 6 PACK 225 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271917542_1.jpg",
+    "sku": "7502271917542",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con leche NESTLE 85 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475118934_1.jpg",
+    "sku": "7506475118934",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chcolate Con Caramelo Milka 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622201050757_1.jpg",
+    "sku": "7622201050757",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Co Leche Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417018007_1.jpg",
+    "sku": "4000417018007",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Chunky Kit Kat Nestle 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3800020423547_1.jpg",
+    "sku": "3800020423547",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate con caramelo y cacahuate HERSHEYS NUT BAR 47 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024528318_1.jpg",
+    "sku": "7501024528318",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Tablilla De Chocolate Amargo 54% Turin Para Reposteria 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/756774041571_1.jpg",
+    "sku": "756774041571",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Roche Ferrero 127.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500378502_1.jpg",
+    "sku": "8000500378502",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate blanco sin azucar ana TRAPA 90 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679234521_1.jpg",
+    "sku": "8410679234521",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate con leche avellana FERRERO ROCHER TABLETS 90 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9800125104_1.jpg",
+    "sku": "9800125104",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pretzel cubiertos con chocolate con lech CHOCOLOGY 150 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034029137_1.jpg",
+    "sku": "7503034029137",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chcolate Amargo Zero Sugar Hershey'S 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024530250_1.jpg",
+    "sku": "7501024530250",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Belga 90% Cacao L Atelier 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021151278_1.jpg",
+    "sku": "7503021151278",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate bubbly MILKA 90 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210371638_1.jpg",
+    "sku": "7622210371638",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Blanco Stick Carlos V Nestle 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058654298_1.jpg",
+    "sku": "7501058654298",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate blanco NESTLE 85 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475118958_1.jpg",
+    "sku": "7506475118958",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasitas Cubiertas Con Chocolate Amargo Laposse 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/717557054652_1.jpg",
+    "sku": "717557054652",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Ferrero Rocher 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500126936_1.jpg",
+    "sku": "8000500126936",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate triple sabor NESTLE 41.5 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7891000417034_1.jpg",
+    "sku": "7891000417034",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra de chocolate blanco avellana cacao FERRERO ROCHER TABLETS 90 GRS",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/62020008022_1.jpg",
+    "sku": "62020008022",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Rocher Ferrero 3 Pza 37.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/78909434_1.jpg",
+    "sku": "78909434",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Amargo Avellana Cacao Ferrero Rocher Tablets 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9800125111_1.jpg",
+    "sku": "9800125111",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Carlos V Nestle Par De Reyes 34 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501058638113_1.jpg",
+    "sku": "7501058638113",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Niña 2 Pza 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500120675_1.jpg",
+    "sku": "8000500120675",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Hersheys 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024511310_1.jpg",
+    "sku": "7501024511310",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cookies And Cream Bites Hersheys 43 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024523788_1.jpg",
+    "sku": "7501024523788",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Almendras Kisses Hersheys 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024596546_1.jpg",
+    "sku": "7501024596546",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Hersheys Special Dark 41 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024501007_1.jpg",
+    "sku": "7501024501007",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Toblerone 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/70221011727_1.jpg",
+    "sku": "70221011727",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Bites Hersheys 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024598649_1.jpg",
+    "sku": "7501024598649",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Caramelo Milky Way 6 Pack 288 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174512217_1.jpg",
+    "sku": "7506174512217",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Caramelo Milka Darrkmilk 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622201814083_1.jpg",
+    "sku": "7622201814083",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Chocolate Blanco Milka 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622202261671_1.jpg",
+    "sku": "7622202261671",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Crema De Cacahuate Reeses Skeletons 257 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/34000483051_1.jpg",
+    "sku": "34000483051",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Galleta Milka 87 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210007469_1.jpg",
+    "sku": "7622210007469",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Mr Beast 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/810172670136_1.jpg",
+    "sku": "810172670136",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Negro 92% Cacao Lacasa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740913928_1.jpg",
+    "sku": "8410740913928",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Y Nuez Exoticas Turin 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271914046_1.jpg",
+    "sku": "7502271914046",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Almendra Hersheys Zero Sugar 15 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024546473_1.jpg",
+    "sku": "7501024546473",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Kinder 12.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80050315_1.jpg",
+    "sku": "80050315",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Hot Wheels 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80051121_1.jpg",
+    "sku": "80051121",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Natoons 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80051831_1.jpg",
+    "sku": "80051831",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cookies N Creme Hersheys 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024525737_1.jpg",
+    "sku": "7501024525737",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno Caramelo Y Cacahuate Snickers Bar 21.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174502645_1.jpg",
+    "sku": "7506174502645",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Con Almendras Bites Hersheys 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024598632_1.jpg",
+    "sku": "7501024598632",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido Chocolates Zero Azúcar Rellenos Turin 96 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916972_1.jpg",
+    "sku": "7502271916972",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Caramelo Edición Mágica Freskas Nestle Wicked 32 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475125734_1.jpg",
+    "sku": "7506475125734",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Arroz Inflado Crunch Nestle 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501059239036_1.jpg",
+    "sku": "7501059239036",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Menta Chocoretas Ricolino Minis 20 Pza 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757528026370_1.jpg",
+    "sku": "757528026370",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Caramelo Milky Way 22 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506174502652_1.jpg",
+    "sku": "7506174502652",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Creations Hersheys 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024549115_1.jpg",
+    "sku": "7501024549115",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Niño 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80741244_1.jpg",
+    "sku": "80741244",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Niña 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80741251_1.jpg",
+    "sku": "80741251",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Crisp Sin Azúcar Lotte Zero 28 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4903333214587_1.jpg",
+    "sku": "4903333214587",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate 70% Cacao Con Relleno Lindor Lindt 168 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502247685260_1.jpg",
+    "sku": "7502247685260",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Surtidos Lindor Lindt 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542440831_1.jpg",
+    "sku": "9542440831",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolate Amargo 55% Cacao Turin Zero Sugar 67.2 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271915944_1.jpg",
+    "sku": "7502271915944",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Almendra Mr Beast 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/810172670112_1.jpg",
+    "sku": "810172670112",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Galleta Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417214003_1.jpg",
+    "sku": "4000417214003",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Bombon Con Relleno Calabaza Bon O Bon 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500443006636_1.jpg",
+    "sku": "7500443006636",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Almendras Almond Hersheys 226 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024513413_1.jpg",
+    "sku": "7501024513413",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasitas Cubiertas Con Chocolate Bremen 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/742587035081_1.jpg",
+    "sku": "742587035081",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolata Margo Con Menta Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417028006_1.jpg",
+    "sku": "4000417028006",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Avellana C Trapa 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679234064_1.jpg",
+    "sku": "8410679234064",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Crunch Con Leche Mr Beast 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/810172670150_1.jpg",
+    "sku": "810172670150",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Bremen Lenguas De Gato 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/742587033285_1.jpg",
+    "sku": "742587033285",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Kisses Hersheys Fiesta Rojo 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024541713_1.jpg",
+    "sku": "7501024541713",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Nestle 85 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475118972_1.jpg",
+    "sku": "7506475118972",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Vaquita Wongs 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501176410158_1.jpg",
+    "sku": "7501176410158",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Cookies And Cream Hersheys 6 Pza 129 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024523382_1.jpg",
+    "sku": "7501024523382",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Almendras Cubiertas De Chocoalte Sin Azucar Turin 185 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271913193_1.jpg",
+    "sku": "7502271913193",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Almendras Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417703002_1.jpg",
+    "sku": "4000417703002",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Almendras Hersheys King Size 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024544295_1.jpg",
+    "sku": "7501024544295",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cookies And Cream Hersheys 43 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75011192_1.jpg",
+    "sku": "75011192",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Negro 70% Cacao Valor Sin Azucar 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109050882_1.jpg",
+    "sku": "8410109050882",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocoalate Relleno Con Menta Pearsons 340 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271752334_1.jpg",
+    "sku": "7502271752334",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Pistache Y Pasta Kadayif Lindt Dubai Style 145 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000539142628_1.jpg",
+    "sku": "4000539142628",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Pistache Lacasa Mi Momento 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740920834_1.jpg",
+    "sku": "8410740920834",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Stick Lindor Lindt 38 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37466056258_1.jpg",
+    "sku": "37466056258",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cubierto Con Coco Rafaello 3 Pza 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80052487_1.jpg",
+    "sku": "80052487",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate 74 Cacao Trapa 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679234026_1.jpg",
+    "sku": "8410679234026",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Obscuro 70%Cacao Valor 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109050509_1.jpg",
+    "sku": "8410109050509",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Natoons 2 Pza 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500142882_1.jpg",
+    "sku": "8000500142882",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Oblea Y Crema De Cacahuate Reese'S Sticks 42 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024593705_1.jpg",
+    "sku": "7501024593705",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cookies And Cream Hersheys 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024524556_1.jpg",
+    "sku": "7501024524556",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Cookies And Cream Bites Hersheys 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024598625_1.jpg",
+    "sku": "7501024598625",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate 56% Cacao Nuez Y Caramelo Alquimia Sin Azucar 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503034029151_1.jpg",
+    "sku": "7503034029151",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasitas Con Chocolate Ricolino 65 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/757528042080_1.jpg",
+    "sku": "757528042080",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cubierto De Coco Rafaello 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500023976_1.jpg",
+    "sku": "8000500023976",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolate Con Relleno Suave Lindor Lindt 96 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502247687868_1.jpg",
+    "sku": "7502247687868",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Cookies & Creme Classic Recipe Lindt 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9542444709_1.jpg",
+    "sku": "9542444709",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Peanut Butter Mr Beast 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/810172670174_1.jpg",
+    "sku": "810172670174",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Bombones De Chocolate Con Leche De La Viuda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223606705_1.jpg",
+    "sku": "8410223606705",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Kisses Hersheys Fiesta Rosa 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024541683_1.jpg",
+    "sku": "7501024541683",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Minions 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80892816_1.jpg",
+    "sku": "80892816",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Envinados 1800 Turin 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916255_1.jpg",
+    "sku": "7502271916255",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Monedas De Chocolate Con Leche Nucita Nutresa 331 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088210624_1.jpg",
+    "sku": "7501088210624",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Blanco Sabor Pastel Mr Beast 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/810172670525_1.jpg",
+    "sku": "810172670525",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Relleno Y Galleta Claros Nestle Chocotrio 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7891000377543_1.jpg",
+    "sku": "7891000377543",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Relleno Y Galleta Obscuros Nestle Chocotrio 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7891000377598_1.jpg",
+    "sku": "7891000377598",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolate Con Leche Y Amargo Ghirardelli Squares 151 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599433306_1.jpg",
+    "sku": "747599433306",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra Chocolate Relleno Crema Menta Tirma 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085250122_1.jpg",
+    "sku": "8410085250122",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Leche Y Avellana Turin 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/756774040635_1.jpg",
+    "sku": "756774040635",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Obscuro 70% Cacao Hu Vanilla Crunch 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/850180006206_1.jpg",
+    "sku": "850180006206",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Blanco Con Galleta Conguitos 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740922166_1.jpg",
+    "sku": "8410740922166",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Almendras Hersheys 38 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024513314_1.jpg",
+    "sku": "7501024513314",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno Cafe Bon O Bon Arcor 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502230950283_1.jpg",
+    "sku": "7502230950283",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Sin Azúcar 70% Cacao Lotte Zero 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4903333207237_1.jpg",
+    "sku": "4903333207237",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates De Menta After Eight 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5000189983281_1.jpg",
+    "sku": "5000189983281",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Avellanas Swiss Classic Lindt 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37466082721_1.jpg",
+    "sku": "37466082721",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Relleno Sabor Menta Ghirardelli Squares 151 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599306525_1.jpg",
+    "sku": "747599306525",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Licor Baileys Turin 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/756774061739_1.jpg",
+    "sku": "756774061739",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Blanco Con Avellana Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417701008_1.jpg",
+    "sku": "4000417701008",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Lacasitos Family Packs 324 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740006385_1.jpg",
+    "sku": "8410740006385",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Bon O Bon Arcor 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502230950276_1.jpg",
+    "sku": "7502230950276",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Barbie 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80050117_1.jpg",
+    "sku": "80050117",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Surtido Lindor Lindt 168 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502247685895_1.jpg",
+    "sku": "7502247685895",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Envinados Baileys Turin 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916316_1.jpg",
+    "sku": "7502271916316",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Envinados Baileys Original Turin 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916279_1.jpg",
+    "sku": "7502271916279",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Envinados Jose Cuervo Turin 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916248_1.jpg",
+    "sku": "7502271916248",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Dulce Cremoso Trisabores Nucita 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088214349_1.jpg",
+    "sku": "7501088214349",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasas Cubiertas De Chocolate 13817 1 Baileys 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502245410901_1.jpg",
+    "sku": "7502245410901",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolates Con Relleno Suave Masterpieces Turin 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916095_1.jpg",
+    "sku": "7502271916095",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Kunafa Y Pistache Mardinni Dubai Style 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4262506940020_1.jpg",
+    "sku": "4262506940020",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Relleno De Frambuesa Ghirardelli Squares 151 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599306532_1.jpg",
+    "sku": "747599306532",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Relleno De Avellana Milch Sonrics 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501011150416_1.jpg",
+    "sku": "7501011150416",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Leche Relleno Crema Irlandesa Baileys Turin 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916101_1.jpg",
+    "sku": "7502271916101",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra Chocolate Negro 70% Caramelo Sal Lacasa 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740913942_1.jpg",
+    "sku": "8410740913942",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Choclate Con Coco Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417298003_1.jpg",
+    "sku": "4000417298003",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Caramelo Y Sal De Mar Ghirardelli 151 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599416774_1.jpg",
+    "sku": "747599416774",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Amargo 60% Caco Hersheys Special Dark 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024548682_1.jpg",
+    "sku": "7501024548682",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Amargo Menta 70% Valor 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109050530_1.jpg",
+    "sku": "8410109050530",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Belga 54% Cacao L Atelier 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021151254_1.jpg",
+    "sku": "7503021151254",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Navidad 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80050049_1.jpg",
+    "sku": "80050049",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Negro Almendras Y Sal Maruja 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8425197712109_1.jpg",
+    "sku": "8425197712109",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Almendras Bites Hersheys 43 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024523801_1.jpg",
+    "sku": "7501024523801",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Creminos De Sabores Trapa 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679017155_1.jpg",
+    "sku": "8410679017155",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno Sabor Cereza Turin 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916330_1.jpg",
+    "sku": "7502271916330",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Monedas De Chocolate Con Leche Nucita 708 grs ½",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088214653_1.jpg",
+    "sku": "7501088214653",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Figuras De Chocolate Arcor Sapito 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502230945272_1.jpg",
+    "sku": "7502230945272",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chcolate Con Galleta Kinder Duo 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500385807_1.jpg",
+    "sku": "8000500385807",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Bombones De Chocolate Con Avellana De La Viuda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223607726_1.jpg",
+    "sku": "8410223607726",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Carlos V Nestle Rey Mexicano 30 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475115810_1.jpg",
+    "sku": "7506475115810",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Con Relleno Suave Lindt 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502247687332_1.jpg",
+    "sku": "7502247687332",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Kisses Hersheys Fiesta Azul Claro 190 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024541676_1.jpg",
+    "sku": "7501024541676",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Negro 70% Cacao Tirma Mini 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085219044_1.jpg",
+    "sku": "8410085219044",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Osbcuro Con Almedras Ritter Sport 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000417708007_1.jpg",
+    "sku": "4000417708007",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Pasitas Cubiertas De Chocolate Amargo Rucas Mckim 1 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502249063295_1.jpg",
+    "sku": "7502249063295",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Mini Trapamilk Trapa 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679180057_1.jpg",
+    "sku": "8410679180057",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Trozos De Naranja 70% Valor 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109109825_1.jpg",
+    "sku": "8410109109825",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Kisses Hersheys 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024546190_1.jpg",
+    "sku": "7501024546190",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Caramelo Ghirardelli 151 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599306518_1.jpg",
+    "sku": "747599306518",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Surtido Cortado Trapa 115 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679040177_1.jpg",
+    "sku": "8410679040177",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Envinados Baileys Avellanas Turin 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916293_1.jpg",
+    "sku": "7502271916293",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolate Con Leche Kinder Happy Moments 161 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500389652_1.jpg",
+    "sku": "8000500389652",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Valor Sin Azucar 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109055795_1.jpg",
+    "sku": "8410109055795",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Maruja 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8425197712093_1.jpg",
+    "sku": "8425197712093",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche 85% Cacao Valor 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109109832_1.jpg",
+    "sku": "8410109109832",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Ferrero Rocher 6 Pza 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500454695_1.jpg",
+    "sku": "8000500454695",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellanas Cadbury Dairy Milk 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5034660521877_1.jpg",
+    "sku": "5034660521877",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Relleno De Caramelo Ghirardelli Snowmen 116 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599423031_1.jpg",
+    "sku": "747599423031",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Happy Hippo Kinder 103 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4008400441023_1.jpg",
+    "sku": "4008400441023",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Sabor Avellana Bicolor Cremino Nutresa 12 Pza 216 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088210075_1.jpg",
+    "sku": "7501088210075",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra Chocolate Relleno Yogur De Naranja Tirma 103 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085250092_1.jpg",
+    "sku": "8410085250092",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Belga Florentina L Atelier 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021151285_1.jpg",
+    "sku": "7503021151285",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Blanco Lacasitos 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740012393_1.jpg",
+    "sku": "8410740012393",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Almendra C Trapa 95 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679234071_1.jpg",
+    "sku": "8410679234071",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Rocher Ferrero 6 Pza 75 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500160466_1.jpg",
+    "sku": "8000500160466",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Rocher Ferrero Estrella 37 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500170823_1.jpg",
+    "sku": "8000500170823",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Cadbury 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300743574_1.jpg",
+    "sku": "7622300743574",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Schokobons Kinder 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5413548280189_1.jpg",
+    "sku": "5413548280189",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cubierto De Coco Rafaello 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/789742140068_1.jpg",
+    "sku": "789742140068",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Obscuro Relleno De Caramelo Ghirardelli 151 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599303142_1.jpg",
+    "sku": "747599303142",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Licor De Cereza La Suiza 84 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501015050279_1.jpg",
+    "sku": "7501015050279",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Whisky Johnnie Walker Turin 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/756774081362_1.jpg",
+    "sku": "756774081362",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Seleccion Especial Cerezas Kisses Hersheys 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024546138_1.jpg",
+    "sku": "7501024546138",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Envinados Carajillo Turin 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916361_1.jpg",
+    "sku": "7502271916361",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Sin Azucar Anadida Sublimes Trapa 155 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679001703_1.jpg",
+    "sku": "8410679001703",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Arandanos Cubiertos De Chocolate 13817 1 Baileys 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502245410918_1.jpg",
+    "sku": "7502245410918",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Trapa 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679234033_1.jpg",
+    "sku": "8410679234033",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Almendras Maruja 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8425197712086_1.jpg",
+    "sku": "8425197712086",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Avellanas Maruja 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8425197712192_1.jpg",
+    "sku": "8425197712192",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Bombones De Chocolate Amargo Y Avellana De La Viuda 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223608068_1.jpg",
+    "sku": "8410223608068",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Kisses Hersheys Junior Kiss 41 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/75020149_1.jpg",
+    "sku": "75020149",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra Chocolate Relleno Crema Platano Tirma 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085250139_1.jpg",
+    "sku": "8410085250139",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Belga Con Cafe L Atelier 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021151315_1.jpg",
+    "sku": "7503021151315",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Belga Con Pretzel L Atelier 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021151308_1.jpg",
+    "sku": "7503021151308",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Rellena De Leche Lacasitos 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740920933_1.jpg",
+    "sku": "8410740920933",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Con Relleno Cremoso Ferrero Rond Noir 6 Pza 59.4 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500454718_1.jpg",
+    "sku": "8000500454718",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Con Vino Tinto Lady Godiva 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501015054567_1.jpg",
+    "sku": "7501015054567",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Relleno Con Vino Tinto Lady Godiva 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501005754538_1.jpg",
+    "sku": "7501005754538",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Y Blanco Sabor Menta Ghirardelli Squares 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599614231_1.jpg",
+    "sku": "747599614231",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Calendario Adviento Kinder 113 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500427484_1.jpg",
+    "sku": "8000500427484",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Conejos Turin Tren 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271919027_1.jpg",
+    "sku": "7502271919027",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate S Con Leche Rellenos Surtido Lindt 288 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502247685925_1.jpg",
+    "sku": "7502247685925",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Envinados Jose Cuervo Turin 270 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916309_1.jpg",
+    "sku": "7502271916309",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Galleta Cubierta Con Chocolate Fass Bremen 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/742587041952_1.jpg",
+    "sku": "742587041952",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Mango Kent Deshidratado Dark Cubierto Señor Mango Sin Gluten 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464595225_1.jpg",
+    "sku": "7500464595225",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Trufas Al Cacao De La Viuda 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223605913_1.jpg",
+    "sku": "8410223605913",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Belga Con Leche L Atelier 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7503021151247_1.jpg",
+    "sku": "7503021151247",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Bombones De Chocolate Blanco Trapa 105 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679001437_1.jpg",
+    "sku": "8410679001437",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Blanco Miel Y Almendras Toblerone 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7614500010310_1.jpg",
+    "sku": "7614500010310",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Crema De Cacahuate Reeses Mystery Shapes 272 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/34000388615_1.jpg",
+    "sku": "34000388615",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Crema De Cacahuate Reeses Trees 68 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/34000473700_1.jpg",
+    "sku": "34000473700",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Crema Irlandesa Y Fresa Baileys Turin 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271918426_1.jpg",
+    "sku": "7502271918426",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Ferrero Rocher 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500373798_1.jpg",
+    "sku": "8000500373798",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Con Cacahuate M&amp;M'S Regalo 102 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271918945_1.jpg",
+    "sku": "7502271918945",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Lindor Lindt 168 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502247683099_1.jpg",
+    "sku": "7502247683099",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno Cremoso Kinder Mini Eggs Navidad 88.4 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500392027_1.jpg",
+    "sku": "8000500392027",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Con Leche Selección Fina Storck Merci 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4014400901405_1.jpg",
+    "sku": "4014400901405",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Surtidos Moritz Icy Squares 600 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4006814010149_1.jpg",
+    "sku": "4006814010149",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Surtidos Collection Ferrero 12 Pza 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500246603_1.jpg",
+    "sku": "8000500246603",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Mango Deshidratado Con Chocolate Matcha Señor Mango 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464595256_1.jpg",
+    "sku": "7500464595256",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Trufas Con Cocoa Sabor Champaña Truffettes De France 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/627843001959_1.jpg",
+    "sku": "627843001959",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Blanco Tirma 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085291101_1.jpg",
+    "sku": "8410085291101",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Tirma 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085230704_1.jpg",
+    "sku": "8410085230704",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Caramelo Milka 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622300695477_1.jpg",
+    "sku": "7622300695477",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Rocher 533 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/6972432060683_1.jpg",
+    "sku": "6972432060683",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Con Cacahuate M&amp;M'S Regalo 34 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271918938_1.jpg",
+    "sku": "7502271918938",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Kisses Hersheys Pino Navidad 41.8 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024549184_1.jpg",
+    "sku": "7501024549184",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Kisses Hersheys Secret 76 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024598229_1.jpg",
+    "sku": "7501024598229",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Arroz Inflado Crunch Nestle Wicked 221 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475126533_1.jpg",
+    "sku": "7506475126533",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Negro 53% Almendra Arandano Tirma 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085220132_1.jpg",
+    "sku": "8410085220132",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno Caramelo Y Cacahuate Snickers Minis Navidad 45 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271919799_1.jpg",
+    "sku": "7502271919799",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Licor Tequila Cuervo Turin 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/756774061692_1.jpg",
+    "sku": "756774061692",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Sabor Caramel Macchiato Hersheys 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024595815_1.jpg",
+    "sku": "7501024595815",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Seleccion Especial Cafe Moka Kisses Hersheys 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024546213_1.jpg",
+    "sku": "7501024546213",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Calendario De Adviento Only 50 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/9002859125232_1.jpg",
+    "sku": "9002859125232",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Surtidos Collection Ferrero 7 Pza 77 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500246641_1.jpg",
+    "sku": "8000500246641",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Surtidos Collection Ferrero 15 Pza 162 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500248607_1.jpg",
+    "sku": "8000500248607",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Surtidos Selección Fina Storck Merci 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4014400901191_1.jpg",
+    "sku": "4014400901191",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Almendras Cubiertas De Chocolate 13817 1 Baileys 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502245410925_1.jpg",
+    "sku": "7502245410925",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche Y Galleta Maruja 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8425197712246_1.jpg",
+    "sku": "8425197712246",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate En Forma De Corazon Milka 110 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7622210597915_1.jpg",
+    "sku": "7622210597915",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Obscuro 70% Caco Valor 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410109050523_1.jpg",
+    "sku": "8410109050523",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Sabor Pay De Limón Hersheys Dinosaurio 20 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024599721_1.jpg",
+    "sku": "7501024599721",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chispas De Chocolate Kirkland 2.04 kg",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/96619704651_1.jpg",
+    "sku": "96619704651",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Esferas Kit Kat 58 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475118071_1.jpg",
+    "sku": "7506475118071",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Con Cereza Sabor Licor Lady Godiva 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501015054574_1.jpg",
+    "sku": "7501015054574",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Cacahuate Nikolo Nikolo Arcor 140 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500443006100_1.jpg",
+    "sku": "7500443006100",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Crema Irlandesa Y Fresa Baileys Turin 80 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271918556_1.jpg",
+    "sku": "7502271918556",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Leibniz Mini 127 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4017100406218_1.jpg",
+    "sku": "4017100406218",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Almendras Tirma Sin Azúcar Añadido 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085253055_1.jpg",
+    "sku": "8410085253055",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cubierto Con Coco Rafaello 9 Pza 90 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500232057_1.jpg",
+    "sku": "8000500232057",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Nikolo Arcor 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502230949966_1.jpg",
+    "sku": "7502230949966",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Crema De Cacahuate Conguitos Mini Cups 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410740920278_1.jpg",
+    "sku": "8410740920278",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Semiamargo Con Arroz Inflado Crunch Nestle Dark 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475112253_1.jpg",
+    "sku": "7506475112253",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Sabor Cafe Y Caramel Macchiat Hersheys 240 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024595808_1.jpg",
+    "sku": "7501024595808",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolate Con Leche Kisses Hersheys Christmas Edition 167.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024599837_1.jpg",
+    "sku": "7501024599837",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolates Crujientes Collection Ferrero Grand Assortment 118 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500456132_1.jpg",
+    "sku": "8000500456132",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Trufas Con Cocoa Truffettes De France 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/627843001942_1.jpg",
+    "sku": "627843001942",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Trufas Con Cocoa Sabor Frambuesa Truffettes De France 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/627843002192_1.jpg",
+    "sku": "627843002192",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Trufas De Chocolate Con Caramelo Y Sal Mathez 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3481290013470_1.jpg",
+    "sku": "3481290013470",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Passionfruit Delaviuda 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223706047_1.jpg",
+    "sku": "8410223706047",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Caramelo Y Sal De Mar Ghirardelli Snowmen 116 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599423109_1.jpg",
+    "sku": "747599423109",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Relleno Suave Lindor 96 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502247687066_1.jpg",
+    "sku": "7502247687066",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Sorpresa Kinder Maxi 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500245682_1.jpg",
+    "sku": "8000500245682",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Almendras Kisses Hersheys 162 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024596799_1.jpg",
+    "sku": "7501024596799",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Relleno De Avellana Muibon 315 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501088214387_1.jpg",
+    "sku": "7501088214387",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Surtidos Collection Ferrero 24 Pza 259 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8000500248522_1.jpg",
+    "sku": "8000500248522",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido Chocolate Con Leche Kisses Hersheys 265 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024581542_1.jpg",
+    "sku": "7501024581542",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolate Con Leche Relleno Lindor Lindt 168 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502247687851_1.jpg",
+    "sku": "7502247687851",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolates Ludwig Saphir 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000415340407_1.jpg",
+    "sku": "4000415340407",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Pasas Avellana Y Nuez Lindt Swiss Premium 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37466082738_1.jpg",
+    "sku": "37466082738",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Bombones Caramelo A La Sal 150g Delaviuda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223706016_1.jpg",
+    "sku": "8410223706016",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Bombones Chocolate Intenso De La Viuda 185 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223704494_1.jpg",
+    "sku": "8410223704494",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Caja Regalo Bombones Seleccion 250 Grs. Delaviuda 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223706573_1.jpg",
+    "sku": "8410223706573",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Amargo Relleno Chocolate The Belgian 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5413121360666_1.jpg",
+    "sku": "5413121360666",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cobertura Blanca Con Cacahuate Reeses White Trees 68 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/34000474189_1.jpg",
+    "sku": "34000474189",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Avellana Rocher Ferrero Campana 16 Pza 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/80050513_1.jpg",
+    "sku": "80050513",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Crema De Cacahuate Reeses Trees Snack Size 272 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/34000481736_1.jpg",
+    "sku": "34000481736",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Galleta Noir Sin Palma Trap Trapa 35 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679800078_1.jpg",
+    "sku": "8410679800078",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Blanco Sabor Menta Ghirardelli Snowmen 116 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599406027_1.jpg",
+    "sku": "747599406027",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche De Avena Lotte Green Ghana 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4903333288182_1.jpg",
+    "sku": "4903333288182",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Relleno Avellana Turin Regalo 40 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271919706_1.jpg",
+    "sku": "7502271919706",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Relleno Suave Lindor Lindt Regalo 72 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502247687912_1.jpg",
+    "sku": "7502247687912",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Praline Y Almendras De La Viuda 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223701424_1.jpg",
+    "sku": "8410223701424",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Reducido En Carbohidratos Lotte Green Ghana 48 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4903333290925_1.jpg",
+    "sku": "4903333290925",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Seleccion Especial Celebration Kisses 273.6 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024595907_1.jpg",
+    "sku": "7501024595907",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Variedad De Sabores Sublimes Trapa 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410679001710_1.jpg",
+    "sku": "8410679001710",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Envinados Carajillo Turin 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7502271916378_1.jpg",
+    "sku": "7502271916378",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Relleno Cacahuate Y Caramelo Snickers Cake Bites 198 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37695168128_1.jpg",
+    "sku": "37695168128",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Surtidos Fontessa Schogetten 200 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000415328702_1.jpg",
+    "sku": "4000415328702",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Hojuela De Maíz Con Chocolate Con Leche Carlos V Nestle Choc&amp;Flakes 43 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7506475120838_1.jpg",
+    "sku": "7506475120838",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Mango Kent Deshidratado Pink Cubierto Señor Mango Sin Gluten 60 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7500464595232_1.jpg",
+    "sku": "7500464595232",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Trufas Con Cocoa Con Trozos De Avellana Truffettes De France 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/627843002215_1.jpg",
+    "sku": "627843002215",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Trufas De Chocolate Negro De La Viuda 150 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223602912_1.jpg",
+    "sku": "8410223602912",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra Chocolate Con Leche Y Almendras Tirma 170 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410085240086_1.jpg",
+    "sku": "8410085240086",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Arandanos Y Cereza Delaviuda 120 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223706030_1.jpg",
+    "sku": "8410223706030",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Con Leche The Belgian 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5413121355105_1.jpg",
+    "sku": "5413121355105",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barra De Chocolate Y Avellanas Delaviuda 130 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223706054_1.jpg",
+    "sku": "8410223706054",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Barras De Chocolate Mini House Of Dorchester Festive 125 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/5029806026804_1.jpg",
+    "sku": "5029806026804",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Bombones De Avellana Estuche De La Viuda 168 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223703695_1.jpg",
+    "sku": "8410223703695",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Bombones De Chocolate Con Leche De La Viuda 180 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223602943_1.jpg",
+    "sku": "8410223602943",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Cobertura Blanca Con Cacahuate Reeses White Trees Snack Size 272 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/34000481675_1.jpg",
+    "sku": "34000481675",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Relleno Malvavisco Kisses Hersheys Hot Cocoa 87.4 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024599806_1.jpg",
+    "sku": "7501024599806",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Crema De Cacahuate Reeses Nutcrackers 260 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/34000481743_1.jpg",
+    "sku": "34000481743",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Crema De Cacahuate Reeses Snowman 141 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/34000666379_1.jpg",
+    "sku": "34000666379",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Relleno Sabor Cereza Kisses Hersheys 178.6 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024596188_1.jpg",
+    "sku": "7501024596188",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Con Leche Y Dulce Sabor Menta Ghirardelli Squares 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/747599614224_1.jpg",
+    "sku": "747599614224",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Sabor Original Morinaga Dars 47.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4902888256219_1.jpg",
+    "sku": "4902888256219",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolate Seleccion Especial Chanel Kisses 260.5 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/7501024549078_1.jpg",
+    "sku": "7501024549078",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Relleno Vainilla M&amp;M'S Cake Bites 198 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/37695181288_1.jpg",
+    "sku": "37695181288",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Chocolates Surtidos Happiness Schogetten 400 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000415325701_1.jpg",
+    "sku": "4000415325701",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido Bombones Lata Corazon 160 Grs. Delaviuda 160 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223704975_1.jpg",
+    "sku": "8410223704975",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido De Chocolates Ludwig Mauxion Boutique 300 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/4000415327200_1.jpg",
+    "sku": "4000415327200",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Surtido Thins 216g Fda El Almendro 216 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223876856_1.jpg",
+    "sku": "8410223876856",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Trufas Al Cacao Con Caramelo De La Viuda 100 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/8410223703497_1.jpg",
+    "sku": "8410223703497",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  },
+  {
+    "titulo": "Trufas De Chocolate Con Cocoa Beans Mathez 250 grs",
+    "imagen": "https://www.lacomer.com.mx/superc/img_art/3481290013463_1.jpg",
+    "sku": "3481290013463",
+    "categorias": "Dulces",
+    "subcategoria": "Chocolates"
+  }
+]
